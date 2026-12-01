@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T04:59:22.357Z",
+ "generatedAt": "2026-12-01T17:27:25.790Z",
  "ticker": "TIIV",
  "name": "AAM Todd International Intrinsic Value ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
   "inception": "2025-07-24",
-  "secYield": 2.45,
-  "nav": 28.43,
-  "asOfDate": "2026-11-27"
+  "secYield": 2.46,
+  "nav": 28.54,
+  "asOfDate": "2026-11-30"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
@@ -41,34 +41,34 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$28.43",
-  "value": 28.43,
-  "asOfDate": "Nov 27 2026"
+  "display": "$28.54",
+  "value": 28.54,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$28.44",
-  "value": 28.44,
-  "asOfDate": "Nov 27 2026"
+  "display": "$28.50",
+  "value": 28.5,
+  "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04
+  "display": "-0.14%",
+  "value": -0.14
  },
  "aum": {
-  "display": "$30.82 M",
-  "value": 30818166.89,
-  "asOfDate": "Nov 27 2026",
+  "display": "$30.94 M",
+  "value": 30938942.09,
+  "asOfDate": "Nov 30 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 2.25,
   "dividendYieldText": "2.25%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 2.45,
-  "secYieldText": "2.45%",
+  "secYield": 2.46,
+  "secYieldText": "2.46%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 2.45,
-  "unsubsidizedSecYield": 2.45
+  "subsidizedSecYield": 2.46,
+  "unsubsidizedSecYield": 2.46
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -150,8 +150,8 @@
   ],
   "pageSize": 250,
   "totalRows": 65,
-  "asOfDate": "2026-11-30",
-  "asOf": "Nov 30 2026",
+  "asOfDate": "2026-12-01",
+  "asOf": "Dec 01 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 340,
-  "asOf": "Nov 30 2026",
+  "totalRows": 341,
+  "asOf": "Dec 01 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

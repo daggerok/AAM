@@ -2,7 +2,7 @@
  "ticker": "TRFM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1102,
+ "totalRows": 1103,
  "headers": [
   "Date",
   "Close",
@@ -621,6 +621,12 @@
    "Close": "51.018002",
    "Adj Close": "51.02",
    "Volume": "26100"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "52.099998",
+   "Adj Close": "52.1",
+   "Volume": "7851"
   }
  ]
 }

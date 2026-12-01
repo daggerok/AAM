@@ -2,7 +2,7 @@
  "ticker": "LODI",
  "page": 1,
  "pageSize": 250,
- "totalRows": 224,
+ "totalRows": 225,
  "headers": [
   "Name",
   "Ticker",
@@ -34,9 +34,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "1.76",
+   "Weight": "1.46",
    "Market Value": "",
-   "Shares Held": "1923442.22",
+   "Shares Held": "1595145.04",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -86,7 +86,7 @@
    "Name": "HGI Re-REMIC Trust 2026-FRR2 6.25% 04/01/2058",
    "Ticker": "-",
    "Identifier": "427940AA9",
-   "Weight": "1.08",
+   "Weight": "1.09",
    "Market Value": "",
    "Shares Held": "1200000",
    "Asset Category": "Commercial MBS",
@@ -161,19 +161,6 @@
    "Coupon": "4"
   },
   {
-   "Name": "Santander Drive Auto Receivables Trust 2024-2 6.28% 08/15/2031",
-   "Ticker": "-",
-   "Identifier": "80286YAF9",
-   "Weight": "0.93",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "80286YAF9",
-   "SEDOL": "",
-   "Maturity": "2031-08-15",
-   "Coupon": "6.28"
-  },
-  {
    "Name": "CIFC Funding 2019-III Ltd 5.8612% 01/16/2038",
    "Ticker": "-",
    "Identifier": "12554VBC9",
@@ -198,6 +185,19 @@
    "SEDOL": "",
    "Maturity": "2030-04-15",
    "Coupon": "6.13"
+  },
+  {
+   "Name": "Santander Drive Auto Receivables Trust 2024-2 6.28% 08/15/2031",
+   "Ticker": "-",
+   "Identifier": "80286YAF9",
+   "Weight": "0.92",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "80286YAF9",
+   "SEDOL": "",
+   "Maturity": "2031-08-15",
+   "Coupon": "6.28"
   },
   {
    "Name": "Golub Capital Partners Clo 45M Ltd 5.7044% 07/20/2037",
@@ -746,6 +746,19 @@
    "Coupon": "4.6235"
   },
   {
+   "Name": "Verus Securitization Trust 2026-6 6.7428% 07/27/2071",
+   "Ticker": "-",
+   "Identifier": "92541QAN5",
+   "Weight": "0.54",
+   "Market Value": "",
+   "Shares Held": "620000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "92541QAN5",
+   "SEDOL": "",
+   "Maturity": "2071-07-27",
+   "Coupon": "6.7428"
+  },
+  {
    "Name": "Bridgecrest Lending Auto Securitization Trust 2025-3 6.62% 05/17/2032",
    "Ticker": "-",
    "Identifier": "107920AG5",
@@ -783,19 +796,6 @@
    "SEDOL": "",
    "Maturity": "2069-01-25",
    "Coupon": "7.909"
-  },
-  {
-   "Name": "Verus Securitization Trust 2026-6 6.7428% 07/27/2071",
-   "Ticker": "-",
-   "Identifier": "92541QAN5",
-   "Weight": "0.53",
-   "Market Value": "",
-   "Shares Held": "620000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "92541QAN5",
-   "SEDOL": "",
-   "Maturity": "2071-07-27",
-   "Coupon": "6.7428"
   },
   {
    "Name": "UBS Commercial Mortgage Trust 2017-C3 4.5026% 08/15/2050",
@@ -915,19 +915,6 @@
    "Coupon": "4.125"
   },
   {
-   "Name": "Fifth Third Bancorp 5.982% 01/30/2030",
-   "Ticker": "-",
-   "Identifier": "316773DR8",
-   "Weight": "0.48",
-   "Market Value": "",
-   "Shares Held": "515000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "316773DR8",
-   "SEDOL": "",
-   "Maturity": "2030-01-30",
-   "Coupon": "5.982"
-  },
-  {
    "Name": "Verus Securitization Trust 2026-2 4.844% 02/25/2071",
    "Ticker": "-",
    "Identifier": "92490GAL2",
@@ -939,6 +926,19 @@
    "SEDOL": "",
    "Maturity": "2071-02-25",
    "Coupon": "4.844"
+  },
+  {
+   "Name": "Fifth Third Bancorp 5.982% 01/30/2030",
+   "Ticker": "-",
+   "Identifier": "316773DR8",
+   "Weight": "0.47",
+   "Market Value": "",
+   "Shares Held": "515000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "316773DR8",
+   "SEDOL": "",
+   "Maturity": "2030-01-30",
+   "Coupon": "5.982"
   },
   {
    "Name": "Montauk Park CLO Ltd 7.224% 04/24/2039",
@@ -1565,19 +1565,6 @@
    "Coupon": "5.71"
   },
   {
-   "Name": "Glencore Funding LLC 4.907% 04/01/2028",
-   "Ticker": "-",
-   "Identifier": "378272BY3",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "390000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "378272BY3",
-   "SEDOL": "BMHSF05",
-   "Maturity": "2028-04-01",
-   "Coupon": "4.907"
-  },
-  {
    "Name": "HOWL Securities Trust 2026-HIO1 1% 07/25/2056",
    "Ticker": "-",
    "Identifier": "442935AA0",
@@ -1617,6 +1604,19 @@
    "Coupon": "9.476"
   },
   {
+   "Name": "Wells Fargo Commercial Mortgage Trust 2016-C37 3.4985% 12/15/2049",
+   "Ticker": "-",
+   "Identifier": "95000PAX2",
+   "Weight": "0.36",
+   "Market Value": "",
+   "Shares Held": "400000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "95000PAX2",
+   "SEDOL": "BVSVTK4",
+   "Maturity": "2049-12-15",
+   "Coupon": "3.4985"
+  },
+  {
    "Name": "Citigroup Commercial Mortgage Trust 2016-C1 4.9008% 05/10/2049",
    "Ticker": "-",
    "Identifier": "17290YAA6",
@@ -1630,17 +1630,17 @@
    "Coupon": "4.9008"
   },
   {
-   "Name": "Wells Fargo Commercial Mortgage Trust 2016-C37 3.4985% 12/15/2049",
+   "Name": "Glencore Funding LLC 4.907% 04/01/2028",
    "Ticker": "-",
-   "Identifier": "95000PAX2",
+   "Identifier": "378272BY3",
    "Weight": "0.35",
    "Market Value": "",
-   "Shares Held": "400000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "95000PAX2",
-   "SEDOL": "BVSVTK4",
-   "Maturity": "2049-12-15",
-   "Coupon": "3.4985"
+   "Shares Held": "390000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "378272BY3",
+   "SEDOL": "BMHSF05",
+   "Maturity": "2028-04-01",
+   "Coupon": "4.907"
   },
   {
    "Name": "COLT 2025-12 Mortgage Loan Trust 5.681% 01/26/2071",
@@ -1797,6 +1797,19 @@
    "SEDOL": "",
    "Maturity": "2038-10-15",
    "Coupon": "5.9925"
+  },
+  {
+   "Name": "BBCMS Mortgage Trust 2024-5C25 6.643% 03/15/2057",
+   "Ticker": "-",
+   "Identifier": "05554VAG5",
+   "Weight": "0.32",
+   "Market Value": "",
+   "Shares Held": "350000",
+   "Asset Category": "Mortgage Backed Security",
+   "CUSIP": "05554VAG5",
+   "SEDOL": "",
+   "Maturity": "2057-03-15",
+   "Coupon": "6.643"
   },
   {
    "Name": "Morgan Stanley Capital I Trust 2018-L1 4.9381% 10/15/2051",

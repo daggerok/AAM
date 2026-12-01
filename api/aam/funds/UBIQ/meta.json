@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T04:59:22.357Z",
+ "generatedAt": "2026-12-01T17:27:25.790Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
   "inception": "2026-10-05",
   "secYield": 1.12,
-  "nav": 26.48,
-  "asOfDate": "2026-11-27"
+  "nav": 26.51,
+  "asOfDate": "2026-11-30"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
@@ -41,23 +41,23 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$26.48",
-  "value": 26.48,
-  "asOfDate": "Nov 27 2026"
+  "display": "$26.51",
+  "value": 26.51,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$26.46",
-  "value": 26.46,
-  "asOfDate": "Nov 27 2026"
+  "display": "$26.54",
+  "value": 26.54,
+  "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "-0.08%",
-  "value": -0.08
+  "display": "0.11%",
+  "value": 0.11
  },
  "aum": {
-  "display": "$47.93 M",
-  "value": 47926628,
-  "asOfDate": "Nov 27 2026",
+  "display": "$47.99 M",
+  "value": 47985453,
+  "asOfDate": "Nov 30 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -73,8 +73,8 @@
  "officialReturns": null,
  "returns": {
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
-   "mo1": 3.79,
+   "asOfDate": "Dec 01 2026",
+   "mo1": 3.17,
    "qtd": null,
    "ytd": null,
    "yr1": null,
@@ -85,7 +85,7 @@
   },
   "quarterEnd": null,
   "derivedFrom": "derived from Yahoo adjusted market-price closes (estimate), not official NAV returns",
-  "performanceAsOf": "2026-11-30"
+  "performanceAsOf": "2026-12-01"
  },
  "distributions": {
   "frequency": "Annually",
@@ -106,8 +106,8 @@
   ],
   "pageSize": 250,
   "totalRows": 24,
-  "asOfDate": "2026-11-30",
-  "asOf": "Nov 30 2026",
+  "asOfDate": "2026-12-01",
+  "asOf": "Dec 01 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -116,8 +116,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 39,
-  "asOf": "Nov 30 2026",
+  "totalRows": 40,
+  "asOf": "Dec 01 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

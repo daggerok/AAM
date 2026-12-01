@@ -2,7 +2,7 @@
  "ticker": "PFLD",
  "page": 2,
  "pageSize": 250,
- "totalRows": 335,
+ "totalRows": 341,
  "headers": [
   "Name",
   "Ticker",
@@ -17,6 +17,71 @@
   "Coupon"
  ],
  "rows": [
+  {
+   "Name": "Associated Banc-Corp",
+   "Ticker": "-",
+   "Identifier": "045487600",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "20139",
+   "Asset Category": "Banking",
+   "CUSIP": "045487600",
+   "SEDOL": "BMX3XP5",
+   "Maturity": "2033-03-01",
+   "Coupon": "6.625"
+  },
+  {
+   "Name": "Brookfield Infrastructure Finance ULC 6.75% 03/15/2055",
+   "Ticker": "-",
+   "Identifier": "11276BAA7",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "475000",
+   "Asset Category": "Utility",
+   "CUSIP": "11276BAA7",
+   "SEDOL": "BR4Z236",
+   "Maturity": "2055-03-15",
+   "Coupon": "6.75"
+  },
+  {
+   "Name": "Campbell's Company/The 8.5% 04/05/2057",
+   "Ticker": "-",
+   "Identifier": "134429BS7",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "460000",
+   "Asset Category": "Consumer Goods",
+   "CUSIP": "134429BS7",
+   "SEDOL": "BXLX0F3",
+   "Maturity": "2057-04-05",
+   "Coupon": "8.5"
+  },
+  {
+   "Name": "Citizens Financial Group Inc 7.2956% 01/07/2175",
+   "Ticker": "-",
+   "Identifier": "174610AP0",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "475000",
+   "Asset Category": "Banking",
+   "CUSIP": "174610AP0",
+   "SEDOL": "BDC55T7",
+   "Maturity": "2200-12-31",
+   "Coupon": "7.296"
+  },
+  {
+   "Name": "Citizens Financial Group Inc 7.4496% 01/07/2175",
+   "Ticker": "-",
+   "Identifier": "174610AQ8",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "475000",
+   "Asset Category": "Banking",
+   "CUSIP": "174610AQ8",
+   "SEDOL": "BGHW226",
+   "Maturity": "2200-12-31",
+   "Coupon": "7.45"
+  },
   {
    "Name": "CoBank ACB 7.125% 01/01/2175",
    "Ticker": "-",
@@ -135,17 +200,17 @@
    "Coupon": "4.556"
   },
   {
-   "Name": "M&T Bank Corp",
+   "Name": "Nevada Power Co 7% 06/15/2057",
    "Ticker": "-",
-   "Identifier": "55261F872",
+   "Identifier": "641423CK2",
    "Weight": "0.12",
    "Market Value": "",
-   "Shares Held": "16383",
-   "Asset Category": "Banking",
-   "CUSIP": "55261F872",
-   "SEDOL": "BPQT641",
-   "Maturity": "2200-12-31",
-   "Coupon": "5.625"
+   "Shares Held": "440000",
+   "Asset Category": "Utility",
+   "CUSIP": "641423CK2",
+   "SEDOL": "BW41GY8",
+   "Maturity": "2057-06-15",
+   "Coupon": "7"
   },
   {
    "Name": "Rithm Capital Corp",
@@ -200,6 +265,19 @@
    "Coupon": "8"
   },
   {
+   "Name": "M&T Bank Corp",
+   "Ticker": "-",
+   "Identifier": "55261F872",
+   "Weight": "0.11",
+   "Market Value": "",
+   "Shares Held": "16383",
+   "Asset Category": "Banking",
+   "CUSIP": "55261F872",
+   "SEDOL": "BPQT641",
+   "Maturity": "2200-12-31",
+   "Coupon": "5.625"
+  },
+  {
    "Name": "Tennessee Valley Authority",
    "Ticker": "-",
    "Identifier": "880591300",
@@ -252,19 +330,6 @@
    "Coupon": "8.45"
   },
   {
-   "Name": "MFA Financial Inc",
-   "Ticker": "-",
-   "Identifier": "55272X508",
-   "Weight": "0.1",
-   "Market Value": "",
-   "Shares Held": "18315",
-   "Asset Category": "Real Estate",
-   "CUSIP": "55272X508",
-   "SEDOL": "BLHGG32",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.5"
-  },
-  {
    "Name": "Rithm Capital Corp",
    "Ticker": "-",
    "Identifier": "64828T888",
@@ -289,6 +354,19 @@
    "SEDOL": "2613741",
    "Maturity": "2038-08-01",
    "Coupon": "7.5"
+  },
+  {
+   "Name": "MFA Financial Inc",
+   "Ticker": "-",
+   "Identifier": "55272X508",
+   "Weight": "0.09",
+   "Market Value": "",
+   "Shares Held": "18315",
+   "Asset Category": "Real Estate",
+   "CUSIP": "55272X508",
+   "SEDOL": "BLHGG32",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.5"
   },
   {
    "Name": "Adamas Trust Inc",
@@ -395,17 +473,17 @@
    "Coupon": "7.75"
   },
   {
-   "Name": "Ellington Financial Inc",
+   "Name": "ConnectOne Bancorp Inc",
    "Ticker": "-",
-   "Identifier": "28852N307",
+   "Identifier": "20786W503",
    "Weight": "0.07",
    "Market Value": "",
-   "Shares Held": "9819",
-   "Asset Category": "Real Estate",
-   "CUSIP": "28852N307",
-   "SEDOL": "BN7LLV4",
+   "Shares Held": "9334",
+   "Asset Category": "Banking",
+   "CUSIP": "20786W503",
+   "SEDOL": "BN0TTG6",
    "Maturity": "2200-12-31",
-   "Coupon": "6.25"
+   "Coupon": "5.25"
   },
   {
    "Name": "GasLog Partners LP",
@@ -413,38 +491,12 @@
    "Identifier": "Y2687W116",
    "Weight": "0.07",
    "Market Value": "",
-   "Shares Held": "10363",
+   "Shares Held": "10263",
    "Asset Category": "Transportation",
    "CUSIP": "Y2687W116",
    "SEDOL": "BZ6S5B8",
    "Maturity": "2200-12-31",
    "Coupon": "8.625"
-  },
-  {
-   "Name": "Gladstone Investment Corp",
-   "Ticker": "-",
-   "Identifier": "376546867",
-   "Weight": "0.07",
-   "Market Value": "",
-   "Shares Held": "10323",
-   "Asset Category": "Financial Services",
-   "CUSIP": "376546867",
-   "SEDOL": "BRRG6F6",
-   "Maturity": "2030-02-01",
-   "Coupon": "7.875"
-  },
-  {
-   "Name": "Gladstone Investment Corp",
-   "Ticker": "-",
-   "Identifier": "376546883",
-   "Weight": "0.07",
-   "Market Value": "",
-   "Shares Held": "10941",
-   "Asset Category": "Financial Services",
-   "CUSIP": "376546883",
-   "SEDOL": "BMYXVW7",
-   "Maturity": "2028-11-01",
-   "Coupon": "4.875"
   },
   {
    "Name": "New Mountain Finance Corp",
@@ -499,6 +551,32 @@
    "Coupon": "7.875"
   },
   {
+   "Name": "Truist Financial Corp",
+   "Ticker": "-",
+   "Identifier": "89832Q810",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "14062",
+   "Asset Category": "Banking",
+   "CUSIP": "89832Q810",
+   "SEDOL": "BKMF2F1",
+   "Maturity": "2200-12-31",
+   "Coupon": "4"
+  },
+  {
+   "Name": "TSAKOS ENERGY NAVIGATION LTD CUM PFD SER F",
+   "Ticker": "-",
+   "Identifier": "G9108L165",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "9300",
+   "Asset Category": "Transportation",
+   "CUSIP": "G9108L165",
+   "SEDOL": "BDFXQC8",
+   "Maturity": "2200-12-31",
+   "Coupon": "9.5"
+  },
+  {
    "Name": "Adamas Trust Inc",
    "Ticker": "-",
    "Identifier": "649604865",
@@ -523,19 +601,6 @@
    "SEDOL": "BF2FGW1",
    "Maturity": "2200-12-31",
    "Coupon": "8"
-  },
-  {
-   "Name": "Atlanticus Holdings Corp",
-   "Ticker": "-",
-   "Identifier": "04914Y300",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "8063",
-   "Asset Category": "Financial Services",
-   "CUSIP": "04914Y300",
-   "SEDOL": "BMHYR74",
-   "Maturity": "2026-11-30",
-   "Coupon": "6.125"
   },
   {
    "Name": "Atlanticus Holdings Corp",
@@ -579,19 +644,6 @@
   {
    "Name": "Chimera Investment Corp",
    "Ticker": "-",
-   "Identifier": "16934Q604",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "11289",
-   "Asset Category": "Real Estate",
-   "CUSIP": "16934Q604",
-   "SEDOL": "BHRS1F7",
-   "Maturity": "2200-12-31",
-   "Coupon": "8"
-  },
-  {
-   "Name": "Chimera Investment Corp",
-   "Ticker": "-",
    "Identifier": "16934Q869",
    "Weight": "0.06",
    "Market Value": "",
@@ -629,19 +681,6 @@
    "Coupon": "7.875"
   },
   {
-   "Name": "ConnectOne Bancorp Inc",
-   "Ticker": "-",
-   "Identifier": "20786W503",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "9334",
-   "Asset Category": "Banking",
-   "CUSIP": "20786W503",
-   "SEDOL": "BN0TTG6",
-   "Maturity": "2200-12-31",
-   "Coupon": "5.25"
-  },
-  {
    "Name": "Dynex Capital Inc",
    "Ticker": "-",
    "Identifier": "26817Q878",
@@ -657,15 +696,15 @@
   {
    "Name": "Ellington Financial Inc",
    "Ticker": "-",
-   "Identifier": "28852N406",
+   "Identifier": "28852N307",
    "Weight": "0.06",
    "Market Value": "",
-   "Shares Held": "8127",
+   "Shares Held": "9819",
    "Asset Category": "Real Estate",
-   "CUSIP": "28852N406",
-   "SEDOL": "BR1GY03",
+   "CUSIP": "28852N307",
+   "SEDOL": "BN7LLV4",
    "Maturity": "2200-12-31",
-   "Coupon": "8.625"
+   "Coupon": "6.25"
   },
   {
    "Name": "Gladstone Investment Corp",
@@ -733,19 +772,6 @@
    "Coupon": "7.75"
   },
   {
-   "Name": "Old National Bancorp/IN",
-   "Ticker": "-",
-   "Identifier": "68003D303",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "9976",
-   "Asset Category": "Banking",
-   "CUSIP": "68003D303",
-   "SEDOL": "BMHSYD1",
-   "Maturity": "2200-12-31",
-   "Coupon": "7"
-  },
-  {
    "Name": "PennyMac Mortgage Investment Trust",
    "Ticker": "-",
    "Identifier": "70931T707",
@@ -798,17 +824,17 @@
    "Coupon": "7.25"
   },
   {
-   "Name": "Saratoga Investment Corp",
+   "Name": "Santander Holdings USA Inc",
    "Ticker": "-",
-   "Identifier": "80349A851",
+   "Identifier": "80282K700",
    "Weight": "0.06",
    "Market Value": "",
-   "Shares Held": "8309",
-   "Asset Category": "Financial Services",
-   "CUSIP": "80349A851",
-   "SEDOL": "BVMC4V9",
-   "Maturity": "2031-02-06",
-   "Coupon": "7.5"
+   "Shares Held": "8000",
+   "Asset Category": "Banking",
+   "CUSIP": "80282K700",
+   "SEDOL": "BT06SB7",
+   "Maturity": "2200-12-31",
+   "Coupon": "5.25"
   },
   {
    "Name": "Seapeak LLC",
@@ -822,19 +848,6 @@
    "SEDOL": "BF4VQJ4",
    "Maturity": "2200-12-31",
    "Coupon": "8.5"
-  },
-  {
-   "Name": "Truist Financial Corp",
-   "Ticker": "-",
-   "Identifier": "89832Q810",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "14062",
-   "Asset Category": "Banking",
-   "CUSIP": "89832Q810",
-   "SEDOL": "BKMF2F1",
-   "Maturity": "2200-12-31",
-   "Coupon": "4"
   },
   {
    "Name": "Valley National Bancorp",
@@ -902,6 +915,58 @@
    "Coupon": "0"
   },
   {
+   "Name": "Chimera Investment Corp",
+   "Ticker": "-",
+   "Identifier": "16934Q604",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "11289",
+   "Asset Category": "Real Estate",
+   "CUSIP": "16934Q604",
+   "SEDOL": "BHRS1F7",
+   "Maturity": "2200-12-31",
+   "Coupon": "8"
+  },
+  {
+   "Name": "Ellington Financial Inc",
+   "Ticker": "-",
+   "Identifier": "28852N406",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "8127",
+   "Asset Category": "Real Estate",
+   "CUSIP": "28852N406",
+   "SEDOL": "BR1GY03",
+   "Maturity": "2200-12-31",
+   "Coupon": "8.625"
+  },
+  {
+   "Name": "Gladstone Investment Corp",
+   "Ticker": "-",
+   "Identifier": "376546867",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "6823",
+   "Asset Category": "Financial Services",
+   "CUSIP": "376546867",
+   "SEDOL": "BRRG6F6",
+   "Maturity": "2030-02-01",
+   "Coupon": "7.875"
+  },
+  {
+   "Name": "Gladstone Investment Corp",
+   "Ticker": "-",
+   "Identifier": "376546883",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "7441",
+   "Asset Category": "Financial Services",
+   "CUSIP": "376546883",
+   "SEDOL": "BMYXVW7",
+   "Maturity": "2028-11-01",
+   "Coupon": "4.875"
+  },
+  {
    "Name": "Goldman Sachs Group Inc/The",
    "Ticker": "-",
    "Identifier": "38144X609",
@@ -915,15 +980,15 @@
    "Coupon": "0"
   },
   {
-   "Name": "Innovative Industrial Properties Inc",
+   "Name": "Medallion Bank/Salt Lake City UT",
    "Ticker": "-",
-   "Identifier": "45781V200",
+   "Identifier": "58404D309",
    "Weight": "0.05",
    "Market Value": "",
-   "Shares Held": "8800",
-   "Asset Category": "Real Estate",
-   "CUSIP": "45781V200",
-   "SEDOL": "BZ7M229",
+   "Shares Held": "7000",
+   "Asset Category": "Banking",
+   "CUSIP": "58404D309",
+   "SEDOL": "BNYDKM7",
    "Maturity": "2200-12-31",
    "Coupon": "9"
   },
@@ -939,19 +1004,6 @@
    "SEDOL": "BQ0QJ57",
    "Maturity": "2200-12-31",
    "Coupon": "8.25"
-  },
-  {
-   "Name": "Old National Bancorp/IN",
-   "Ticker": "-",
-   "Identifier": "68003D204",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "8780",
-   "Asset Category": "Banking",
-   "CUSIP": "68003D204",
-   "SEDOL": "BMHSY20",
-   "Maturity": "2200-12-31",
-   "Coupon": "7"
   },
   {
    "Name": "Ready Capital Corp",
@@ -978,6 +1030,19 @@
    "SEDOL": "BW5VPQ2",
    "Maturity": "2031-06-01",
    "Coupon": "9.75"
+  },
+  {
+   "Name": "Saratoga Investment Corp",
+   "Ticker": "-",
+   "Identifier": "80349A851",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "8309",
+   "Asset Category": "Financial Services",
+   "CUSIP": "80349A851",
+   "SEDOL": "BVMC4V9",
+   "Maturity": "2031-02-06",
+   "Coupon": "7.5"
   },
   {
    "Name": "Tsakos Energy Navigation Ltd",
@@ -1043,6 +1108,19 @@
    "SEDOL": "B0PR2S7",
    "Maturity": "2200-12-31",
    "Coupon": "0"
+  },
+  {
+   "Name": "Bread Financial Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "018581801",
+   "Weight": "0.04",
+   "Market Value": "",
+   "Shares Held": "6500",
+   "Asset Category": "Financial Services",
+   "CUSIP": "018581801",
+   "SEDOL": "C0MKKW8",
+   "Maturity": "2200-12-31",
+   "Coupon": "9.375"
   },
   {
    "Name": "Global Ship Lease Inc",
@@ -1113,7 +1191,7 @@
    "Name": "Soluna Holdings Inc",
    "Ticker": "-",
    "Identifier": "583543202",
-   "Weight": "0.02",
+   "Weight": "0.03",
    "Market Value": "",
    "Shares Held": "10064",
    "Asset Category": "Technology & Electronics",
