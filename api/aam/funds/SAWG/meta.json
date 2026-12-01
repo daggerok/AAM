@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T12:23:19.904Z",
+ "generatedAt": "2026-12-01T04:59:22.357Z",
  "ticker": "SAWG",
  "name": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
  "category": "Equity",
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 585,
-  "asOf": "Nov 27 2026",
+  "totalRows": 586,
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

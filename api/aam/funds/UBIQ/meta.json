@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T12:23:19.904Z",
+ "generatedAt": "2026-12-01T04:59:22.357Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -73,8 +73,8 @@
  "officialReturns": null,
  "returns": {
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "mo1": 3.28,
+   "asOfDate": "Nov 30 2026",
+   "mo1": 3.79,
    "qtd": null,
    "ytd": null,
    "yr1": null,
@@ -85,7 +85,7 @@
   },
   "quarterEnd": null,
   "derivedFrom": "derived from Yahoo adjusted market-price closes (estimate), not official NAV returns",
-  "performanceAsOf": "2026-11-27"
+  "performanceAsOf": "2026-11-30"
  },
  "distributions": {
   "frequency": "Annually",
@@ -116,8 +116,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 38,
-  "asOf": "Nov 27 2026",
+  "totalRows": 39,
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
