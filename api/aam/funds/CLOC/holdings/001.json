@@ -125,9 +125,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "2.32",
+   "Weight": "2.34",
    "Market Value": "",
-   "Shares Held": "1440946.59",
+   "Shares Held": "1451989.6",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -330,7 +330,7 @@
    "Coupon": "7.3344"
   },
   {
-   "Name": "Carlyle Direct Lending CLO 2026-2 LLC 6.07403% 07/25/2038",
+   "Name": "Carlyle Direct Lending CLO 2026-2 LLC 6.074% 07/25/2038",
    "Ticker": "-",
    "Identifier": "14290EAC3",
    "Weight": "1.61",
@@ -434,7 +434,7 @@
    "Coupon": "5.274"
   },
   {
-   "Name": "Neuberger Berman Loan Advisers CLO 26 Ltd 5.47624% 10/18/2038",
+   "Name": "Neuberger Berman Loan Advisers CLO 26 Ltd 5.4762% 10/18/2038",
    "Ticker": "-",
    "Identifier": "64131QAN0",
    "Weight": "1.61",
@@ -629,7 +629,7 @@
    "Coupon": "5.4062"
   },
   {
-   "Name": "HPS Loan Management 2021-16 Ltd 5.71803% 01/23/2035",
+   "Name": "HPS Loan Management 2021-16 Ltd 5.718% 01/23/2035",
    "Ticker": "-",
    "Identifier": "40440XAQ4",
    "Weight": "1.25",
@@ -707,7 +707,7 @@
    "Coupon": "6.0425"
   },
   {
-   "Name": "Birch Grove CLO 10 Ltd 5.45592% 01/22/2038",
+   "Name": "Birch Grove CLO 10 Ltd 5.4559% 01/22/2038",
    "Ticker": "-",
    "Identifier": "09090JAA8",
    "Weight": "0.81",
@@ -837,7 +837,7 @@
    "Coupon": "5.824"
   },
   {
-   "Name": "CIFC Funding 2024-II Ltd 5.26592% 04/22/2037",
+   "Name": "CIFC Funding 2024-II Ltd 5.2659% 04/22/2037",
    "Ticker": "-",
    "Identifier": "17181UAL2",
    "Weight": "0.52",

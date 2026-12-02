@@ -18,6 +18,19 @@
  ],
  "rows": [
   {
+   "Name": "Western Alliance Bancorp",
+   "Ticker": "-",
+   "Identifier": "957638406",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "20139",
+   "Asset Category": "Banking",
+   "CUSIP": "957638406",
+   "SEDOL": "BNZJSP3",
+   "Maturity": "2200-12-31",
+   "Coupon": "4.25"
+  },
+  {
    "Name": "Associated Banc-Corp",
    "Ticker": "-",
    "Identifier": "045487600",
@@ -172,19 +185,6 @@
    "SEDOL": "BJGS497",
    "Maturity": "2200-12-31",
    "Coupon": "5.35"
-  },
-  {
-   "Name": "Western Alliance Bancorp",
-   "Ticker": "-",
-   "Identifier": "957638406",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "20139",
-   "Asset Category": "Banking",
-   "CUSIP": "957638406",
-   "SEDOL": "BNZJSP3",
-   "Maturity": "2200-12-31",
-   "Coupon": "4.25"
   },
   {
    "Name": "BAC Capital Trust XIV 4.5562% 09/15/2175",
@@ -447,6 +447,32 @@
    "Coupon": "8.25"
   },
   {
+   "Name": "Adamas Trust Inc",
+   "Ticker": "-",
+   "Identifier": "649604881",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "12441",
+   "Asset Category": "Real Estate",
+   "CUSIP": "649604881",
+   "SEDOL": "BF2FGW1",
+   "Maturity": "2200-12-31",
+   "Coupon": "8"
+  },
+  {
+   "Name": "Atlanticus Holdings Corp",
+   "Ticker": "-",
+   "Identifier": "04914Y409",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "9447",
+   "Asset Category": "Financial Services",
+   "CUSIP": "04914Y409",
+   "SEDOL": "BQ7WWQ0",
+   "Maturity": "2029-01-31",
+   "Coupon": "9.25"
+  },
+  {
    "Name": "Bank of America Corp",
    "Ticker": "-",
    "Identifier": "060505583",
@@ -484,6 +510,19 @@
    "SEDOL": "BN0TTG6",
    "Maturity": "2200-12-31",
    "Coupon": "5.25"
+  },
+  {
+   "Name": "Ellington Financial Inc",
+   "Ticker": "-",
+   "Identifier": "28852N307",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "9819",
+   "Asset Category": "Real Estate",
+   "CUSIP": "28852N307",
+   "SEDOL": "BN7LLV4",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.25"
   },
   {
    "Name": "GasLog Partners LP",
@@ -564,7 +603,7 @@
    "Coupon": "4"
   },
   {
-   "Name": "TSAKOS ENERGY NAVIGATION LTD CUM PFD SER F",
+   "Name": "Tsakos Energy Navigation Ltd",
    "Ticker": "-",
    "Identifier": "G9108L165",
    "Weight": "0.07",
@@ -588,32 +627,6 @@
    "SEDOL": "BMC4Z64",
    "Maturity": "2200-12-31",
    "Coupon": "6.875"
-  },
-  {
-   "Name": "Adamas Trust Inc",
-   "Ticker": "-",
-   "Identifier": "649604881",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "12441",
-   "Asset Category": "Real Estate",
-   "CUSIP": "649604881",
-   "SEDOL": "BF2FGW1",
-   "Maturity": "2200-12-31",
-   "Coupon": "8"
-  },
-  {
-   "Name": "Atlanticus Holdings Corp",
-   "Ticker": "-",
-   "Identifier": "04914Y409",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "9447",
-   "Asset Category": "Financial Services",
-   "CUSIP": "04914Y409",
-   "SEDOL": "BQ7WWQ0",
-   "Maturity": "2029-01-31",
-   "Coupon": "9.25"
   },
   {
    "Name": "BRC Group Holdings Inc",
@@ -640,6 +653,19 @@
    "SEDOL": "BSNNTN7",
    "Maturity": "2200-12-31",
    "Coupon": "8.875"
+  },
+  {
+   "Name": "Chimera Investment Corp",
+   "Ticker": "-",
+   "Identifier": "16934Q604",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "11289",
+   "Asset Category": "Real Estate",
+   "CUSIP": "16934Q604",
+   "SEDOL": "BHRS1F7",
+   "Maturity": "2200-12-31",
+   "Coupon": "8"
   },
   {
    "Name": "Chimera Investment Corp",
@@ -692,19 +718,6 @@
    "SEDOL": "BKLB1T7",
    "Maturity": "2200-12-31",
    "Coupon": "6.9"
-  },
-  {
-   "Name": "Ellington Financial Inc",
-   "Ticker": "-",
-   "Identifier": "28852N307",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "9819",
-   "Asset Category": "Real Estate",
-   "CUSIP": "28852N307",
-   "SEDOL": "BN7LLV4",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.25"
   },
   {
    "Name": "Gladstone Investment Corp",
@@ -798,6 +811,19 @@
    "Coupon": "9"
   },
   {
+   "Name": "Redwood Trust Inc",
+   "Ticker": "-",
+   "Identifier": "758075840",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "9848",
+   "Asset Category": "Real Estate",
+   "CUSIP": "758075840",
+   "SEDOL": "BW5VPQ2",
+   "Maturity": "2031-06-01",
+   "Coupon": "9.75"
+  },
+  {
    "Name": "Rithm Capital Corp",
    "Ticker": "-",
    "Identifier": "64828T300",
@@ -835,6 +861,19 @@
    "SEDOL": "BT06SB7",
    "Maturity": "2200-12-31",
    "Coupon": "5.25"
+  },
+  {
+   "Name": "Saratoga Investment Corp",
+   "Ticker": "-",
+   "Identifier": "80349A851",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "8309",
+   "Asset Category": "Financial Services",
+   "CUSIP": "80349A851",
+   "SEDOL": "BVMC4V9",
+   "Maturity": "2031-02-06",
+   "Coupon": "7.5"
   },
   {
    "Name": "Seapeak LLC",
@@ -913,19 +952,6 @@
    "SEDOL": "B1GH4Y3",
    "Maturity": "2200-12-31",
    "Coupon": "0"
-  },
-  {
-   "Name": "Chimera Investment Corp",
-   "Ticker": "-",
-   "Identifier": "16934Q604",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "11289",
-   "Asset Category": "Real Estate",
-   "CUSIP": "16934Q604",
-   "SEDOL": "BHRS1F7",
-   "Maturity": "2200-12-31",
-   "Coupon": "8"
   },
   {
    "Name": "Ellington Financial Inc",
@@ -1019,32 +1045,6 @@
    "Coupon": "9"
   },
   {
-   "Name": "Redwood Trust Inc",
-   "Ticker": "-",
-   "Identifier": "758075840",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "9848",
-   "Asset Category": "Real Estate",
-   "CUSIP": "758075840",
-   "SEDOL": "BW5VPQ2",
-   "Maturity": "2031-06-01",
-   "Coupon": "9.75"
-  },
-  {
-   "Name": "Saratoga Investment Corp",
-   "Ticker": "-",
-   "Identifier": "80349A851",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "8309",
-   "Asset Category": "Financial Services",
-   "CUSIP": "80349A851",
-   "SEDOL": "BVMC4V9",
-   "Maturity": "2031-02-06",
-   "Coupon": "7.5"
-  },
-  {
    "Name": "Tsakos Energy Navigation Ltd",
    "Ticker": "-",
    "Identifier": "G9108L157",
@@ -1136,6 +1136,19 @@
    "Coupon": "8.75"
   },
   {
+   "Name": "Granite Point Mortgage Trust Inc",
+   "Ticker": "-",
+   "Identifier": "38741L305",
+   "Weight": "0.04",
+   "Market Value": "",
+   "Shares Held": "16753",
+   "Asset Category": "Real Estate",
+   "CUSIP": "38741L305",
+   "SEDOL": "BP4BX15",
+   "Maturity": "2200-12-31",
+   "Coupon": "7"
+  },
+  {
    "Name": "PennantPark Floating Rate Capital Ltd",
    "Ticker": "-",
    "Identifier": "70806A205",
@@ -1160,19 +1173,6 @@
    "SEDOL": "BP96H02",
    "Maturity": "2031-08-31",
    "Coupon": "8"
-  },
-  {
-   "Name": "Granite Point Mortgage Trust Inc",
-   "Ticker": "-",
-   "Identifier": "38741L305",
-   "Weight": "0.03",
-   "Market Value": "",
-   "Shares Held": "16753",
-   "Asset Category": "Real Estate",
-   "CUSIP": "38741L305",
-   "SEDOL": "BP4BX15",
-   "Maturity": "2200-12-31",
-   "Coupon": "7"
   },
   {
    "Name": "Redwood Trust Inc",
