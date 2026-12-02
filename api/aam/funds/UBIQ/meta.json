@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T12:38:30.700Z",
+ "generatedAt": "2026-12-02T22:46:40.656Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -12,7 +12,7 @@
   "inception": "2026-10-05",
   "secYield": 1.12,
   "nav": 26.51,
-  "asOfDate": "2026-11-30"
+  "asOfDate": "2026-12-01"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
@@ -43,21 +43,21 @@
  "nav": {
   "display": "$26.51",
   "value": 26.51,
-  "asOfDate": "Nov 30 2026"
+  "asOfDate": "Dec 01 2026"
  },
  "marketPrice": {
-  "display": "$26.54",
-  "value": 26.54,
-  "asOfDate": "Nov 30 2026"
+  "display": "$26.52",
+  "value": 26.52,
+  "asOfDate": "Dec 01 2026"
  },
  "premiumDiscount": {
-  "display": "0.11%",
-  "value": 0.11
+  "display": "0.04%",
+  "value": 0.04
  },
  "aum": {
-  "display": "$47.99 M",
-  "value": 47985453,
-  "asOfDate": "Nov 30 2026",
+  "display": "$48.24 M",
+  "value": 48241466,
+  "asOfDate": "Dec 01 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -73,8 +73,8 @@
  "officialReturns": null,
  "returns": {
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "mo1": 3.72,
+   "asOfDate": "Dec 02 2026",
+   "mo1": 4.38,
    "qtd": null,
    "ytd": null,
    "yr1": null,
@@ -85,7 +85,7 @@
   },
   "quarterEnd": null,
   "derivedFrom": "derived from Yahoo adjusted market-price closes (estimate), not official NAV returns",
-  "performanceAsOf": "2026-12-01"
+  "performanceAsOf": "2026-12-02"
  },
  "distributions": {
   "frequency": "Annually",
@@ -116,8 +116,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 40,
-  "asOf": "Dec 01 2026",
+  "totalRows": 41,
+  "asOf": "Dec 02 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

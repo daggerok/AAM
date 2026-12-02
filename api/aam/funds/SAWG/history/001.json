@@ -2,7 +2,7 @@
  "ticker": "SAWG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 587,
+ "totalRows": 588,
  "headers": [
   "Date",
   "Close",
@@ -3531,6 +3531,12 @@
    "Close": "24.181999",
    "Adj Close": "24.18",
    "Volume": "100"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "Close": "24.1665",
+   "Adj Close": "24.17",
+   "Volume": "1266"
   }
  ]
 }
