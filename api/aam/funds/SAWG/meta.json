@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:46:40.656Z",
+ "generatedAt": "2026-12-03T16:49:30.964Z",
  "ticker": "SAWG",
  "name": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
   "inception": "2024-07-30",
   "secYield": 0.33,
-  "nav": 24.18,
-  "asOfDate": "2026-12-01"
+  "nav": 24.14,
+  "asOfDate": "2026-12-02"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
@@ -41,23 +41,23 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$24.18",
-  "value": 24.18,
-  "asOfDate": "Dec 01 2026"
+  "display": "$24.14",
+  "value": 24.14,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$24.18",
-  "value": 24.18,
-  "asOfDate": "Dec 01 2026"
+  "display": "$24.17",
+  "value": 24.17,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "0.12%",
+  "value": 0.12
  },
  "aum": {
   "display": "$2.90 M",
-  "value": 2901156,
-  "asOfDate": "Dec 01 2026",
+  "value": 2897100,
+  "asOfDate": "Dec 02 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -150,8 +150,8 @@
   ],
   "pageSize": 250,
   "totalRows": 44,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 588,
-  "asOf": "Dec 02 2026",
+  "totalRows": 589,
+  "asOf": "Dec 03 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

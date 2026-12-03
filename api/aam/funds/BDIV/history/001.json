@@ -2,7 +2,7 @@
  "ticker": "BDIV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 587,
+ "totalRows": 588,
  "headers": [
   "Date",
   "Close",
@@ -3528,9 +3528,15 @@
   },
   {
    "Date": "Dec 02 2026",
+   "Close": "25.152",
+   "Adj Close": "25.15",
+   "Volume": "900"
+  },
+  {
+   "Date": "Dec 03 2026",
    "Close": "25.1516",
    "Adj Close": "25.15",
-   "Volume": "882"
+   "Volume": "84"
   }
  ]
 }

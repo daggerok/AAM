@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:46:40.656Z",
+ "generatedAt": "2026-12-03T16:49:30.964Z",
  "ticker": "SPDV",
  "name": "AAM S&P 500 High Dividend Value ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SPDV",
   "inception": "2017-11-28",
-  "secYield": 3.41,
-  "nav": 41.24,
-  "asOfDate": "2026-12-01"
+  "secYield": 3.4,
+  "nav": 41.44,
+  "asOfDate": "2026-12-02"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SPDV",
@@ -41,34 +41,34 @@
   "net": 0.29
  },
  "nav": {
-  "display": "$41.24",
-  "value": 41.24,
-  "asOfDate": "Dec 01 2026"
+  "display": "$41.44",
+  "value": 41.44,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$41.28",
-  "value": 41.28,
-  "asOfDate": "Dec 01 2026"
+  "display": "$41.45",
+  "value": 41.45,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "0.10%",
-  "value": 0.1
+  "display": "0.02%",
+  "value": 0.02
  },
  "aum": {
-  "display": "$108.25 M",
-  "value": 108254737.5,
-  "asOfDate": "Dec 01 2026",
+  "display": "$109.80 M",
+  "value": 109803810,
+  "asOfDate": "Dec 02 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 3.34,
-  "dividendYieldText": "3.34%",
+  "dividendYield": 3.33,
+  "dividendYieldText": "3.33%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 3.41,
-  "secYieldText": "3.41%",
+  "secYield": 3.4,
+  "secYieldText": "3.40%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 3.41,
-  "unsubsidizedSecYield": 3.41
+  "subsidizedSecYield": 3.4,
+  "unsubsidizedSecYield": 3.4
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -1528,8 +1528,8 @@
   ],
   "pageSize": 250,
   "totalRows": 55,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -1540,8 +1540,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2264,
-  "asOf": "Dec 02 2026",
+  "totalRows": 2265,
+  "asOf": "Dec 03 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

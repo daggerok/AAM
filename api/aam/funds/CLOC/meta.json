@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:46:40.656Z",
+ "generatedAt": "2026-12-03T16:49:30.964Z",
  "ticker": "CLOC",
  "name": "AAM Crescent CLO ETF",
  "category": "Fixed Income",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/CLOC",
   "inception": "2025-10-22",
   "secYield": 6.05,
-  "nav": 24.81,
-  "asOfDate": "2026-12-01"
+  "nav": 24.82,
+  "asOfDate": "2026-12-02"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/CLOC",
@@ -41,23 +41,23 @@
   "net": 0.18
  },
  "nav": {
-  "display": "$24.81",
-  "value": 24.81,
-  "asOfDate": "Dec 01 2026"
+  "display": "$24.82",
+  "value": 24.82,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$24.93",
-  "value": 24.93,
-  "asOfDate": "Dec 01 2026"
+  "display": "$24.94",
+  "value": 24.94,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
   "display": "0.48%",
   "value": 0.48
  },
  "aum": {
-  "display": "$62.03 M",
-  "value": 62029750,
-  "asOfDate": "Dec 01 2026",
+  "display": "$62.04 M",
+  "value": 62044000,
+  "asOfDate": "Dec 02 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -293,8 +293,8 @@
   ],
   "pageSize": 250,
   "totalRows": 64,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -303,8 +303,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 279,
-  "asOf": "Dec 02 2026",
+  "totalRows": 280,
+  "asOf": "Dec 03 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

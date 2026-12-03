@@ -125,9 +125,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "2.34",
+   "Weight": "2.36",
    "Market Value": "",
-   "Shares Held": "1451989.6",
+   "Shares Held": "1462551.75",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -442,7 +442,7 @@
    "Shares Held": "1000000",
    "Asset Category": "Collateralized Loan Obligation",
    "CUSIP": "64131QAN0",
-   "SEDOL": "",
+   "SEDOL": "BPSRVX7",
    "Maturity": "2038-10-18",
    "Coupon": "5.4762"
   },
@@ -715,22 +715,9 @@
    "Shares Held": "500000",
    "Asset Category": "Collateralized Loan Obligation",
    "CUSIP": "09090JAA8",
-   "SEDOL": "",
+   "SEDOL": "BPG4JN6",
    "Maturity": "2038-01-22",
    "Coupon": "5.4559"
-  },
-  {
-   "Name": "Canyon CLO 2025-1 Ltd 6.7925% 04/15/2038",
-   "Ticker": "-",
-   "Identifier": "138919AJ4",
-   "Weight": "0.81",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "138919AJ4",
-   "SEDOL": "BVPCWH8",
-   "Maturity": "2038-04-15",
-   "Coupon": "6.7925"
   },
   {
    "Name": "HPS Loan Management 2026-27 Ltd 5.2025% 04/15/2039",
@@ -783,6 +770,19 @@
    "SEDOL": "",
    "Maturity": "2035-04-20",
    "Coupon": "5.8344"
+  },
+  {
+   "Name": "Canyon CLO 2025-1 Ltd 6.7925% 04/15/2038",
+   "Ticker": "-",
+   "Identifier": "138919AJ4",
+   "Weight": "0.8",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "138919AJ4",
+   "SEDOL": "BVPCWH8",
+   "Maturity": "2038-04-15",
+   "Coupon": "6.7925"
   },
   {
    "Name": "Cedar Funding XIX CLO Ltd 7.068% 01/23/2038",

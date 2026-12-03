@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:46:40.656Z",
+ "generatedAt": "2026-12-03T16:49:30.964Z",
  "ticker": "LODI",
  "name": "AAM SLC Low Duration Income ETF",
  "category": "Fixed Income",
@@ -12,7 +12,7 @@
   "inception": "2024-12-03",
   "secYield": 5.37,
   "nav": 24.81,
-  "asOfDate": "2026-12-01"
+  "asOfDate": "2026-12-02"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
@@ -43,21 +43,21 @@
  "nav": {
   "display": "$24.81",
   "value": 24.81,
-  "asOfDate": "Dec 01 2026"
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$24.85",
-  "value": 24.85,
-  "asOfDate": "Dec 01 2026"
+  "display": "$24.84",
+  "value": 24.84,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "0.16%",
-  "value": 0.16
+  "display": "0.12%",
+  "value": 0.12
  },
  "aum": {
-  "display": "$109.17 M",
-  "value": 109165320,
-  "asOfDate": "Dec 01 2026",
+  "display": "$109.16 M",
+  "value": 109157840,
+  "asOfDate": "Dec 02 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -436,8 +436,8 @@
   ],
   "pageSize": 250,
   "totalRows": 225,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -446,8 +446,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 500,
-  "asOf": "Dec 02 2026",
+  "totalRows": 501,
+  "asOf": "Dec 03 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

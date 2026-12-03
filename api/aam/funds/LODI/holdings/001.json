@@ -34,9 +34,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "1.48",
+   "Weight": "1.5",
    "Market Value": "",
-   "Shares Held": "1612631.25",
+   "Shares Held": "1633144.75",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -83,16 +83,16 @@
    "Coupon": "6.875"
   },
   {
-   "Name": "HGI Re-REMIC Trust 2026-FRR2 6.25% 04/01/2058",
+   "Name": "HGI Re-REMIC Trust 2026-FRR2 6.25% 05/01/2058",
    "Ticker": "-",
    "Identifier": "427940AA9",
-   "Weight": "1.09",
+   "Weight": "1.08",
    "Market Value": "",
-   "Shares Held": "1200000",
+   "Shares Held": "1196897.15",
    "Asset Category": "Commercial MBS",
    "CUSIP": "427940AA9",
    "SEDOL": "",
-   "Maturity": "2058-04-01",
+   "Maturity": "2058-05-01",
    "Coupon": "6.25"
   },
   {
@@ -291,19 +291,6 @@
    "Coupon": "6.99"
   },
   {
-   "Name": "MAD Commercial Mortgage Trust 2025-11MD 5.8183% 10/15/2042",
-   "Ticker": "-",
-   "Identifier": "55616AAE7",
-   "Weight": "0.84",
-   "Market Value": "",
-   "Shares Held": "940000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "55616AAE7",
-   "SEDOL": "",
-   "Maturity": "2042-10-15",
-   "Coupon": "5.8183"
-  },
-  {
    "Name": "NRG Energy Inc 4.45% 06/15/2029",
    "Ticker": "-",
    "Identifier": "629377CL4",
@@ -315,6 +302,19 @@
    "SEDOL": "BJJP149",
    "Maturity": "2029-06-15",
    "Coupon": "4.45"
+  },
+  {
+   "Name": "BlackRock Shasta CLO XIII LLC 5.8925% 07/15/2036",
+   "Ticker": "-",
+   "Identifier": "09263EAA0",
+   "Weight": "0.83",
+   "Market Value": "",
+   "Shares Held": "900000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "09263EAA0",
+   "SEDOL": "",
+   "Maturity": "2036-07-15",
+   "Coupon": "5.8925"
   },
   {
    "Name": "GAM RE-REMIC Trust 2022-FRR3 1.3255% 11/27/2050",
@@ -330,17 +330,17 @@
    "Coupon": "1.3255"
   },
   {
-   "Name": "BlackRock Shasta CLO XIII LLC 5.8925% 07/15/2036",
+   "Name": "MAD Commercial Mortgage Trust 2025-11MD 5.8183% 10/15/2042",
    "Ticker": "-",
-   "Identifier": "09263EAA0",
-   "Weight": "0.82",
+   "Identifier": "55616AAE7",
+   "Weight": "0.83",
    "Market Value": "",
-   "Shares Held": "900000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "09263EAA0",
+   "Shares Held": "940000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "55616AAE7",
    "SEDOL": "",
-   "Maturity": "2036-07-15",
-   "Coupon": "5.8925"
+   "Maturity": "2042-10-15",
+   "Coupon": "5.8183"
   },
   {
    "Name": "Jackson National Life Global Funding 5.35% 01/13/2030",
@@ -1539,38 +1539,12 @@
    "Coupon": "5.0776"
   },
   {
-   "Name": "Carvana Auto Receivables Trust 2024-P4 5.6% 12/10/2032",
-   "Ticker": "-",
-   "Identifier": "14076LAG8",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "395000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "14076LAG8",
-   "SEDOL": "",
-   "Maturity": "2032-12-10",
-   "Coupon": "5.6"
-  },
-  {
-   "Name": "Foundation Finance Trust 2025-3 5.71% 08/15/2052",
-   "Ticker": "-",
-   "Identifier": "35042TAD4",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "413937.9",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "35042TAD4",
-   "SEDOL": "BVSWFG5",
-   "Maturity": "2052-08-15",
-   "Coupon": "5.71"
-  },
-  {
    "Name": "HOWL Securities Trust 2026-HIO1 1% 07/25/2056",
    "Ticker": "-",
    "Identifier": "442935AA0",
    "Weight": "0.36",
    "Market Value": "",
-   "Shares Held": "403975.87",
+   "Shares Held": "402789.58",
    "Asset Category": "Asset Backed Security",
    "CUSIP": "442935AA0",
    "SEDOL": "",
@@ -1604,17 +1578,17 @@
    "Coupon": "9.476"
   },
   {
-   "Name": "Wells Fargo Commercial Mortgage Trust 2016-C37 3.4985% 12/15/2049",
+   "Name": "Carvana Auto Receivables Trust 2024-P4 5.6% 12/10/2032",
    "Ticker": "-",
-   "Identifier": "95000PAX2",
-   "Weight": "0.36",
+   "Identifier": "14076LAG8",
+   "Weight": "0.35",
    "Market Value": "",
-   "Shares Held": "400000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "95000PAX2",
-   "SEDOL": "BVSVTK4",
-   "Maturity": "2049-12-15",
-   "Coupon": "3.4985"
+   "Shares Held": "395000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "14076LAG8",
+   "SEDOL": "",
+   "Maturity": "2032-12-10",
+   "Coupon": "5.6"
   },
   {
    "Name": "Citigroup Commercial Mortgage Trust 2016-C1 4.9008% 05/10/2049",
@@ -1630,6 +1604,19 @@
    "Coupon": "4.9008"
   },
   {
+   "Name": "Foundation Finance Trust 2025-3 5.71% 08/15/2052",
+   "Ticker": "-",
+   "Identifier": "35042TAD4",
+   "Weight": "0.35",
+   "Market Value": "",
+   "Shares Held": "413937.9",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "35042TAD4",
+   "SEDOL": "BVSWFG5",
+   "Maturity": "2052-08-15",
+   "Coupon": "5.71"
+  },
+  {
    "Name": "Glencore Funding LLC 4.907% 04/01/2028",
    "Ticker": "-",
    "Identifier": "378272BY3",
@@ -1641,6 +1628,19 @@
    "SEDOL": "BMHSF05",
    "Maturity": "2028-04-01",
    "Coupon": "4.907"
+  },
+  {
+   "Name": "Wells Fargo Commercial Mortgage Trust 2016-C37 3.4985% 12/15/2049",
+   "Ticker": "-",
+   "Identifier": "95000PAX2",
+   "Weight": "0.35",
+   "Market Value": "",
+   "Shares Held": "400000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "95000PAX2",
+   "SEDOL": "BVSVTK4",
+   "Maturity": "2049-12-15",
+   "Coupon": "3.4985"
   },
   {
    "Name": "COLT 2025-12 Mortgage Loan Trust 5.681% 01/26/2071",
@@ -1799,19 +1799,6 @@
    "Coupon": "5.9925"
   },
   {
-   "Name": "BBCMS Mortgage Trust 2024-5C25 6.643% 03/15/2057",
-   "Ticker": "-",
-   "Identifier": "05554VAG5",
-   "Weight": "0.32",
-   "Market Value": "",
-   "Shares Held": "350000",
-   "Asset Category": "Mortgage Backed Security",
-   "CUSIP": "05554VAG5",
-   "SEDOL": "",
-   "Maturity": "2057-03-15",
-   "Coupon": "6.643"
-  },
-  {
    "Name": "Morgan Stanley Capital I Trust 2018-L1 4.9381% 10/15/2051",
    "Ticker": "-",
    "Identifier": "61691QAK4",
@@ -1836,6 +1823,19 @@
    "SEDOL": "",
    "Maturity": "2050-03-01",
    "Coupon": "2.5637"
+  },
+  {
+   "Name": "BBCMS Mortgage Trust 2024-5C25 6.643% 03/15/2057",
+   "Ticker": "-",
+   "Identifier": "05554VAG5",
+   "Weight": "0.31",
+   "Market Value": "",
+   "Shares Held": "350000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "05554VAG5",
+   "SEDOL": "",
+   "Maturity": "2057-03-15",
+   "Coupon": "6.643"
   },
   {
    "Name": "Carval Clo XII-C Ltd 5.9844% 07/20/2038",
