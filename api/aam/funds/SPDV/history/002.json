@@ -2,7 +2,7 @@
  "ticker": "SPDV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2265,
+ "totalRows": 2266,
  "headers": [
   "Date",
   "Close",

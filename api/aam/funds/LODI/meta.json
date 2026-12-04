@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T16:49:30.964Z",
+ "generatedAt": "2026-12-04T22:09:10.561Z",
  "ticker": "LODI",
  "name": "AAM SLC Low Duration Income ETF",
  "category": "Fixed Income",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
   "inception": "2024-12-03",
   "secYield": 5.37,
-  "nav": 24.81,
-  "asOfDate": "2026-12-02"
+  "nav": 24.82,
+  "asOfDate": "2026-12-03"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
@@ -41,23 +41,23 @@
   "net": 0.15
  },
  "nav": {
-  "display": "$24.81",
-  "value": 24.81,
-  "asOfDate": "Dec 02 2026"
+  "display": "$24.82",
+  "value": 24.82,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$24.84",
-  "value": 24.84,
-  "asOfDate": "Dec 02 2026"
+  "display": "$24.85",
+  "value": 24.85,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
   "display": "0.12%",
   "value": 0.12
  },
  "aum": {
-  "display": "$109.16 M",
-  "value": 109157840,
-  "asOfDate": "Dec 02 2026",
+  "display": "$109.20 M",
+  "value": 109199640,
+  "asOfDate": "Dec 03 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -67,7 +67,7 @@
   "secYield": 5.37,
   "secYieldText": "5.37%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 5.61,
+  "subsidizedSecYield": 5.62,
   "unsubsidizedSecYield": 5.37
  },
  "officialReturns": {
@@ -435,9 +435,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 225,
-  "asOfDate": "2026-12-03",
-  "asOf": "Dec 03 2026",
+  "totalRows": 226,
+  "asOfDate": "2026-12-04",
+  "asOf": "Dec 04 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -446,8 +446,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 501,
-  "asOf": "Dec 03 2026",
+  "totalRows": 502,
+  "asOf": "Dec 04 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

@@ -2,7 +2,7 @@
  "ticker": "SAWS",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 589,
+ "totalRows": 590,
  "headers": [
   "Date",
   "Close",
@@ -3540,9 +3540,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "21.878799",
+   "Close": "21.879",
    "Adj Close": "21.88",
-   "Volume": "1054"
+   "Volume": "1100"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "22.0058",
+   "Adj Close": "22.01",
+   "Volume": "2571"
   }
  ]
 }

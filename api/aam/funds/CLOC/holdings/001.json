@@ -70,6 +70,19 @@
    "Coupon": "6.674"
   },
   {
+   "Name": "Silver Point SCF CLO V Ltd 5.7844% 04/20/2038",
+   "Ticker": "-",
+   "Identifier": "827916AC1",
+   "Weight": "2.42",
+   "Market Value": "",
+   "Shares Held": "1500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "827916AC1",
+   "SEDOL": "",
+   "Maturity": "2038-04-20",
+   "Coupon": "5.7844"
+  },
+  {
    "Name": "Cerberus Loan Funding 50 LLC 6.6425% 07/15/2037",
    "Ticker": "-",
    "Identifier": "15673UAE7",
@@ -83,23 +96,10 @@
    "Coupon": "6.6425"
   },
   {
-   "Name": "Silver Point SCF CLO V Ltd 5.7844% 04/20/2038",
-   "Ticker": "-",
-   "Identifier": "827916AC1",
-   "Weight": "2.41",
-   "Market Value": "",
-   "Shares Held": "1500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "827916AC1",
-   "SEDOL": "",
-   "Maturity": "2038-04-20",
-   "Coupon": "5.7844"
-  },
-  {
    "Name": "Golub Capital Partners CLO 59M Ltd 5.6844% 04/20/2037",
    "Ticker": "-",
    "Identifier": "381936AC7",
-   "Weight": "2.4",
+   "Weight": "2.41",
    "Market Value": "",
    "Shares Held": "1500000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -125,9 +125,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "2.36",
+   "Weight": "2.37",
    "Market Value": "",
-   "Shares Held": "1462551.75",
+   "Shares Held": "1472774.35",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -252,19 +252,6 @@
    "Coupon": "6.9844"
   },
   {
-   "Name": "Cerberus Loan Funding XLIII LLC 8.2925% 10/15/2035",
-   "Ticker": "-",
-   "Identifier": "156945AS6",
-   "Weight": "1.62",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "156945AS6",
-   "SEDOL": "",
-   "Maturity": "2035-10-15",
-   "Coupon": "8.2925"
-  },
-  {
    "Name": "Polus US Clo III Ltd 6.1344% 01/20/2039",
    "Ticker": "-",
    "Identifier": "73163AAE7",
@@ -341,6 +328,19 @@
    "SEDOL": "",
    "Maturity": "2038-07-25",
    "Coupon": "6.074"
+  },
+  {
+   "Name": "Cerberus Loan Funding XLIII LLC 8.2925% 10/15/2035",
+   "Ticker": "-",
+   "Identifier": "156945AS6",
+   "Weight": "1.61",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "156945AS6",
+   "SEDOL": "",
+   "Maturity": "2035-10-15",
+   "Coupon": "8.2925"
   },
   {
    "Name": "Flatiron CLO 26 Ltd 5.3725% 01/15/2038",
@@ -512,19 +512,6 @@
    "Coupon": "7.168"
   },
   {
-   "Name": "Madison Park Funding LXIX Ltd 8.824% 07/25/2037",
-   "Ticker": "-",
-   "Identifier": "55822VAL5",
-   "Weight": "1.6",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "55822VAL5",
-   "SEDOL": "",
-   "Maturity": "2037-07-25",
-   "Coupon": "8.824"
-  },
-  {
    "Name": "Neuberger Berman Loan Advisers CLO 47 Ltd 6.8389% 04/16/2035",
    "Ticker": "-",
    "Identifier": "64135DAQ8",
@@ -551,6 +538,19 @@
    "Coupon": "6.9344"
   },
   {
+   "Name": "Madison Park Funding LXIX Ltd 8.824% 07/25/2037",
+   "Ticker": "-",
+   "Identifier": "55822VAL5",
+   "Weight": "1.59",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "55822VAL5",
+   "SEDOL": "",
+   "Maturity": "2037-07-25",
+   "Coupon": "8.824"
+  },
+  {
    "Name": "Silver Point CLO 9 Ltd 9.0425% 03/31/2038",
    "Ticker": "-",
    "Identifier": "82809VAL6",
@@ -567,7 +567,7 @@
    "Name": "HPS Loan Management 2024-22 Ltd 6.9844% 10/20/2037",
    "Ticker": "-",
    "Identifier": "40444YAJ4",
-   "Weight": "1.54",
+   "Weight": "1.53",
    "Market Value": "",
    "Shares Held": "950000",
    "Asset Category": "Collateralized Loan Obligation",

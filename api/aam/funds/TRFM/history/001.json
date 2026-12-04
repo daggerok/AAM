@@ -2,7 +2,7 @@
  "ticker": "TRFM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1105,
+ "totalRows": 1106,
  "headers": [
   "Date",
   "Close",
