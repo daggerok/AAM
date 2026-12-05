@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:09:10.561Z",
+ "generatedAt": "2026-12-05T09:08:25.467Z",
  "ticker": "PFLD",
  "name": "AAM Low Duration Preferred & Income Securities ETF",
  "category": "Preferred & Hybrid Securities",
@@ -1217,8 +1217,8 @@
   ],
   "pageSize": 250,
   "totalRows": 341,
-  "asOfDate": "2026-12-04",
-  "asOf": "Dec 04 2026",
+  "asOfDate": "2026-12-07",
+  "asOf": "Dec 07 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:09:10.561Z",
+ "generatedAt": "2026-12-05T09:08:25.467Z",
  "ticker": "BDIV",
  "name": "AAM Brentview Dividend Growth ETF",
  "category": "Equity",
@@ -488,8 +488,8 @@
   ],
   "pageSize": 250,
   "totalRows": 36,
-  "asOfDate": "2026-12-04",
-  "asOf": "Dec 04 2026",
+  "asOfDate": "2026-12-07",
+  "asOf": "Dec 07 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -498,8 +498,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 588,
-  "asOf": "Dec 03 2026",
+  "totalRows": 589,
+  "asOf": "Dec 04 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

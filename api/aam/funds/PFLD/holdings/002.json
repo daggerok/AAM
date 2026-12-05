@@ -1123,19 +1123,6 @@
    "Coupon": "8.75"
   },
   {
-   "Name": "Granite Point Mortgage Trust Inc",
-   "Ticker": "-",
-   "Identifier": "38741L305",
-   "Weight": "0.04",
-   "Market Value": "",
-   "Shares Held": "16617",
-   "Asset Category": "Real Estate",
-   "CUSIP": "38741L305",
-   "SEDOL": "BP4BX15",
-   "Maturity": "2200-12-31",
-   "Coupon": "7"
-  },
-  {
    "Name": "Medallion Bank/Salt Lake City UT",
    "Ticker": "-",
    "Identifier": "58404D309",
@@ -1173,6 +1160,19 @@
    "SEDOL": "BP96H02",
    "Maturity": "2031-08-31",
    "Coupon": "8"
+  },
+  {
+   "Name": "Granite Point Mortgage Trust Inc",
+   "Ticker": "-",
+   "Identifier": "38741L305",
+   "Weight": "0.03",
+   "Market Value": "",
+   "Shares Held": "16617",
+   "Asset Category": "Real Estate",
+   "CUSIP": "38741L305",
+   "SEDOL": "BP4BX15",
+   "Maturity": "2200-12-31",
+   "Coupon": "7"
   },
   {
    "Name": "Redwood Trust Inc",
