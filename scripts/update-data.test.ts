@@ -604,6 +604,11 @@ describe('pipeline', () => {
       // three mocked bars over 15 months (the benchmarks answer the same ones; two events in the last 12 months: semiannual): the 1y horizon has a bar, so perf1y is 8.33 and vsSpy1y 0 against the same bars; the longer horizons and the 252-return statistics are null (never 0), the common date is set; a row without a chart has no common date
       expect([tickerOf(index, 'SPDV').metrics.perf1y, tickerOf(index, 'SPDV').metrics.vsSpy1y, tickerOf(index, 'SPDV').metrics.beta1ySpy, tickerOf(index, 'SPDV').metrics.benchmarkAsOf]).toEqual([8.33, 0, null, '2026-06-30']);
       expect([typeof tickerOf(index, 'SPDV').metrics.athPrice, tickerOf(index, 'SPDV').metrics.athBasis]).toEqual(['number', expect.stringMatching(/^daily closes since \d{4}-\d{2}-\d{2}$/)]);
+      // ranges.json (shared price-ranges block) from the same Yahoo daily chart, one entry per updated fund; the second identical run below covers its bytes
+      const ranges = await Bun.file(new URL('ranges.json', root)).json();
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['CLOC', 'PFLD', 'SPDV']]);
+      // the mock's closes 24, 25, 26 on 2025-06-30, 2025-12-31 and 2026-06-30: 6M starts 2025-12-30 (25, 26), 1Y on the first bar (24), 2Y and longer null
+      expect(ranges.ranges.SPDV).toEqual({ asOf: '2026-06-30', close: 26, since: '2025-06-30', low: [26, 26, 26, 25, 24, null, null, null, null], high: [26, 26, 26, 26, 26, null, null, null, null] });
       for (const f of old.funds.filter((f: { ticker: string }) => !summary.processed.includes(f.ticker))) { expect(rangeless(tickerOf(index, f.ticker))).toEqual(rangeless(f)); expect(after[`funds/${f.ticker}/meta.json`]).toBe(before[`funds/${f.ticker}/meta.json`]); }
       expect((await Bun.file(new URL('funds/CLOC/meta.json', root)).json()).yields.secYield).toBe(5.77);
       expect((await Bun.file(new URL('funds/CLOC/meta.json', root)).json()).expenseRatio).toEqual({ display: '0.18%', value: .18, gross: .49, net: .18 });
@@ -673,6 +678,7 @@ describe('pipeline 2', () => {
   test('a failed detail page or an older N-PORT keeps the whole fund as published (no mixed columns)', async () => {
     await testFeed(async (dir, root, base) => {
       await main(integrationEnv, { root, fetcher: base, now: fixedNow }); const before = await snapshot(dir);
+      expect(Object.keys(before)).toContain('ranges.json'); // the snapshot checks below cover its bytes
       const noDetail: Fetcher = async (url, init) => {
         if (url === 'https://www.aamlive.com/ETF/Detail/SPDV' && init?.method !== 'POST') return new Response('down', { status: 403 });
         if (url.includes('finance/chart/SPDV')) return Response.json({ chart: { result: [{ meta: { regularMarketPrice: 40, regularMarketTime: 1790726400 }, timestamp: [1790726400], indicators: { quote: [{ close: [40], volume: [1] }], adjclose: [{ adjclose: [40] }] } }] } });
