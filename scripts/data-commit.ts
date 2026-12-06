@@ -224,11 +224,17 @@ function lookAtTip(o: DataCommitOptions, head: string): { squash: boolean; why: 
 
 export function dataCommit(o: DataCommitOptions): DataCommitResult {
   if (!o.paths.length) throw new Error('name the data paths to commit, e.g. api/<slug>');
-  const paths = o.paths.map((p) => {
+  const named = o.paths.map((p) => {
     const rel = isAbsolute(p) ? relative(o.cwd, p) : p;
     if (!rel || rel.startsWith('..') || isAbsolute(rel)) throw new Error(`${p} is outside the repo ${o.cwd}`);
     return rel;
   });
+  // each path once; a path that neither exists nor is tracked is left out (git add and commit fail on a pathspec that matches nothing)
+  const paths = named.filter((p, i) => named.indexOf(p) === i && (existsSync(join(o.cwd, p)) || git(o.cwd, ['ls-files', '--', p]).out !== ''));
+  if (!paths.length) {
+    o.log(`no data change (none of ${named.join(' ')} exists)`);
+    return { state: 'no-change', putBack: [], changed: [], squashed: false, squashCount: 0, squashWhy: 'no commit, no squash' };
+  }
   const current = must(o.cwd, ['branch', '--show-current']);
   if (current !== o.branch) throw new Error(`the checkout is on '${current || 'detached HEAD'}', not ${o.branch}: refusing to commit data there`);
   const head = must(o.cwd, ['rev-parse', 'HEAD']);
