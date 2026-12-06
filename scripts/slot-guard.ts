@@ -66,7 +66,7 @@ function parseDays(field: string): number[] | null {
     if (a > 7 || b > 7 || a > b) return null;
     for (let d = a; d <= b; d++) out.add(d % 7);
   }
-  return [...out];
+  return Array.from(out);
 }
 
 /** The planned starts of a workflow file: every `- cron: '<m> <h> * * <days>'` line that is followed by `timezone: America/New_York`.
@@ -109,7 +109,7 @@ export function slotOf(now: Date, planned: Planned[]): Slot {
 
 /** Quiet time in minutes: a quarter of the smallest distance between two planned minutes of the day, at most QUIET_MAX. */
 export function quietMinutes(planned: Planned[]): number {
-  const m = [...new Set(planned.map((p) => p.minute))].sort((a, b) => a - b);
+  const m = Array.from(new Set(planned.map((p) => p.minute))).sort((a, b) => a - b);
   let gap = Infinity;
   for (let i = 1; i < m.length; i++) gap = Math.min(gap, m[i] - m[i - 1]);
   return Math.min(QUIET_MAX, Math.floor(gap / 4));
