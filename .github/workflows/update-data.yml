@@ -186,21 +186,10 @@ jobs:
         if: ${{ !cancelled() }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          SQUASH_AFTER: ${{ vars.SQUASH_AFTER }}
         run: |
-          git add api/aam
-          if git diff --cached --quiet -- api/aam; then
-            echo "api/aam is already up to date"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore(data): refresh AAM ETF feed"
-          # Runtime-only auth; no token/header stored in URL, file or Git config.
-          push() { git -c credential.helper= -c credential.helper='!f() { if test "$1" = get; then printf "username=x-access-token\npassword=%s\n" "$GITHUB_TOKEN"; fi; }; f' push; }
-          # main may have moved while the updater ran (merges, other pushes): rebase the data commit and retry
-          for attempt in 1 2 3 4; do
-            push && exit 0
-            echo "push rejected: rebasing onto origin/${GITHUB_REF_NAME} (attempt ${attempt})"
-            git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
-          done
-          exit 1
+          # shared block: values that did not change commit nothing, 10+ data commits at the tip become one, one message,
+          # the token reaches git only for the push, main moved -> rebase and retry
+          bun ./scripts/data-commit.ts api/aam
