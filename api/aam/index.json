@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T02:57:49.315Z",
- "catalogReadAt": "2026-12-06T02:57:49.315Z",
+ "generatedAt": "2026-12-06T02:59:17.113Z",
+ "catalogReadAt": "2026-12-06T02:59:17.113Z",
  "source": {
   "provider": "AAM ETFs",
   "site": "https://www.aamlive.com",
@@ -1153,7 +1153,7 @@
     "beta1ySpy": 1.79,
     "corr1ySpy": 0.88,
     "upCapture3ySpy": 120.79,
-    "downCapture3ySpy": 139.32,
+    "downCapture3ySpy": 139.33,
     "relStrength3mSpy": -6.55,
     "stressReturnSpy": -25.12,
     "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
