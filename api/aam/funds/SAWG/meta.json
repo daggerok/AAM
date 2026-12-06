@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:08:25.467Z",
+ "generatedAt": "2026-12-06T02:57:49.315Z",
  "ticker": "SAWG",
  "name": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
   "inception": "2024-07-30",
-  "secYield": 0.33,
-  "nav": 24.22,
-  "asOfDate": "2026-12-03"
+  "secYield": 0.34,
+  "nav": 23.92,
+  "asOfDate": "2026-12-04"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
@@ -41,34 +41,34 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$24.22",
-  "value": 24.22,
-  "asOfDate": "Dec 03 2026"
+  "display": "$23.92",
+  "value": 23.92,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$24.23",
-  "value": 24.23,
-  "asOfDate": "Dec 03 2026"
+  "display": "$23.95",
+  "value": 23.95,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04
+  "display": "0.13%",
+  "value": 0.13
  },
  "aum": {
-  "display": "$2.91 M",
-  "value": 2906940,
-  "asOfDate": "Dec 03 2026",
+  "display": "$2.87 M",
+  "value": 2870832,
+  "asOfDate": "Dec 04 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 0.25,
   "dividendYieldText": "0.25%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 0.33,
-  "secYieldText": "0.33%",
+  "secYield": 0.34,
+  "secYieldText": "0.34%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 0.33,
-  "unsubsidizedSecYield": 0.33
+  "subsidizedSecYield": 0.34,
+  "unsubsidizedSecYield": 0.34
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",

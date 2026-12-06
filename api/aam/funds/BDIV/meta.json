@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:08:25.467Z",
+ "generatedAt": "2026-12-06T02:57:49.315Z",
  "ticker": "BDIV",
  "name": "AAM Brentview Dividend Growth ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/BDIV",
   "inception": "2024-07-30",
   "secYield": 1.19,
-  "nav": 25.1,
-  "asOfDate": "2026-12-03"
+  "nav": 24.94,
+  "asOfDate": "2026-12-04"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/BDIV",
@@ -41,23 +41,23 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$25.10",
-  "value": 25.1,
-  "asOfDate": "Dec 03 2026"
+  "display": "$24.94",
+  "value": 24.94,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$25.09",
-  "value": 25.09,
-  "asOfDate": "Dec 03 2026"
+  "display": "$24.95",
+  "value": 24.95,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "-0.04%",
-  "value": -0.04
+  "display": "0.04%",
+  "value": 0.04
  },
  "aum": {
-  "display": "$7.28 M",
-  "value": 7279725,
-  "asOfDate": "Dec 03 2026",
+  "display": "$7.23 M",
+  "value": 7233644,
+  "asOfDate": "Dec 04 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:08:25.467Z",
+ "generatedAt": "2026-12-06T02:57:49.315Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
   "inception": "2026-10-05",
   "secYield": 1.12,
-  "nav": 26.44,
-  "asOfDate": "2026-12-03"
+  "nav": 26.35,
+  "asOfDate": "2026-12-04"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
@@ -41,23 +41,23 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$26.44",
-  "value": 26.44,
-  "asOfDate": "Dec 03 2026"
+  "display": "$26.35",
+  "value": 26.35,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$26.44",
-  "value": 26.44,
-  "asOfDate": "Dec 03 2026"
+  "display": "$26.36",
+  "value": 26.36,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "0.04%",
+  "value": 0.04
  },
  "aum": {
-  "display": "$48.38 M",
-  "value": 48377331,
-  "asOfDate": "Dec 03 2026",
+  "display": "$48.22 M",
+  "value": 48218121,
+  "asOfDate": "Dec 04 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
