@@ -2,7 +2,7 @@
  "ticker": "PFLD",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1769,
+ "totalRows": 1770,
  "headers": [
   "Date",
   "Close",

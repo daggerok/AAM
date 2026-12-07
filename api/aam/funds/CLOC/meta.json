@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:57:49.315Z",
+ "generatedAt": "2026-12-07T20:35:47.459Z",
  "ticker": "CLOC",
  "name": "AAM Crescent CLO ETF",
  "category": "Fixed Income",
@@ -303,8 +303,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 281,
-  "asOf": "Dec 04 2026",
+  "totalRows": 282,
+  "asOf": "Dec 07 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

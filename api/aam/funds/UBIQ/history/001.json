@@ -2,7 +2,7 @@
  "ticker": "UBIQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 43,
+ "totalRows": 44,
  "headers": [
   "Date",
   "Close",
@@ -267,6 +267,12 @@
    "Close": "26.360001",
    "Adj Close": "26.36",
    "Volume": "16600"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "26.57",
+   "Adj Close": "26.57",
+   "Volume": "3229"
   }
  ]
 }

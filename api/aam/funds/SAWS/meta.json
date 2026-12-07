@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:57:49.315Z",
+ "generatedAt": "2026-12-07T20:35:47.459Z",
  "ticker": "SAWS",
  "name": "AAM Sawgrass U.S. Small Cap Quality Growth ETF",
  "category": "Equity",
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 590,
-  "asOf": "Dec 04 2026",
+  "totalRows": 591,
+  "asOf": "Dec 07 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
