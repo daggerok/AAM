@@ -609,6 +609,10 @@ describe('pipeline', () => {
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['CLOC', 'PFLD', 'SPDV']]);
       // the mock's closes 24, 25, 26 on 2025-06-30, 2025-12-31 and 2026-06-30: 6M starts 2025-12-30 (25, 26), 1Y on the first bar (24), 2Y and longer null
       expect(ranges.ranges.SPDV).toEqual({ asOf: '2026-06-30', close: 26, since: '2025-06-30', low: [26, 26, 26, 25, 24, null, null, null, null], high: [26, 26, 26, 26, 26, null, null, null, null] });
+      const candles = await Bun.file(new URL('candles.json', root)).json();
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['CLOC', 'PFLD', 'SPDV']]);
+      // the same three closes: D is the three bars, W and M hold only the last one (2026-06-29 is a Monday), Q skips 2026-01-01, Y 2025 holds the first two, ath is the 25 of 2025-12-31 before both months
+      expect(candles.candles.SPDV).toEqual({ asOf: '2026-06-30', close: 26, since: '2025-06-30', D: [['2025-06-30', 24, 24, 24], ['2025-12-31', 25, 25, 25], ['2026-06-30', 26, 26, 26]], W: [null, null, ['2026-06-29', 26, 26, 26]], M: [null, null, ['2026-06-01', 26, 26, 26]], Q: [['2025-10-01', 25, 25, 25], null, ['2026-04-01', 26, 26, 26]], Y: [null, ['2025-01-01', 24, 25, 25], ['2026-01-01', 26, 26, 26]], ath: [[25, '2025-12-31'], [25, '2025-12-31']] });
       for (const f of old.funds.filter((f: { ticker: string }) => !summary.processed.includes(f.ticker))) { expect(rangeless(tickerOf(index, f.ticker))).toEqual(rangeless(f)); expect(after[`funds/${f.ticker}/meta.json`]).toBe(before[`funds/${f.ticker}/meta.json`]); }
       expect((await Bun.file(new URL('funds/CLOC/meta.json', root)).json()).yields.secYield).toBe(5.77);
       expect((await Bun.file(new URL('funds/CLOC/meta.json', root)).json()).expenseRatio).toEqual({ display: '0.18%', value: .18, gross: .49, net: .18 });
