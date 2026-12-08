@@ -2,7 +2,7 @@
  "ticker": "CLOC",
  "page": 1,
  "pageSize": 250,
- "totalRows": 64,
+ "totalRows": 65,
  "headers": [
   "Name",
   "Ticker",
@@ -31,19 +31,6 @@
    "Coupon": "6.774"
   },
   {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "2.43",
-   "Market Value": "",
-   "Shares Held": "1506150.75",
-   "Asset Category": "Cash & Other",
-   "CUSIP": "",
-   "SEDOL": "",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
    "Name": "Birch Grove CLO 16 Ltd 5.268% 04/23/2039",
    "Ticker": "-",
    "Identifier": "090971AA0",
@@ -68,19 +55,6 @@
    "SEDOL": "BQT2L50",
    "Maturity": "2038-07-15",
    "Coupon": "5.5425"
-  },
-  {
-   "Name": "Silver Point SCF CLO V Ltd 5.7844% 04/20/2038",
-   "Ticker": "-",
-   "Identifier": "827916AC1",
-   "Weight": "2.42",
-   "Market Value": "",
-   "Shares Held": "1500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "827916AC1",
-   "SEDOL": "",
-   "Maturity": "2038-04-20",
-   "Coupon": "5.7844"
   },
   {
    "Name": "Cerberus Loan Funding 50 LLC 6.6425% 07/15/2037",
@@ -122,6 +96,19 @@
    "Coupon": "6.674"
   },
   {
+   "Name": "Silver Point SCF CLO V Ltd 5.7844% 04/20/2038",
+   "Ticker": "-",
+   "Identifier": "827916AC1",
+   "Weight": "2.41",
+   "Market Value": "",
+   "Shares Held": "1500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "827916AC1",
+   "SEDOL": "",
+   "Maturity": "2038-04-20",
+   "Coupon": "5.7844"
+  },
+  {
    "Name": "Palmer Square CLO 2021-3 Ltd 6.8425% 10/15/2038",
    "Ticker": "-",
    "Identifier": "69688FAW0",
@@ -148,10 +135,23 @@
    "Coupon": "6.6844"
   },
   {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "2.04",
+   "Market Value": "",
+   "Shares Held": "1266177.77",
+   "Asset Category": "Cash & Other",
+   "CUSIP": "",
+   "SEDOL": "",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Abry Liquid Credit CLO 2026-3 Ltd 6.8844% 04/20/2039",
    "Ticker": "-",
    "Identifier": "00384AAJ2",
-   "Weight": "2.03",
+   "Weight": "2.02",
    "Market Value": "",
    "Shares Held": "1250000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -164,7 +164,7 @@
    "Name": "Arini US Clo VIII Ltd 6.4333% 10/15/2039",
    "Ticker": "-",
    "Identifier": "04040JAJ1",
-   "Weight": "2.02",
+   "Weight": "2.01",
    "Market Value": "",
    "Shares Held": "1250000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -720,19 +720,6 @@
    "Coupon": "5.4559"
   },
   {
-   "Name": "HPS Loan Management 2026-27 Ltd 5.2025% 04/15/2039",
-   "Ticker": "-",
-   "Identifier": "403970AA4",
-   "Weight": "0.81",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "403970AA4",
-   "SEDOL": "BR1FF07",
-   "Maturity": "2039-04-15",
-   "Coupon": "5.2025"
-  },
-  {
    "Name": "Lighthouse Park CLO Ltd 6.574% 10/24/2037",
    "Ticker": "-",
    "Identifier": "53229VAG0",
@@ -798,6 +785,19 @@
    "Coupon": "5.724"
   },
   {
+   "Name": "HPS Loan Management 2026-27 Ltd 5.2025% 04/15/2039",
+   "Ticker": "-",
+   "Identifier": "403970AA4",
+   "Weight": "0.8",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "403970AA4",
+   "SEDOL": "BR1FF07",
+   "Maturity": "2039-04-15",
+   "Coupon": "5.2025"
+  },
+  {
    "Name": "Magnetite XXXIV Ltd 6.5925% 01/15/2038",
    "Ticker": "-",
    "Identifier": "55952MAU7",
@@ -848,6 +848,19 @@
    "SEDOL": "BNYG4R9",
    "Maturity": "2037-04-22",
    "Coupon": "5.2659"
+  },
+  {
+   "Name": "Palmer Square Loan Funding 2026-2 Ltd 6.55755% 01/15/2035",
+   "Ticker": "-",
+   "Identifier": "69704RAG9",
+   "Weight": "0.4",
+   "Market Value": "",
+   "Shares Held": "250000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "69704RAG9",
+   "SEDOL": "",
+   "Maturity": "2035-01-15",
+   "Coupon": "6.5576"
   }
  ]
 }

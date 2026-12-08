@@ -21,9 +21,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "1.5",
+   "Weight": "1.52",
    "Market Value": "",
-   "Shares Held": "5344454.55",
+   "Shares Held": "5399166.04",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -86,7 +86,7 @@
    "Name": "Goldman Sachs Group Inc/The 6.5% 02/10/2175",
    "Ticker": "-",
    "Identifier": "38141GF66",
-   "Weight": "1.02",
+   "Weight": "1.03",
    "Market Value": "",
    "Shares Held": "3750000",
    "Asset Category": "Financial Services",
@@ -268,7 +268,7 @@
    "Name": "Citigroup Inc 6.625% 05/15/2175",
    "Ticker": "-",
    "Identifier": "172967QJ3",
-   "Weight": "0.77",
+   "Weight": "0.76",
    "Market Value": "",
    "Shares Held": "2760000",
    "Asset Category": "Banking",
@@ -294,7 +294,7 @@
    "Name": "Truist Financial Corp 6.669% 03/01/2175",
    "Ticker": "-",
    "Identifier": "89832QAD1",
-   "Weight": "0.74",
+   "Weight": "0.75",
    "Market Value": "",
    "Shares Held": "2665000",
    "Asset Category": "Banking",
@@ -341,19 +341,6 @@
    "SEDOL": "C0874S7",
    "Maturity": "2056-10-06",
    "Coupon": "7.1"
-  },
-  {
-   "Name": "NextEra Energy Capital Holdings Inc 6.375% 08/15/2055",
-   "Ticker": "-",
-   "Identifier": "65339KDE7",
-   "Weight": "0.66",
-   "Market Value": "",
-   "Shares Held": "2350000",
-   "Asset Category": "Utility",
-   "CUSIP": "65339KDE7",
-   "SEDOL": "BRXZ4K8",
-   "Maturity": "2055-08-15",
-   "Coupon": "6.375"
   },
   {
    "Name": "PG&E Corp 7.375% 03/15/2055",
@@ -458,6 +445,19 @@
    "SEDOL": "BPK6RS9",
    "Maturity": "2200-12-31",
    "Coupon": "7.5"
+  },
+  {
+   "Name": "NextEra Energy Capital Holdings Inc 6.375% 08/15/2055",
+   "Ticker": "-",
+   "Identifier": "65339KDE7",
+   "Weight": "0.65",
+   "Market Value": "",
+   "Shares Held": "2350000",
+   "Asset Category": "Utility",
+   "CUSIP": "65339KDE7",
+   "SEDOL": "BRXZ4K8",
+   "Maturity": "2055-08-15",
+   "Coupon": "6.375"
   },
   {
    "Name": "American Electric Power Co Inc 5.8% 03/15/2056",
@@ -850,19 +850,6 @@
    "Coupon": "5.3"
   },
   {
-   "Name": "US Bancorp 7.2% 01/15/2175",
-   "Ticker": "-",
-   "Identifier": "902973BF2",
-   "Weight": "0.44",
-   "Market Value": "",
-   "Shares Held": "1530000",
-   "Asset Category": "Banking",
-   "CUSIP": "902973BF2",
-   "SEDOL": "C08CG86",
-   "Maturity": "2200-12-31",
-   "Coupon": "7.2"
-  },
-  {
    "Name": "WEC Energy Group Inc 6.75% 08/04/2057",
    "Ticker": "-",
    "Identifier": "92939UAV8",
@@ -965,6 +952,19 @@
    "SEDOL": "BMVVWC1",
    "Maturity": "2052-04-01",
    "Coupon": "4.125"
+  },
+  {
+   "Name": "US Bancorp 7.2% 01/15/2175",
+   "Ticker": "-",
+   "Identifier": "902973BF2",
+   "Weight": "0.43",
+   "Market Value": "",
+   "Shares Held": "1530000",
+   "Asset Category": "Banking",
+   "CUSIP": "902973BF2",
+   "SEDOL": "C08CG86",
+   "Maturity": "2200-12-31",
+   "Coupon": "7.2"
   },
   {
    "Name": "Ally Financial Inc 4.7% 08/15/2175",
@@ -1266,19 +1266,6 @@
    "Coupon": "5.5"
   },
   {
-   "Name": "PacifiCorp 7.375% 09/15/2055",
-   "Ticker": "-",
-   "Identifier": "695114DF2",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "1290000",
-   "Asset Category": "Utility",
-   "CUSIP": "695114DF2",
-   "SEDOL": "BQLQ9B2",
-   "Maturity": "2055-09-15",
-   "Coupon": "7.375"
-  },
-  {
    "Name": "Sempra 6.375% 04/01/2056",
    "Ticker": "-",
    "Identifier": "816851BW8",
@@ -1331,6 +1318,19 @@
    "Coupon": "0"
   },
   {
+   "Name": "PacifiCorp 7.375% 09/15/2055",
+   "Ticker": "-",
+   "Identifier": "695114DF2",
+   "Weight": "0.35",
+   "Market Value": "",
+   "Shares Held": "1290000",
+   "Asset Category": "Utility",
+   "CUSIP": "695114DF2",
+   "SEDOL": "BQLQ9B2",
+   "Maturity": "2055-09-15",
+   "Coupon": "7.375"
+  },
+  {
    "Name": "Athene Holding Ltd",
    "Ticker": "-",
    "Identifier": "04686J861",
@@ -1368,6 +1368,19 @@
    "SEDOL": "BP96155",
    "Maturity": "2082-03-07",
    "Coupon": "5.6"
+  },
+  {
+   "Name": "AerCap Ireland Capital DAC / AerCap Global Aviation Trust 6.95% 03/10/2055",
+   "Ticker": "-",
+   "Identifier": "00774MBK0",
+   "Weight": "0.33",
+   "Market Value": "",
+   "Shares Held": "1150000",
+   "Asset Category": "Financial Services",
+   "CUSIP": "00774MBK0",
+   "SEDOL": "BS6VK80",
+   "Maturity": "2055-03-10",
+   "Coupon": "6.95"
   },
   {
    "Name": "Algonquin Power & Utilities Corp 4.75% 01/18/2082",
@@ -1524,19 +1537,6 @@
    "SEDOL": "BWPJHP9",
    "Maturity": "2056-12-03",
    "Coupon": "5.75"
-  },
-  {
-   "Name": "AerCap Ireland Capital DAC / AerCap Global Aviation Trust 6.95% 03/10/2055",
-   "Ticker": "-",
-   "Identifier": "00774MBK0",
-   "Weight": "0.32",
-   "Market Value": "",
-   "Shares Held": "1150000",
-   "Asset Category": "Financial Services",
-   "CUSIP": "00774MBK0",
-   "SEDOL": "BS6VK80",
-   "Maturity": "2055-03-10",
-   "Coupon": "6.95"
   },
   {
    "Name": "Annaly Capital Management Inc",
@@ -2046,19 +2046,6 @@
    "Coupon": "6.05"
   },
   {
-   "Name": "Truist Financial Corp 6.25% 09/15/2175",
-   "Ticker": "-",
-   "Identifier": "89832QAK5",
-   "Weight": "0.23",
-   "Market Value": "",
-   "Shares Held": "825000",
-   "Asset Category": "Banking",
-   "CUSIP": "89832QAK5",
-   "SEDOL": "BVK3C65",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.25"
-  },
-  {
    "Name": "AerCap Ireland Capital DAC / AerCap Global Aviation Trust 6.5% 01/31/2056",
    "Ticker": "-",
    "Identifier": "00774MBQ7",
@@ -2371,6 +2358,19 @@
    "Coupon": "5.125"
   },
   {
+   "Name": "Truist Financial Corp 6.25% 09/15/2175",
+   "Ticker": "-",
+   "Identifier": "89832QAK5",
+   "Weight": "0.22",
+   "Market Value": "",
+   "Shares Held": "825000",
+   "Asset Category": "Banking",
+   "CUSIP": "89832QAK5",
+   "SEDOL": "BVK3C65",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.25"
+  },
+  {
    "Name": "Athene Holding Ltd",
    "Ticker": "-",
    "Identifier": "04686J507",
@@ -2512,6 +2512,19 @@
    "SEDOL": "C0M9TJ5",
    "Maturity": "2057-06-01",
    "Coupon": "7.85"
+  },
+  {
+   "Name": "PartnerRe Finance B LLC 4.5% 10/01/2050",
+   "Ticker": "-",
+   "Identifier": "70213BAC5",
+   "Weight": "0.21",
+   "Market Value": "",
+   "Shares Held": "795000",
+   "Asset Category": "Insurance",
+   "CUSIP": "70213BAC5",
+   "SEDOL": "BMY5736",
+   "Maturity": "2050-10-01",
+   "Coupon": "4.5"
   },
   {
    "Name": "Regions Financial Corp",
@@ -2694,19 +2707,6 @@
    "SEDOL": "B0B87W3",
    "Maturity": "2200-12-31",
    "Coupon": "4"
-  },
-  {
-   "Name": "PartnerRe Finance B LLC 4.5% 10/01/2050",
-   "Ticker": "-",
-   "Identifier": "70213BAC5",
-   "Weight": "0.2",
-   "Market Value": "",
-   "Shares Held": "795000",
-   "Asset Category": "Insurance",
-   "CUSIP": "70213BAC5",
-   "SEDOL": "BMY5736",
-   "Maturity": "2050-10-01",
-   "Coupon": "4.5"
   },
   {
    "Name": "Rithm Capital Corp",
@@ -2904,6 +2904,19 @@
    "Coupon": "7.2"
   },
   {
+   "Name": "Citizens Financial Group Inc",
+   "Ticker": "-",
+   "Identifier": "174610808",
+   "Weight": "0.17",
+   "Market Value": "",
+   "Shares Held": "24286",
+   "Asset Category": "Banking",
+   "CUSIP": "174610808",
+   "SEDOL": "BRT81P5",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.5"
+  },
+  {
    "Name": "Citizens Financial Group Inc 6.75% 01/06/2175",
    "Ticker": "-",
    "Identifier": "174610BL8",
@@ -2993,19 +3006,6 @@
    "SEDOL": "BKJ9QV0",
    "Maturity": "2200-12-31",
    "Coupon": "7.1"
-  },
-  {
-   "Name": "Citizens Financial Group Inc",
-   "Ticker": "-",
-   "Identifier": "174610808",
-   "Weight": "0.16",
-   "Market Value": "",
-   "Shares Held": "24286",
-   "Asset Category": "Banking",
-   "CUSIP": "174610808",
-   "SEDOL": "BRT81P5",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.5"
   },
   {
    "Name": "Mellon Capital IV 4.8226% 12/20/2174",

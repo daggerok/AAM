@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:35:47.459Z",
+ "generatedAt": "2026-12-08T14:32:38.075Z",
  "ticker": "TIIV",
  "name": "AAM Todd International Intrinsic Value ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
   "inception": "2025-07-24",
   "secYield": 2.44,
-  "nav": 28.71,
-  "asOfDate": "2026-12-04"
+  "nav": 28.66,
+  "asOfDate": "2026-12-07"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
@@ -41,28 +41,28 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$28.71",
-  "value": 28.71,
-  "asOfDate": "Dec 04 2026"
+  "display": "$28.66",
+  "value": 28.66,
+  "asOfDate": "Dec 07 2026"
  },
  "marketPrice": {
-  "display": "$28.81",
-  "value": 28.81,
-  "asOfDate": "Dec 04 2026"
+  "display": "$28.75",
+  "value": 28.75,
+  "asOfDate": "Dec 07 2026"
  },
  "premiumDiscount": {
-  "display": "0.35%",
-  "value": 0.35
+  "display": "0.31%",
+  "value": 0.31
  },
  "aum": {
-  "display": "$31.13 M",
-  "value": 31130079.15,
-  "asOfDate": "Dec 04 2026",
+  "display": "$31.07 M",
+  "value": 31070342.04,
+  "asOfDate": "Dec 07 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 2.22,
-  "dividendYieldText": "2.22%",
+  "dividendYield": 2.23,
+  "dividendYieldText": "2.23%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
   "secYield": 2.44,
   "secYieldText": "2.44%",
@@ -150,8 +150,8 @@
   ],
   "pageSize": 250,
   "totalRows": 65,
-  "asOfDate": "2026-12-07",
-  "asOf": "Dec 07 2026",
+  "asOfDate": "2026-12-08",
+  "asOf": "Dec 08 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:35:47.459Z",
+ "generatedAt": "2026-12-08T14:32:38.075Z",
  "ticker": "SAWG",
  "name": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
   "inception": "2024-07-30",
-  "secYield": 0.34,
-  "nav": 23.92,
-  "asOfDate": "2026-12-04"
+  "secYield": 0.35,
+  "nav": 23.68,
+  "asOfDate": "2026-12-07"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
@@ -41,34 +41,34 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$23.92",
-  "value": 23.92,
-  "asOfDate": "Dec 04 2026"
+  "display": "$23.68",
+  "value": 23.68,
+  "asOfDate": "Dec 07 2026"
  },
  "marketPrice": {
-  "display": "$23.95",
-  "value": 23.95,
-  "asOfDate": "Dec 04 2026"
+  "display": "$23.68",
+  "value": 23.68,
+  "asOfDate": "Dec 07 2026"
  },
  "premiumDiscount": {
-  "display": "0.13%",
-  "value": 0.13
+  "display": "0.00%",
+  "value": 0
  },
  "aum": {
-  "display": "$2.87 M",
-  "value": 2870832,
-  "asOfDate": "Dec 04 2026",
+  "display": "$2.84 M",
+  "value": 2841876,
+  "asOfDate": "Dec 07 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 0.25,
-  "dividendYieldText": "0.25%",
+  "dividendYield": 0.26,
+  "dividendYieldText": "0.26%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 0.34,
-  "secYieldText": "0.34%",
+  "secYield": 0.35,
+  "secYieldText": "0.35%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 0.34,
-  "unsubsidizedSecYield": 0.34
+  "subsidizedSecYield": 0.35,
+  "unsubsidizedSecYield": 0.35
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -150,8 +150,8 @@
   ],
   "pageSize": 250,
   "totalRows": 44,
-  "asOfDate": "2026-12-07",
-  "asOf": "Dec 07 2026",
+  "asOfDate": "2026-12-08",
+  "asOf": "Dec 08 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

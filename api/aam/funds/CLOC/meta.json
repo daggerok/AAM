@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:35:47.459Z",
+ "generatedAt": "2026-12-08T14:32:38.075Z",
  "ticker": "CLOC",
  "name": "AAM Crescent CLO ETF",
  "category": "Fixed Income",
@@ -12,7 +12,7 @@
   "inception": "2025-10-22",
   "secYield": 6.03,
   "nav": 24.84,
-  "asOfDate": "2026-12-04"
+  "asOfDate": "2026-12-07"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/CLOC",
@@ -43,21 +43,21 @@
  "nav": {
   "display": "$24.84",
   "value": 24.84,
-  "asOfDate": "Dec 04 2026"
+  "asOfDate": "Dec 07 2026"
  },
  "marketPrice": {
   "display": "$24.95",
   "value": 24.95,
-  "asOfDate": "Dec 04 2026"
+  "asOfDate": "Dec 07 2026"
  },
  "premiumDiscount": {
   "display": "0.44%",
   "value": 0.44
  },
  "aum": {
-  "display": "$62.09 M",
-  "value": 62089500,
-  "asOfDate": "Dec 04 2026",
+  "display": "$62.10 M",
+  "value": 62100500,
+  "asOfDate": "Dec 07 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -67,7 +67,7 @@
   "secYield": 6.03,
   "secYieldText": "6.03%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 6.35,
+  "subsidizedSecYield": 6.34,
   "unsubsidizedSecYield": 6.03
  },
  "officialReturns": {
@@ -292,9 +292,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 64,
-  "asOfDate": "2026-12-07",
-  "asOf": "Dec 07 2026",
+  "totalRows": 65,
+  "asOfDate": "2026-12-08",
+  "asOf": "Dec 08 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

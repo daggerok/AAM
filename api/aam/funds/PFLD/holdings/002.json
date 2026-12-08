@@ -304,19 +304,6 @@
    "Coupon": "6.875"
   },
   {
-   "Name": "FMC Corp 8.45% 11/01/2055",
-   "Ticker": "-",
-   "Identifier": "302491AZ8",
-   "Weight": "0.1",
-   "Market Value": "",
-   "Shares Held": "1180000",
-   "Asset Category": "Basic Industry",
-   "CUSIP": "302491AZ8",
-   "SEDOL": "BRJF1M3",
-   "Maturity": "2055-11-01",
-   "Coupon": "8.45"
-  },
-  {
    "Name": "Rithm Capital Corp",
    "Ticker": "-",
    "Identifier": "64828T888",
@@ -354,6 +341,19 @@
    "SEDOL": "2613741",
    "Maturity": "2038-08-01",
    "Coupon": "7.5"
+  },
+  {
+   "Name": "FMC Corp 8.45% 11/01/2055",
+   "Ticker": "-",
+   "Identifier": "302491AZ8",
+   "Weight": "0.09",
+   "Market Value": "",
+   "Shares Held": "1180000",
+   "Asset Category": "Basic Industry",
+   "CUSIP": "302491AZ8",
+   "SEDOL": "BRJF1M3",
+   "Maturity": "2055-11-01",
+   "Coupon": "8.45"
   },
   {
    "Name": "MFA Financial Inc",
@@ -551,6 +551,19 @@
    "Coupon": "8.25"
   },
   {
+   "Name": "PennyMac Mortgage Investment Trust",
+   "Ticker": "-",
+   "Identifier": "70931T707",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "9646",
+   "Asset Category": "Real Estate",
+   "CUSIP": "70931T707",
+   "SEDOL": "BS2KLW2",
+   "Maturity": "2030-02-15",
+   "Coupon": "9"
+  },
+  {
    "Name": "Seapeak LLC",
    "Ticker": "-",
    "Identifier": "Y8564M113",
@@ -627,6 +640,19 @@
    "SEDOL": "BMC4Z64",
    "Maturity": "2200-12-31",
    "Coupon": "6.875"
+  },
+  {
+   "Name": "Bank of America Corp",
+   "Ticker": "-",
+   "Identifier": "060505815",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "11112",
+   "Asset Category": "Banking",
+   "CUSIP": "060505815",
+   "SEDOL": "B1GH4Y3",
+   "Maturity": "2200-12-31",
+   "Coupon": "0"
   },
   {
    "Name": "BRC Group Holdings Inc",
@@ -787,19 +813,6 @@
   {
    "Name": "PennyMac Mortgage Investment Trust",
    "Ticker": "-",
-   "Identifier": "70931T707",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "9646",
-   "Asset Category": "Real Estate",
-   "CUSIP": "70931T707",
-   "SEDOL": "BS2KLW2",
-   "Maturity": "2030-02-15",
-   "Coupon": "9"
-  },
-  {
-   "Name": "PennyMac Mortgage Investment Trust",
-   "Ticker": "-",
    "Identifier": "70931T806",
    "Weight": "0.06",
    "Market Value": "",
@@ -863,6 +876,19 @@
    "Coupon": "5.25"
   },
   {
+   "Name": "Saratoga Investment Corp",
+   "Ticker": "-",
+   "Identifier": "80349A851",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "8241",
+   "Asset Category": "Financial Services",
+   "CUSIP": "80349A851",
+   "SEDOL": "BVMC4V9",
+   "Maturity": "2031-02-06",
+   "Coupon": "7.5"
+  },
+  {
    "Name": "Seapeak LLC",
    "Ticker": "-",
    "Identifier": "Y8564M204",
@@ -924,19 +950,6 @@
    "Asset Category": "Banking",
    "CUSIP": "060505625",
    "SEDOL": "B06H0T3",
-   "Maturity": "2200-12-31",
-   "Coupon": "0"
-  },
-  {
-   "Name": "Bank of America Corp",
-   "Ticker": "-",
-   "Identifier": "060505815",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "11112",
-   "Asset Category": "Banking",
-   "CUSIP": "060505815",
-   "SEDOL": "B1GH4Y3",
    "Maturity": "2200-12-31",
    "Coupon": "0"
   },
@@ -1017,19 +1030,6 @@
    "SEDOL": "BSC9G79",
    "Maturity": "2029-12-15",
    "Coupon": "9"
-  },
-  {
-   "Name": "Saratoga Investment Corp",
-   "Ticker": "-",
-   "Identifier": "80349A851",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "8241",
-   "Asset Category": "Financial Services",
-   "CUSIP": "80349A851",
-   "SEDOL": "BVMC4V9",
-   "Maturity": "2031-02-06",
-   "Coupon": "7.5"
   },
   {
    "Name": "Tsakos Energy Navigation Ltd",
