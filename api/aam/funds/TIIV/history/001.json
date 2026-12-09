@@ -2,7 +2,7 @@
  "ticker": "TIIV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 345,
+ "totalRows": 346,
  "headers": [
   "Date",
   "Close",
@@ -2079,6 +2079,12 @@
    "Close": "28.754",
    "Adj Close": "28.75",
    "Volume": "1900"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "28.796801",
+   "Adj Close": "28.8",
+   "Volume": "1811"
   }
  ]
 }

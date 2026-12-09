@@ -2,7 +2,7 @@
  "ticker": "CLOC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 282,
+ "totalRows": 283,
  "headers": [
   "Date",
   "Close",
@@ -1701,6 +1701,12 @@
    "Close": "24.955",
    "Adj Close": "24.95",
    "Volume": "1500"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "24.965",
+   "Adj Close": "24.97",
+   "Volume": "718"
   }
  ]
 }

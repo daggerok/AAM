@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T14:32:38.075Z",
+ "generatedAt": "2026-12-09T00:02:59.646Z",
  "ticker": "SPDV",
  "name": "AAM S&P 500 High Dividend Value ETF",
  "category": "Equity",
@@ -1540,8 +1540,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2267,
-  "asOf": "Dec 07 2026",
+  "totalRows": 2268,
+  "asOf": "Dec 08 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
