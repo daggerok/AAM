@@ -21,9 +21,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "1.52",
+   "Weight": "1.53",
    "Market Value": "",
-   "Shares Held": "5399166.04",
+   "Shares Held": "5447269.46",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -73,7 +73,7 @@
    "Name": "JPMorgan Chase & Co 6.875% 06/01/2175",
    "Ticker": "-",
    "Identifier": "48128BAQ4",
-   "Weight": "1.06",
+   "Weight": "1.07",
    "Market Value": "",
    "Shares Held": "3750000",
    "Asset Category": "Banking",
@@ -86,7 +86,7 @@
    "Name": "Goldman Sachs Group Inc/The 6.5% 02/10/2175",
    "Ticker": "-",
    "Identifier": "38141GF66",
-   "Weight": "1.03",
+   "Weight": "1.02",
    "Market Value": "",
    "Shares Held": "3750000",
    "Asset Category": "Financial Services",
@@ -356,19 +356,6 @@
    "Coupon": "7.375"
   },
   {
-   "Name": "PNC Financial Services Group Inc/The 6.25% 06/15/2175",
-   "Ticker": "-",
-   "Identifier": "693475BP9",
-   "Weight": "0.66",
-   "Market Value": "",
-   "Shares Held": "2350000",
-   "Asset Category": "Banking",
-   "CUSIP": "693475BP9",
-   "SEDOL": "",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.25"
-  },
-  {
    "Name": "PNC Financial Services Group Inc/The 7.151% 12/15/2174",
    "Ticker": "-",
    "Identifier": "693475BC8",
@@ -458,6 +445,19 @@
    "SEDOL": "BRXZ4K8",
    "Maturity": "2055-08-15",
    "Coupon": "6.375"
+  },
+  {
+   "Name": "PNC Financial Services Group Inc/The 6.25% 06/15/2175",
+   "Ticker": "-",
+   "Identifier": "693475BP9",
+   "Weight": "0.65",
+   "Market Value": "",
+   "Shares Held": "2350000",
+   "Asset Category": "Banking",
+   "CUSIP": "693475BP9",
+   "SEDOL": "",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.25"
   },
   {
    "Name": "American Electric Power Co Inc 5.8% 03/15/2056",
@@ -798,6 +798,19 @@
    "Coupon": "5.5"
   },
   {
+   "Name": "Enterprise Products Operating LLC 5.25% 08/16/2077",
+   "Ticker": "-",
+   "Identifier": "29379VBN2",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "1555000",
+   "Asset Category": "Energy",
+   "CUSIP": "29379VBN2",
+   "SEDOL": "BF47Q58",
+   "Maturity": "2077-08-16",
+   "Coupon": "5.25"
+  },
+  {
    "Name": "NextEra Energy Capital Holdings Inc 6.7% 09/01/2054",
    "Ticker": "-",
    "Identifier": "65339KCW8",
@@ -850,6 +863,19 @@
    "Coupon": "5.3"
   },
   {
+   "Name": "US Bancorp 7.2% 01/15/2175",
+   "Ticker": "-",
+   "Identifier": "902973BF2",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "1530000",
+   "Asset Category": "Banking",
+   "CUSIP": "902973BF2",
+   "SEDOL": "C08CG86",
+   "Maturity": "2200-12-31",
+   "Coupon": "7.2"
+  },
+  {
    "Name": "WEC Energy Group Inc 6.75% 08/04/2057",
    "Ticker": "-",
    "Identifier": "92939UAV8",
@@ -861,19 +887,6 @@
    "SEDOL": "BQKQP71",
    "Maturity": "2057-08-04",
    "Coupon": "6.75"
-  },
-  {
-   "Name": "AES Corp/The 7.6% 01/15/2055",
-   "Ticker": "-",
-   "Identifier": "00130HCK9",
-   "Weight": "0.43",
-   "Market Value": "",
-   "Shares Held": "1510000",
-   "Asset Category": "Utility",
-   "CUSIP": "00130HCK9",
-   "SEDOL": "BQH7RQ0",
-   "Maturity": "2055-01-15",
-   "Coupon": "7.6"
   },
   {
    "Name": "Alexandria Real Estate Equities Inc 7.25% 02/15/2057",
@@ -915,19 +928,6 @@
    "Coupon": "5.75"
   },
   {
-   "Name": "Enterprise Products Operating LLC 5.25% 08/16/2077",
-   "Ticker": "-",
-   "Identifier": "29379VBN2",
-   "Weight": "0.43",
-   "Market Value": "",
-   "Shares Held": "1555000",
-   "Asset Category": "Energy",
-   "CUSIP": "29379VBN2",
-   "SEDOL": "BF47Q58",
-   "Maturity": "2077-08-16",
-   "Coupon": "5.25"
-  },
-  {
    "Name": "General Motors Financial Co Inc 5.75% 03/30/2175",
    "Ticker": "-",
    "Identifier": "37045XCA2",
@@ -954,17 +954,17 @@
    "Coupon": "4.125"
   },
   {
-   "Name": "US Bancorp 7.2% 01/15/2175",
+   "Name": "AES Corp/The 7.6% 01/15/2055",
    "Ticker": "-",
-   "Identifier": "902973BF2",
-   "Weight": "0.43",
+   "Identifier": "00130HCK9",
+   "Weight": "0.42",
    "Market Value": "",
-   "Shares Held": "1530000",
-   "Asset Category": "Banking",
-   "CUSIP": "902973BF2",
-   "SEDOL": "C08CG86",
-   "Maturity": "2200-12-31",
-   "Coupon": "7.2"
+   "Shares Held": "1510000",
+   "Asset Category": "Utility",
+   "CUSIP": "00130HCK9",
+   "SEDOL": "BQH7RQ0",
+   "Maturity": "2055-01-15",
+   "Coupon": "7.6"
   },
   {
    "Name": "Ally Financial Inc 4.7% 08/15/2175",
@@ -1110,19 +1110,6 @@
    "Coupon": "5.1"
   },
   {
-   "Name": "Morgan Stanley",
-   "Ticker": "-",
-   "Identifier": "61761J406",
-   "Weight": "0.41",
-   "Market Value": "",
-   "Shares Held": "63764",
-   "Asset Category": "Financial Services",
-   "CUSIP": "61761J406",
-   "SEDOL": "BQT2G00",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.375"
-  },
-  {
    "Name": "Citigroup Inc 7.375% 08/15/2175",
    "Ticker": "-",
    "Identifier": "172967PC9",
@@ -1134,6 +1121,19 @@
    "SEDOL": "",
    "Maturity": "2200-12-31",
    "Coupon": "7.375"
+  },
+  {
+   "Name": "Morgan Stanley",
+   "Ticker": "-",
+   "Identifier": "61761J406",
+   "Weight": "0.4",
+   "Market Value": "",
+   "Shares Held": "63764",
+   "Asset Category": "Financial Services",
+   "CUSIP": "61761J406",
+   "SEDOL": "BQT2G00",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.375"
   },
   {
    "Name": "Vistra Operations Co LLC 7% 03/15/2057",
@@ -1175,19 +1175,6 @@
    "Coupon": "6.45"
   },
   {
-   "Name": "Goldman Sachs Group Inc/The",
-   "Ticker": "-",
-   "Identifier": "38144G804",
-   "Weight": "0.38",
-   "Market Value": "",
-   "Shares Held": "74605",
-   "Asset Category": "Financial Services",
-   "CUSIP": "38144G804",
-   "SEDOL": "B15CKS5",
-   "Maturity": "2200-12-31",
-   "Coupon": "0"
-  },
-  {
    "Name": "Morgan Stanley",
    "Ticker": "-",
    "Identifier": "61762V200",
@@ -1227,6 +1214,19 @@
    "Coupon": "6.25"
   },
   {
+   "Name": "Goldman Sachs Group Inc/The",
+   "Ticker": "-",
+   "Identifier": "38144G804",
+   "Weight": "0.37",
+   "Market Value": "",
+   "Shares Held": "74605",
+   "Asset Category": "Financial Services",
+   "CUSIP": "38144G804",
+   "SEDOL": "B15CKS5",
+   "Maturity": "2200-12-31",
+   "Coupon": "0"
+  },
+  {
    "Name": "Morgan Stanley",
    "Ticker": "-",
    "Identifier": "61762V606",
@@ -1240,19 +1240,6 @@
    "Coupon": "5.85"
   },
   {
-   "Name": "Morgan Stanley",
-   "Ticker": "-",
-   "Identifier": "61763E207",
-   "Weight": "0.37",
-   "Market Value": "",
-   "Shares Held": "53590",
-   "Asset Category": "Financial Services",
-   "CUSIP": "61763E207",
-   "SEDOL": "BH5QGM5",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.875"
-  },
-  {
    "Name": "Aegon Ltd 5.5% 04/11/2048",
    "Ticker": "-",
    "Identifier": "007924AJ2",
@@ -1264,6 +1251,32 @@
    "SEDOL": "BFBFTW3",
    "Maturity": "2048-04-11",
    "Coupon": "5.5"
+  },
+  {
+   "Name": "Morgan Stanley",
+   "Ticker": "-",
+   "Identifier": "61763E207",
+   "Weight": "0.36",
+   "Market Value": "",
+   "Shares Held": "53590",
+   "Asset Category": "Financial Services",
+   "CUSIP": "61763E207",
+   "SEDOL": "BH5QGM5",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.875"
+  },
+  {
+   "Name": "PacifiCorp 7.375% 09/15/2055",
+   "Ticker": "-",
+   "Identifier": "695114DF2",
+   "Weight": "0.36",
+   "Market Value": "",
+   "Shares Held": "1290000",
+   "Asset Category": "Utility",
+   "CUSIP": "695114DF2",
+   "SEDOL": "BQLQ9B2",
+   "Maturity": "2055-09-15",
+   "Coupon": "7.375"
   },
   {
    "Name": "Sempra 6.375% 04/01/2056",
@@ -1316,19 +1329,6 @@
    "SEDOL": "B1802M4",
    "Maturity": "2200-12-31",
    "Coupon": "0"
-  },
-  {
-   "Name": "PacifiCorp 7.375% 09/15/2055",
-   "Ticker": "-",
-   "Identifier": "695114DF2",
-   "Weight": "0.35",
-   "Market Value": "",
-   "Shares Held": "1290000",
-   "Asset Category": "Utility",
-   "CUSIP": "695114DF2",
-   "SEDOL": "BQLQ9B2",
-   "Maturity": "2055-09-15",
-   "Coupon": "7.375"
   },
   {
    "Name": "Athene Holding Ltd",
@@ -1929,19 +1929,6 @@
    "Coupon": "8"
   },
   {
-   "Name": "Athene Holding Ltd",
-   "Ticker": "-",
-   "Identifier": "04686J838",
-   "Weight": "0.23",
-   "Market Value": "",
-   "Shares Held": "35619",
-   "Asset Category": "Insurance",
-   "CUSIP": "04686J838",
-   "SEDOL": "BSLKYN5",
-   "Maturity": "2064-03-30",
-   "Coupon": "7.25"
-  },
-  {
    "Name": "Corebridge Financial Inc 6.875% 06/01/2175",
    "Ticker": "-",
    "Identifier": "21871XAU3",
@@ -2085,19 +2072,6 @@
    "Coupon": "5.1"
   },
   {
-   "Name": "American National Group Inc 7% 12/01/2055",
-   "Ticker": "-",
-   "Identifier": "025676AR8",
-   "Weight": "0.22",
-   "Market Value": "",
-   "Shares Held": "810000",
-   "Asset Category": "Insurance",
-   "CUSIP": "025676AR8",
-   "SEDOL": "BV6P1K2",
-   "Maturity": "2055-12-01",
-   "Coupon": "7"
-  },
-  {
    "Name": "Aptiv Swiss Holdings Ltd 6.875% 12/15/2054",
    "Ticker": "-",
    "Identifier": "03837AAD2",
@@ -2109,6 +2083,19 @@
    "SEDOL": "BRV1TK3",
    "Maturity": "2054-12-15",
    "Coupon": "6.875"
+  },
+  {
+   "Name": "Athene Holding Ltd",
+   "Ticker": "-",
+   "Identifier": "04686J838",
+   "Weight": "0.22",
+   "Market Value": "",
+   "Shares Held": "35619",
+   "Asset Category": "Insurance",
+   "CUSIP": "04686J838",
+   "SEDOL": "BSLKYN5",
+   "Maturity": "2064-03-30",
+   "Coupon": "7.25"
   },
   {
    "Name": "Banc of California Inc",
@@ -2371,6 +2358,19 @@
    "Coupon": "6.25"
   },
   {
+   "Name": "American National Group Inc 7% 12/01/2055",
+   "Ticker": "-",
+   "Identifier": "025676AR8",
+   "Weight": "0.21",
+   "Market Value": "",
+   "Shares Held": "810000",
+   "Asset Category": "Insurance",
+   "CUSIP": "025676AR8",
+   "SEDOL": "BV6P1K2",
+   "Maturity": "2055-12-01",
+   "Coupon": "7"
+  },
+  {
    "Name": "Athene Holding Ltd",
    "Ticker": "-",
    "Identifier": "04686J507",
@@ -2529,19 +2529,6 @@
   {
    "Name": "Regions Financial Corp",
    "Ticker": "-",
-   "Identifier": "7591EP704",
-   "Weight": "0.21",
-   "Market Value": "",
-   "Shares Held": "30877",
-   "Asset Category": "Banking",
-   "CUSIP": "7591EP704",
-   "SEDOL": "BJMXZX7",
-   "Maturity": "2200-12-31",
-   "Coupon": "5.7"
-  },
-  {
-   "Name": "Regions Financial Corp",
-   "Ticker": "-",
    "Identifier": "7591EP860",
    "Weight": "0.21",
    "Market Value": "",
@@ -2577,19 +2564,6 @@
    "SEDOL": "BT6MMB7",
    "Maturity": "2200-12-31",
    "Coupon": "6.35"
-  },
-  {
-   "Name": "USB Capital IX 5.3241% 04/15/2042",
-   "Ticker": "-",
-   "Identifier": "91731KAA8",
-   "Weight": "0.21",
-   "Market Value": "",
-   "Shares Held": "1040000",
-   "Asset Category": "Banking",
-   "CUSIP": "91731KAA8",
-   "SEDOL": "B11FJM5",
-   "Maturity": "2200-12-31",
-   "Coupon": "5.324"
   },
   {
    "Name": "Vistra Corp 8.875% 07/15/2175",
@@ -2709,6 +2683,19 @@
    "Coupon": "4"
   },
   {
+   "Name": "Regions Financial Corp",
+   "Ticker": "-",
+   "Identifier": "7591EP704",
+   "Weight": "0.2",
+   "Market Value": "",
+   "Shares Held": "30877",
+   "Asset Category": "Banking",
+   "CUSIP": "7591EP704",
+   "SEDOL": "BJMXZX7",
+   "Maturity": "2200-12-31",
+   "Coupon": "5.7"
+  },
+  {
    "Name": "Rithm Capital Corp",
    "Ticker": "-",
    "Identifier": "64828T706",
@@ -2759,6 +2746,19 @@
    "SEDOL": "BX52FF1",
    "Maturity": "2200-12-31",
    "Coupon": "7.25"
+  },
+  {
+   "Name": "USB Capital IX 5.3241% 04/15/2042",
+   "Ticker": "-",
+   "Identifier": "91731KAA8",
+   "Weight": "0.2",
+   "Market Value": "",
+   "Shares Held": "1040000",
+   "Asset Category": "Banking",
+   "CUSIP": "91731KAA8",
+   "SEDOL": "B11FJM5",
+   "Maturity": "2200-12-31",
+   "Coupon": "5.324"
   },
   {
    "Name": "Puget Energy Inc 7% 09/15/2056",
@@ -2824,6 +2824,19 @@
    "SEDOL": "BQS2V39",
    "Maturity": "2200-12-31",
    "Coupon": "6.75"
+  },
+  {
+   "Name": "CoBank ACB 6.45% 01/01/2175",
+   "Ticker": "-",
+   "Identifier": "19075QAE2",
+   "Weight": "0.18",
+   "Market Value": "",
+   "Shares Held": "635000",
+   "Asset Category": "Banking",
+   "CUSIP": "19075QAE2",
+   "SEDOL": "",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.45"
   },
   {
    "Name": "Fifth Third Bancorp",
@@ -2904,19 +2917,6 @@
    "Coupon": "7.2"
   },
   {
-   "Name": "Citizens Financial Group Inc",
-   "Ticker": "-",
-   "Identifier": "174610808",
-   "Weight": "0.17",
-   "Market Value": "",
-   "Shares Held": "24286",
-   "Asset Category": "Banking",
-   "CUSIP": "174610808",
-   "SEDOL": "BRT81P5",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.5"
-  },
-  {
    "Name": "Citizens Financial Group Inc 6.75% 01/06/2175",
    "Ticker": "-",
    "Identifier": "174610BL8",
@@ -2928,19 +2928,6 @@
    "SEDOL": "BT5HMS0",
    "Maturity": "2200-12-31",
    "Coupon": "6.75"
-  },
-  {
-   "Name": "CoBank ACB 6.45% 01/01/2175",
-   "Ticker": "-",
-   "Identifier": "19075QAE2",
-   "Weight": "0.17",
-   "Market Value": "",
-   "Shares Held": "635000",
-   "Asset Category": "Banking",
-   "CUSIP": "19075QAE2",
-   "SEDOL": "",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.45"
   },
   {
    "Name": "Energy Transfer LP 7.125% 10/01/2054",
@@ -2956,6 +2943,19 @@
    "Coupon": "7.125"
   },
   {
+   "Name": "Mellon Capital IV 4.8226% 12/20/2174",
+   "Ticker": "-",
+   "Identifier": "58551TAA5",
+   "Weight": "0.17",
+   "Market Value": "",
+   "Shares Held": "760000",
+   "Asset Category": "Financial Services",
+   "CUSIP": "58551TAA5",
+   "SEDOL": "BG48Q25",
+   "Maturity": "2200-12-31",
+   "Coupon": "4.823"
+  },
+  {
    "Name": "National Rural Utilities Cooperative Finance Corp 7.125% 09/15/2053",
    "Ticker": "-",
    "Identifier": "637432PB5",
@@ -2967,19 +2967,6 @@
    "SEDOL": "BRRDR21",
    "Maturity": "2053-09-15",
    "Coupon": "7.125"
-  },
-  {
-   "Name": "Pinnacle Financial Partners Inc",
-   "Ticker": "-",
-   "Identifier": "72348N307",
-   "Weight": "0.17",
-   "Market Value": "",
-   "Shares Held": "22786",
-   "Asset Category": "Banking",
-   "CUSIP": "72348N307",
-   "SEDOL": "BV6GQY4",
-   "Maturity": "2200-12-31",
-   "Coupon": "5.875"
   },
   {
    "Name": "Assurant Inc 7% 03/27/2048",
@@ -3008,17 +2995,17 @@
    "Coupon": "7.1"
   },
   {
-   "Name": "Mellon Capital IV 4.8226% 12/20/2174",
+   "Name": "Citizens Financial Group Inc",
    "Ticker": "-",
-   "Identifier": "58551TAA5",
+   "Identifier": "174610808",
    "Weight": "0.16",
    "Market Value": "",
-   "Shares Held": "760000",
-   "Asset Category": "Financial Services",
-   "CUSIP": "58551TAA5",
-   "SEDOL": "BG48Q25",
+   "Shares Held": "24286",
+   "Asset Category": "Banking",
+   "CUSIP": "174610808",
+   "SEDOL": "BRT81P5",
    "Maturity": "2200-12-31",
-   "Coupon": "4.823"
+   "Coupon": "6.5"
   },
   {
    "Name": "Paramount Global 6.25% 02/28/2057",
@@ -3032,6 +3019,19 @@
    "SEDOL": "BD6V825",
    "Maturity": "2057-02-28",
    "Coupon": "6.25"
+  },
+  {
+   "Name": "Pinnacle Financial Partners Inc",
+   "Ticker": "-",
+   "Identifier": "72348N307",
+   "Weight": "0.16",
+   "Market Value": "",
+   "Shares Held": "22786",
+   "Asset Category": "Banking",
+   "CUSIP": "72348N307",
+   "SEDOL": "BV6GQY4",
+   "Maturity": "2200-12-31",
+   "Coupon": "5.875"
   },
   {
    "Name": "State Street Corp",
@@ -3097,6 +3097,19 @@
    "SEDOL": "BFYWGC0",
    "Maturity": "2079-07-01",
    "Coupon": "6.2"
+  },
+  {
+   "Name": "CHS Inc",
+   "Ticker": "-",
+   "Identifier": "12542R209",
+   "Weight": "0.15",
+   "Market Value": "",
+   "Shares Held": "19939",
+   "Asset Category": "Consumer Goods",
+   "CUSIP": "12542R209",
+   "SEDOL": "2332756",
+   "Maturity": "2200-12-31",
+   "Coupon": "8"
   },
   {
    "Name": "CMS Energy Corp 3.75% 12/01/2050",
@@ -3227,19 +3240,6 @@
    "SEDOL": "BFMXK23",
    "Maturity": "2048-04-01",
    "Coupon": "5.75"
-  },
-  {
-   "Name": "CHS Inc",
-   "Ticker": "-",
-   "Identifier": "12542R209",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "19939",
-   "Asset Category": "Consumer Goods",
-   "CUSIP": "12542R209",
-   "SEDOL": "2332756",
-   "Maturity": "2200-12-31",
-   "Coupon": "8"
   },
   {
    "Name": "First Citizens BancShares Inc/NC 7.5% 12/15/2174",

@@ -304,19 +304,6 @@
    "Coupon": "6.875"
   },
   {
-   "Name": "Rithm Capital Corp",
-   "Ticker": "-",
-   "Identifier": "64828T888",
-   "Weight": "0.1",
-   "Market Value": "",
-   "Shares Held": "16501",
-   "Asset Category": "Real Estate",
-   "CUSIP": "64828T888",
-   "SEDOL": "BSSBSP1",
-   "Maturity": "2200-12-31",
-   "Coupon": "8.75"
-  },
-  {
    "Name": "WesBanco Inc",
    "Ticker": "-",
    "Identifier": "950810887",
@@ -367,6 +354,19 @@
    "SEDOL": "BLHGG32",
    "Maturity": "2200-12-31",
    "Coupon": "6.5"
+  },
+  {
+   "Name": "Rithm Capital Corp",
+   "Ticker": "-",
+   "Identifier": "64828T888",
+   "Weight": "0.09",
+   "Market Value": "",
+   "Shares Held": "16501",
+   "Asset Category": "Real Estate",
+   "CUSIP": "64828T888",
+   "SEDOL": "BSSBSP1",
+   "Maturity": "2200-12-31",
+   "Coupon": "8.75"
   },
   {
    "Name": "Adamas Trust Inc",
@@ -824,19 +824,6 @@
    "Coupon": "9"
   },
   {
-   "Name": "Redwood Trust Inc",
-   "Ticker": "-",
-   "Identifier": "758075840",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "9764",
-   "Asset Category": "Real Estate",
-   "CUSIP": "758075840",
-   "SEDOL": "BW5VPQ2",
-   "Maturity": "2031-06-01",
-   "Coupon": "9.75"
-  },
-  {
    "Name": "Rithm Capital Corp",
    "Ticker": "-",
    "Identifier": "64828T300",
@@ -874,19 +861,6 @@
    "SEDOL": "BT06SB7",
    "Maturity": "2200-12-31",
    "Coupon": "5.25"
-  },
-  {
-   "Name": "Saratoga Investment Corp",
-   "Ticker": "-",
-   "Identifier": "80349A851",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "8241",
-   "Asset Category": "Financial Services",
-   "CUSIP": "80349A851",
-   "SEDOL": "BVMC4V9",
-   "Maturity": "2031-02-06",
-   "Coupon": "7.5"
   },
   {
    "Name": "Seapeak LLC",
@@ -1030,6 +1004,32 @@
    "SEDOL": "BSC9G79",
    "Maturity": "2029-12-15",
    "Coupon": "9"
+  },
+  {
+   "Name": "Redwood Trust Inc",
+   "Ticker": "-",
+   "Identifier": "758075840",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "9764",
+   "Asset Category": "Real Estate",
+   "CUSIP": "758075840",
+   "SEDOL": "BW5VPQ2",
+   "Maturity": "2031-06-01",
+   "Coupon": "9.75"
+  },
+  {
+   "Name": "Saratoga Investment Corp",
+   "Ticker": "-",
+   "Identifier": "80349A851",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "8241",
+   "Asset Category": "Financial Services",
+   "CUSIP": "80349A851",
+   "SEDOL": "BVMC4V9",
+   "Maturity": "2031-02-06",
+   "Coupon": "7.5"
   },
   {
    "Name": "Tsakos Energy Navigation Ltd",

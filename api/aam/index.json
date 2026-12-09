@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T04:06:45.426Z",
- "catalogReadAt": "2026-12-09T04:06:45.426Z",
+ "generatedAt": "2026-12-09T06:11:29.815Z",
+ "catalogReadAt": "2026-12-09T06:11:29.815Z",
  "source": {
   "provider": "AAM ETFs",
   "site": "https://www.aamlive.com",
@@ -10,7 +10,7 @@
  },
  "counts": {
   "funds": 10,
-  "holdings": 1193,
+  "holdings": 1194,
   "history": 8100
  },
  "funds": [
@@ -83,8 +83,8 @@
     "secYieldText": "1.20%",
     "week52Low": 22.327,
     "week52High": 25.68,
-    "range52w": 76.06,
-    "range52wClose": 24.8774,
+    "range52w": 76.05,
+    "range52wClose": 24.877,
     "range52wAsOf": "2026-12-08",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -105,7 +105,7 @@
     "dividendCut10y": false,
     "paymentsPerYear": 12,
     "payFrequency": "monthly",
-    "perf1y": 9.37,
+    "perf1y": 9.36,
     "perf3y": null,
     "perf5y": null,
     "perf10y": null,
@@ -122,7 +122,7 @@
     "corr1ySpy": 0.82,
     "upCapture3ySpy": null,
     "downCapture3ySpy": null,
-    "relStrength3mSpy": 6.06,
+    "relStrength3mSpy": 6.05,
     "stressReturnSpy": -2.68,
     "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
     "vsQqq1y": 5.99,
@@ -398,7 +398,7 @@
     "returnsBasis": "official AAM NAV total returns (aamlive.com dated performance table)",
     "performanceAsOf": "2026-09-30"
    },
-   "holdings": 227,
+   "holdings": 228,
    "history": 504
   },
   {
@@ -986,8 +986,8 @@
     "secYieldText": "2.44%",
     "week52Low": 26.96,
     "week52High": 31.03,
-    "range52w": 45.13,
-    "range52wClose": 28.7968,
+    "range52w": 45.14,
+    "range52wClose": 28.797,
     "range52wAsOf": "2026-12-08",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -1028,7 +1028,7 @@
     "relStrength3mSpy": -0.59,
     "stressReturnSpy": -10.73,
     "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
-    "vsQqq1y": 5.52,
+    "vsQqq1y": 5.53,
     "vsQqq3y": null,
     "vsQqq5y": null,
     "vsQqq10y": null,
@@ -1153,7 +1153,7 @@
     "beta1ySpy": 1.79,
     "corr1ySpy": 0.88,
     "upCapture3ySpy": 120.79,
-    "downCapture3ySpy": 139.32,
+    "downCapture3ySpy": 139.33,
     "relStrength3mSpy": -7.6,
     "stressReturnSpy": -25.12,
     "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",

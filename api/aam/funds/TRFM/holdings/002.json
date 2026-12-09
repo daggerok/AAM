@@ -18,19 +18,6 @@
  ],
  "rows": [
   {
-   "Name": "Reddit Inc",
-   "Ticker": "RDDT",
-   "Identifier": "BMVNLY2",
-   "Weight": "0.15",
-   "Market Value": "",
-   "Shares Held": "4699",
-   "Asset Category": "Communication Services",
-   "CUSIP": "",
-   "SEDOL": "BMVNLY2",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
    "Name": "Rheinmetall AG",
    "Ticker": "RNMBY",
    "Identifier": "B3K9YP0",
@@ -53,19 +40,6 @@
    "Asset Category": "Information Technology",
    "CUSIP": "",
    "SEDOL": "2634117",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Vestas Wind Systems A/S",
-   "Ticker": "VWDRY",
-   "Identifier": "B1P16F1",
-   "Weight": "0.15",
-   "Market Value": "",
-   "Shares Held": "58878",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "B1P16F1",
    "Maturity": "",
    "Coupon": ""
   },
@@ -96,15 +70,15 @@
    "Coupon": ""
   },
   {
-   "Name": "NIO Inc",
-   "Ticker": "NIO",
-   "Identifier": "BFZX9H8",
+   "Name": "Fair Isaac Corp",
+   "Ticker": "FICO",
+   "Identifier": "2330299",
    "Weight": "0.14",
    "Market Value": "",
-   "Shares Held": "169462",
-   "Asset Category": "Consumer Discretionary",
+   "Shares Held": "663",
+   "Asset Category": "Information Technology",
    "CUSIP": "",
-   "SEDOL": "BFZX9H8",
+   "SEDOL": "2330299",
    "Maturity": "",
    "Coupon": ""
   },
@@ -122,15 +96,15 @@
    "Coupon": ""
   },
   {
-   "Name": "Applied Digital Corp",
-   "Ticker": "APLD",
-   "Identifier": "BMCNFN8",
-   "Weight": "0.13",
+   "Name": "Vestas Wind Systems A/S",
+   "Ticker": "VWDRY",
+   "Identifier": "B1P16F1",
+   "Weight": "0.14",
    "Market Value": "",
-   "Shares Held": "28293",
-   "Asset Category": "Information Technology",
+   "Shares Held": "58878",
+   "Asset Category": "Industrials",
    "CUSIP": "",
-   "SEDOL": "BMCNFN8",
+   "SEDOL": "B1P16F1",
    "Maturity": "",
    "Coupon": ""
   },
@@ -144,6 +118,19 @@
    "Asset Category": "Information Technology",
    "CUSIP": "",
    "SEDOL": "BMDLRD5",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "NIO Inc",
+   "Ticker": "NIO",
+   "Identifier": "BFZX9H8",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "169462",
+   "Asset Category": "Consumer Discretionary",
+   "CUSIP": "",
+   "SEDOL": "BFZX9H8",
    "Maturity": "",
    "Coupon": ""
   },
@@ -174,28 +161,28 @@
    "Coupon": ""
   },
   {
+   "Name": "Applied Digital Corp",
+   "Ticker": "APLD",
+   "Identifier": "BMCNFN8",
+   "Weight": "0.12",
+   "Market Value": "",
+   "Shares Held": "28293",
+   "Asset Category": "Information Technology",
+   "CUSIP": "",
+   "SEDOL": "BMCNFN8",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
    "Weight": "0.12",
    "Market Value": "",
-   "Shares Held": "343895.08",
+   "Shares Held": "353474.76",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Contemporary Amperex Technology Co Ltd",
-   "Ticker": "CYATY",
-   "Identifier": "BTPF0L3",
-   "Weight": "0.12",
-   "Market Value": "",
-   "Shares Held": "35961",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "BTPF0L3",
    "Maturity": "",
    "Coupon": ""
   },
@@ -209,6 +196,19 @@
    "Asset Category": "Financials",
    "CUSIP": "",
    "SEDOL": "BL6K237",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "Contemporary Amperex Technology Co Ltd",
+   "Ticker": "CYATY",
+   "Identifier": "BTPF0L3",
+   "Weight": "0.11",
+   "Market Value": "",
+   "Shares Held": "35961",
+   "Asset Category": "Industrials",
+   "CUSIP": "",
+   "SEDOL": "BTPF0L3",
    "Maturity": "",
    "Coupon": ""
   },
