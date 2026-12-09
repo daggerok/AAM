@@ -848,15 +848,21 @@ describe('pipeline 4', () => {
     });
   });
 
-  test('a HISTORY_RANGE window that does not join the published history (another price basis) keeps the fund as published', async () => {
+  test('a HISTORY_RANGE window that does not join the published history (another price basis) keeps the history as published and no longer fails the fund', async () => {
     await testFeed(async (dir, root, base) => {
       await main({ ...integrationEnv, TICKERS: 'SPDV' }, { root, fetcher: base, now: fixedNow });
       const before = await snapshot(dir);
       const rebased: Fetcher = async (url, init) => url.includes('finance/chart/SPDV')
         ? Response.json({ chart: { result: [{ meta: { regularMarketPrice: 52, regularMarketTime: 1782777600 }, timestamp: [1782691200, 1782777600], indicators: { quote: [{ close: [50, 52], volume: [1, 1] }], adjclose: [{ adjclose: [50, 52] }] } }] } })
         : base(url, init);
-      const result = await main({ ...integrationEnv, TICKERS: 'SPDV', HISTORY_RANGE: '1y' }, { root, fetcher: rebased, now: fixedNow });
-      expect(result.providers.SPDV.warnings.join()).toContain('does not join the published history'); expect(await snapshot(dir)).toEqual(before);
+      const warned: string[] = [], warn = console.warn;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      let result;
+      try { result = await main({ ...integrationEnv, TICKERS: 'SPDV', HISTORY_RANGE: '1y' }, { root, fetcher: rebased, now: fixedNow }); } finally { console.warn = warn; }
+      // the history stays as published and the fund is no longer failed (settleWindowedChart)
+      expect(result.failed).toEqual([]);
+      const lines = warned.filter((line) => line.startsWith('[ chart    ] SPDV:'));
+      expect(lines).toHaveLength(1); expect(lines[0]).toContain('kept the published history'); expect(await snapshot(dir)).toEqual(before);
     });
   });
 });
@@ -952,6 +958,37 @@ describe('pipeline 5', () => {
       } finally {
         console.log = log; await rm(summaryFile, { force: true });
       }
+    });
+  });
+
+  test('a chart that does not join keeps the history and updates the fund: not joined keeps the published history, the fund is not failed, there is no retry request', async () => {
+    await testFeed(async (dir, root, base) => {
+      await main({ ...integrationEnv, TICKERS: 'SPDV' }, { root, fetcher: base, now: fixedNow });
+      const history = () => Bun.file(new URL('funds/SPDV/history/001.json', root)).text();
+      const published = await history();
+      const meta = await Bun.file(new URL('funds/SPDV/meta.json', root)).text();
+      // Yahoo answers ONE bar 13 days after the last published day (1782777600): no overlap; the issuer NAV changes
+      const last = 1782777600;
+      const urls: string[] = [];
+      const lone: Fetcher = async (url, init) => {
+        urls.push(url);
+        if (url.includes('finance/chart/SPDV')) {
+          return Response.json({ chart: { result: [{ meta: { regularMarketPrice: 52, regularMarketTime: last + 13 * 86_400, firstTradeDate: 1751241600, dataGranularity: '1d', exchangeName: 'NYSE' }, timestamp: [last + 13 * 86_400], indicators: { quote: [{ close: [52], volume: [1] }], adjclose: [{ adjclose: [52] }] } }] } });
+        }
+        const response = await base(url, init);
+        return url.endsWith('/ETF/Detail/SPDV') && init?.method !== 'POST' ? new Response((await response.text()).replace('$30.00', '$30.50')) : response;
+      };
+      const warned: string[] = [], warn = console.warn;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      let result;
+      try { result = await main({ ...integrationEnv, TICKERS: 'SPDV' }, { root, fetcher: lone, now: new Date('2026-10-14T06:00:00Z') }); } finally { console.warn = warn; }
+      expect(result.failed).toEqual([]);
+      expect(await history()).toBe(published);
+      expect(await Bun.file(new URL('funds/SPDV/meta.json', root)).text()).not.toBe(meta);
+      expect(urls.some((url) => url.includes(`period1=${last - 10 * 86_400}&`))).toBe(false); // processFund has no chart URL: no retry
+      const lines = warned.filter((line) => line.startsWith('[ chart    ] SPDV:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
     });
   });
 });
