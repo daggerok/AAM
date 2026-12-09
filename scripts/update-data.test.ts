@@ -208,7 +208,7 @@ describe('controls', () => {
     const c = readConfig(resolveControls(file, {}, {}, {}));
     expect([c.maxFetches, c.requestSleep, c.concurrency, c.maxRetries, c.holdingsPageSize, c.historyPageSize]).toEqual([0, 1, 2, 2, 250, 1000]);
     expect([c.historyRange, c.edgarFallback, c.skipAam, c.skipYahoo, c.tickers]).toEqual(['max', true, false, false, []]);
-    expect(c.secUa).toBe('daggerok ETF feed daggerok@gmail.com'); expect(file.SEC_UA).toBe(c.secUa);
+    expect(c.secUa).toBe(''); expect(file.SEC_UA).toBe(c.secUa);
     expect(readConfig().aumRange).toBeUndefined();
   });
 

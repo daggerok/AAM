@@ -10,7 +10,7 @@
   "EDGAR_FALLBACK": "true",
   "SKIP_AAM": "false",
   "SKIP_YAHOO": "false",
-  "SEC_UA": "daggerok ETF feed daggerok@gmail.com",
+  "SEC_UA": "",
   "AUM": ":",
   "TER": ":",
   "DIVIDEND_YIELD": ":",
