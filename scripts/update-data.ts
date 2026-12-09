@@ -3240,7 +3240,7 @@ export function dividendForward(events: DividendEvent[], asOf: string, firstDay:
   }
   const from = dividendMinusMonths(asOf, 12);
   let rate = 0, count = 0;
-  for (let i = 0; i < regular.length; i += 1) if (regular[i].date > from && regular[i].date <= asOf) { rate += regular[i].amount; count += 1; }
+  for (let i = 0; i < regular.length; i += 1) if (regular[i].date > from) { rate += regular[i].amount; count += 1; }
   return { rate, paymentsPerYear: count || null, payFrequency: frequency };
 }
 
