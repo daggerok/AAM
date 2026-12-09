@@ -2,7 +2,7 @@
  "ticker": "PFLD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1771,
+ "totalRows": 1772,
  "headers": [
   "Date",
   "Close",
@@ -4635,6 +4635,12 @@
    "Close": "18.9",
    "Adj Close": "18.9",
    "Volume": "81300"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "18.948",
+   "Adj Close": "18.95",
+   "Volume": "30534"
   }
  ]
 }

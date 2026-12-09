@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T06:11:29.815Z",
+ "generatedAt": "2026-12-09T16:52:35.010Z",
  "ticker": "SAWS",
  "name": "AAM Sawgrass U.S. Small Cap Quality Growth ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWS",
   "inception": "2024-07-30",
   "secYield": -0.04,
-  "nav": 21.66,
-  "asOfDate": "2026-12-07"
+  "nav": 21.88,
+  "asOfDate": "2026-12-08"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWS",
@@ -41,23 +41,23 @@
   "net": 0.55
  },
  "nav": {
-  "display": "$21.66",
-  "value": 21.66,
-  "asOfDate": "Dec 07 2026"
+  "display": "$21.88",
+  "value": 21.88,
+  "asOfDate": "Dec 08 2026"
  },
  "marketPrice": {
-  "display": "$21.64",
-  "value": 21.64,
-  "asOfDate": "Dec 07 2026"
+  "display": "$21.88",
+  "value": 21.88,
+  "asOfDate": "Dec 08 2026"
  },
  "premiumDiscount": {
-  "display": "-0.09%",
-  "value": -0.09
+  "display": "0.00%",
+  "value": 0
  },
  "aum": {
-  "display": "$6.72 M",
-  "value": 6715003,
-  "asOfDate": "Dec 07 2026",
+  "display": "$6.78 M",
+  "value": 6782025,
+  "asOfDate": "Dec 08 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 592,
-  "asOf": "Dec 08 2026",
+  "totalRows": 593,
+  "asOf": "Dec 09 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

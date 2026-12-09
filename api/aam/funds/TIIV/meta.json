@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T06:11:29.815Z",
+ "generatedAt": "2026-12-09T16:52:35.010Z",
  "ticker": "TIIV",
  "name": "AAM Todd International Intrinsic Value ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
   "inception": "2025-07-24",
-  "secYield": 2.44,
-  "nav": 28.66,
-  "asOfDate": "2026-12-07"
+  "secYield": 2.45,
+  "nav": 28.68,
+  "asOfDate": "2026-12-08"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
@@ -41,34 +41,34 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$28.66",
-  "value": 28.66,
-  "asOfDate": "Dec 07 2026"
+  "display": "$28.68",
+  "value": 28.68,
+  "asOfDate": "Dec 08 2026"
  },
  "marketPrice": {
-  "display": "$28.75",
-  "value": 28.75,
-  "asOfDate": "Dec 07 2026"
+  "display": "$28.80",
+  "value": 28.8,
+  "asOfDate": "Dec 08 2026"
  },
  "premiumDiscount": {
-  "display": "0.31%",
-  "value": 0.31
+  "display": "0.42%",
+  "value": 0.42
  },
  "aum": {
-  "display": "$31.07 M",
-  "value": 31070342.04,
-  "asOfDate": "Dec 07 2026",
+  "display": "$31.10 M",
+  "value": 31095169.26,
+  "asOfDate": "Dec 08 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 2.23,
-  "dividendYieldText": "2.23%",
+  "dividendYield": 2.22,
+  "dividendYieldText": "2.22%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 2.44,
-  "secYieldText": "2.44%",
+  "secYield": 2.45,
+  "secYieldText": "2.45%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 2.44,
-  "unsubsidizedSecYield": 2.44
+  "subsidizedSecYield": 2.45,
+  "unsubsidizedSecYield": 2.45
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 346,
-  "asOf": "Dec 08 2026",
+  "totalRows": 347,
+  "asOf": "Dec 09 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
