@@ -447,19 +447,6 @@
    "Coupon": "8.25"
   },
   {
-   "Name": "Adamas Trust Inc",
-   "Ticker": "-",
-   "Identifier": "649604881",
-   "Weight": "0.07",
-   "Market Value": "",
-   "Shares Held": "12337",
-   "Asset Category": "Real Estate",
-   "CUSIP": "649604881",
-   "SEDOL": "BF2FGW1",
-   "Maturity": "2200-12-31",
-   "Coupon": "8"
-  },
-  {
    "Name": "Atlanticus Holdings Corp",
    "Ticker": "-",
    "Identifier": "04914Y409",
@@ -642,6 +629,19 @@
    "Coupon": "6.875"
   },
   {
+   "Name": "Adamas Trust Inc",
+   "Ticker": "-",
+   "Identifier": "649604881",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "12337",
+   "Asset Category": "Real Estate",
+   "CUSIP": "649604881",
+   "SEDOL": "BF2FGW1",
+   "Maturity": "2200-12-31",
+   "Coupon": "8"
+  },
+  {
    "Name": "Bank of America Corp",
    "Ticker": "-",
    "Identifier": "060505815",
@@ -666,19 +666,6 @@
    "SEDOL": "BNDN5T0",
    "Maturity": "2028-01-31",
    "Coupon": "6"
-  },
-  {
-   "Name": "Bread Financial Holdings Inc",
-   "Ticker": "-",
-   "Identifier": "018581603",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "9664",
-   "Asset Category": "Financial Services",
-   "CUSIP": "018581603",
-   "SEDOL": "BSNNTN7",
-   "Maturity": "2200-12-31",
-   "Coupon": "8.875"
   },
   {
    "Name": "Chimera Investment Corp",
@@ -863,6 +850,19 @@
    "Coupon": "5.25"
   },
   {
+   "Name": "Saratoga Investment Corp",
+   "Ticker": "-",
+   "Identifier": "80349A851",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "8241",
+   "Asset Category": "Financial Services",
+   "CUSIP": "80349A851",
+   "SEDOL": "BVMC4V9",
+   "Maturity": "2031-02-06",
+   "Coupon": "7.5"
+  },
+  {
    "Name": "Seapeak LLC",
    "Ticker": "-",
    "Identifier": "Y8564M204",
@@ -926,6 +926,19 @@
    "SEDOL": "B06H0T3",
    "Maturity": "2200-12-31",
    "Coupon": "0"
+  },
+  {
+   "Name": "Bread Financial Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "018581603",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "9664",
+   "Asset Category": "Financial Services",
+   "CUSIP": "018581603",
+   "SEDOL": "BSNNTN7",
+   "Maturity": "2200-12-31",
+   "Coupon": "8.875"
   },
   {
    "Name": "Ellington Financial Inc",
@@ -1017,19 +1030,6 @@
    "SEDOL": "BW5VPQ2",
    "Maturity": "2031-06-01",
    "Coupon": "9.75"
-  },
-  {
-   "Name": "Saratoga Investment Corp",
-   "Ticker": "-",
-   "Identifier": "80349A851",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "8241",
-   "Asset Category": "Financial Services",
-   "CUSIP": "80349A851",
-   "SEDOL": "BVMC4V9",
-   "Maturity": "2031-02-06",
-   "Coupon": "7.5"
   },
   {
    "Name": "Tsakos Energy Navigation Ltd",
