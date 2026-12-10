@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T14:28:04.551Z",
+ "generatedAt": "2026-12-10T18:22:47.315Z",
  "ticker": "TRFM",
  "name": "AAM Transformers ETF",
  "category": "Equity",
@@ -175,8 +175,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1109,
-  "asOf": "Dec 09 2026",
+  "totalRows": 1110,
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
