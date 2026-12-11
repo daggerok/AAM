@@ -31,6 +31,19 @@
    "Coupon": "6.774"
   },
   {
+   "Name": "Birch Grove CLO 16 Ltd 5.268% 04/23/2039",
+   "Ticker": "-",
+   "Identifier": "090971AA0",
+   "Weight": "2.42",
+   "Market Value": "",
+   "Shares Held": "1500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "090971AA0",
+   "SEDOL": "",
+   "Maturity": "2039-04-23",
+   "Coupon": "5.268"
+  },
+  {
    "Name": "CTM CLO 2025-1 Ltd 5.5425% 07/15/2038",
    "Ticker": "-",
    "Identifier": "12719PAA9",
@@ -44,17 +57,17 @@
    "Coupon": "5.5425"
   },
   {
-   "Name": "Birch Grove CLO 16 Ltd 5.268% 04/23/2039",
+   "Name": "Silver Point SCF CLO V Ltd 5.7844% 04/20/2038",
    "Ticker": "-",
-   "Identifier": "090971AA0",
-   "Weight": "2.41",
+   "Identifier": "827916AC1",
+   "Weight": "2.42",
    "Market Value": "",
    "Shares Held": "1500000",
    "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "090971AA0",
+   "CUSIP": "827916AC1",
    "SEDOL": "",
-   "Maturity": "2039-04-23",
-   "Coupon": "5.268"
+   "Maturity": "2038-04-20",
+   "Coupon": "5.7844"
   },
   {
    "Name": "Cerberus Loan Funding 50 LLC 6.6425% 07/15/2037",
@@ -96,23 +109,10 @@
    "Coupon": "6.674"
   },
   {
-   "Name": "Silver Point SCF CLO V Ltd 5.7844% 04/20/2038",
-   "Ticker": "-",
-   "Identifier": "827916AC1",
-   "Weight": "2.41",
-   "Market Value": "",
-   "Shares Held": "1500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "827916AC1",
-   "SEDOL": "",
-   "Maturity": "2038-04-20",
-   "Coupon": "5.7844"
-  },
-  {
    "Name": "Palmer Square CLO 2021-3 Ltd 6.8425% 10/15/2038",
    "Ticker": "-",
    "Identifier": "69688FAW0",
-   "Weight": "2.38",
+   "Weight": "2.39",
    "Market Value": "",
    "Shares Held": "1500000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -138,7 +138,7 @@
    "Name": "Abry Liquid Credit CLO 2026-3 Ltd 6.8844% 04/20/2039",
    "Ticker": "-",
    "Identifier": "00384AAJ2",
-   "Weight": "2.02",
+   "Weight": "2.03",
    "Market Value": "",
    "Shares Held": "1250000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -203,7 +203,7 @@
    "Name": "Benefit Street Partners CLO XXXIX Ltd 7.6925% 04/15/2038",
    "Ticker": "-",
    "Identifier": "081930AL3",
-   "Weight": "1.67",
+   "Weight": "1.66",
    "Market Value": "",
    "Shares Held": "1046000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -528,7 +528,7 @@
    "Name": "Neuberger Berman Loan Advisers CLO 47 Ltd 6.8389% 04/16/2035",
    "Ticker": "-",
    "Identifier": "64135DAQ8",
-   "Weight": "1.59",
+   "Weight": "1.58",
    "Market Value": "",
    "Shares Held": "1000000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -551,7 +551,7 @@
    "Coupon": "9.0425"
   },
   {
-   "Name": "Eldridge CLO 2026-4 Ltd 0% 07/23/2039",
+   "Name": "Eldridge CLO 2026-4 Ltd 8.1467% 07/23/2039",
    "Ticker": "-",
    "Identifier": "284925AL8",
    "Weight": "1.55",
@@ -561,7 +561,7 @@
    "CUSIP": "284925AL8",
    "SEDOL": "",
    "Maturity": "2039-07-23",
-   "Coupon": "0"
+   "Coupon": "8.1467"
   },
   {
    "Name": "HPS Loan Management 2024-22 Ltd 6.9844% 10/20/2037",
@@ -632,9 +632,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "1.31",
+   "Weight": "1.32",
    "Market Value": "",
-   "Shares Held": "811166.05",
+   "Shares Held": "821538.53",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -746,6 +746,19 @@
    "Coupon": "5.2025"
   },
   {
+   "Name": "Lighthouse Park CLO Ltd 6.574% 10/24/2037",
+   "Ticker": "-",
+   "Identifier": "53229VAG0",
+   "Weight": "0.81",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "53229VAG0",
+   "SEDOL": "",
+   "Maturity": "2037-10-24",
+   "Coupon": "6.574"
+  },
+  {
    "Name": "Voya CLO 2022-1 Ltd 5.8344% 04/20/2035",
    "Ticker": "-",
    "Identifier": "92918UAN1",
@@ -770,19 +783,6 @@
    "SEDOL": "",
    "Maturity": "2037-10-26",
    "Coupon": "5.724"
-  },
-  {
-   "Name": "Lighthouse Park CLO Ltd 6.574% 10/24/2037",
-   "Ticker": "-",
-   "Identifier": "53229VAG0",
-   "Weight": "0.8",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "53229VAG0",
-   "SEDOL": "",
-   "Maturity": "2037-10-24",
-   "Coupon": "6.574"
   },
   {
    "Name": "Magnetite XXXIV Ltd 6.5925% 01/15/2038",
