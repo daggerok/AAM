@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:31:55.653Z",
+ "generatedAt": "2026-12-12T14:46:00.736Z",
  "ticker": "PFLD",
  "name": "AAM Low Duration Preferred & Income Securities ETF",
  "category": "Preferred & Hybrid Securities",
@@ -10,9 +10,9 @@
   "category": "Preferred & Hybrid Securities",
   "fundPage": "https://www.aamlive.com/ETF/Detail/PFLD",
   "inception": "2019-11-19",
-  "secYield": 6.27,
-  "nav": 18.88,
-  "asOfDate": "2026-12-10"
+  "secYield": 6.29,
+  "nav": 18.85,
+  "asOfDate": "2026-12-11"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/PFLD",
@@ -41,34 +41,34 @@
   "net": 0.45
  },
  "nav": {
-  "display": "$18.88",
-  "value": 18.88,
-  "asOfDate": "Dec 10 2026"
+  "display": "$18.85",
+  "value": 18.85,
+  "asOfDate": "Dec 11 2026"
  },
  "marketPrice": {
-  "display": "$18.86",
-  "value": 18.86,
-  "asOfDate": "Dec 10 2026"
+  "display": "$18.82",
+  "value": 18.82,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
-  "display": "-0.11%",
-  "value": -0.11
+  "display": "-0.16%",
+  "value": -0.16
  },
  "aum": {
-  "display": "$350.24 M",
-  "value": 350235130,
-  "asOfDate": "Dec 10 2026",
+  "display": "$349.76 M",
+  "value": 349758395,
+  "asOfDate": "Dec 11 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 5.73,
-  "dividendYieldText": "5.73%",
+  "dividendYield": 5.74,
+  "dividendYieldText": "5.74%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 6.27,
-  "secYieldText": "6.27%",
+  "secYield": 6.29,
+  "secYieldText": "6.29%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 6.27,
-  "unsubsidizedSecYield": 6.27
+  "subsidizedSecYield": 6.29,
+  "unsubsidizedSecYield": 6.29
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",

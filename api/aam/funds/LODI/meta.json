@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:31:55.653Z",
+ "generatedAt": "2026-12-12T14:46:00.736Z",
  "ticker": "LODI",
  "name": "AAM SLC Low Duration Income ETF",
  "category": "Fixed Income",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
   "inception": "2024-12-03",
   "secYield": 5.4,
-  "nav": 24.87,
-  "asOfDate": "2026-12-10"
+  "nav": 24.89,
+  "asOfDate": "2026-12-11"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
@@ -41,23 +41,23 @@
   "net": 0.15
  },
  "nav": {
-  "display": "$24.87",
-  "value": 24.87,
-  "asOfDate": "Dec 10 2026"
- },
- "marketPrice": {
   "display": "$24.89",
   "value": 24.89,
-  "asOfDate": "Dec 10 2026"
+  "asOfDate": "Dec 11 2026"
+ },
+ "marketPrice": {
+  "display": "$24.91",
+  "value": 24.91,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
   "display": "0.08%",
   "value": 0.08
  },
  "aum": {
-  "display": "$110.68 M",
-  "value": 110684405,
-  "asOfDate": "Dec 10 2026",
+  "display": "$110.75 M",
+  "value": 110749820,
+  "asOfDate": "Dec 11 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -67,7 +67,7 @@
   "secYield": 5.4,
   "secYieldText": "5.40%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 5.64,
+  "subsidizedSecYield": 5.65,
   "unsubsidizedSecYield": 5.4
  },
  "officialReturns": {
