@@ -135,19 +135,6 @@
    "Coupon": "6.6844"
   },
   {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "2.06",
-   "Market Value": "",
-   "Shares Held": "1276914.23",
-   "Asset Category": "Cash & Other",
-   "CUSIP": "",
-   "SEDOL": "",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
    "Name": "Abry Liquid Credit CLO 2026-3 Ltd 6.8844% 04/20/2039",
    "Ticker": "-",
    "Identifier": "00384AAJ2",
@@ -216,7 +203,7 @@
    "Name": "Benefit Street Partners CLO XXXIX Ltd 7.6925% 04/15/2038",
    "Ticker": "-",
    "Identifier": "081930AL3",
-   "Weight": "1.67",
+   "Weight": "1.66",
    "Market Value": "",
    "Shares Held": "1046000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -525,23 +512,10 @@
    "Coupon": "6.9344"
   },
   {
-   "Name": "Madison Park Funding LXIX Ltd 8.824% 07/25/2037",
-   "Ticker": "-",
-   "Identifier": "55822VAL5",
-   "Weight": "1.59",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "55822VAL5",
-   "SEDOL": "",
-   "Maturity": "2037-07-25",
-   "Coupon": "8.824"
-  },
-  {
    "Name": "Neuberger Berman Loan Advisers CLO 47 Ltd 6.8389% 04/16/2035",
    "Ticker": "-",
    "Identifier": "64135DAQ8",
-   "Weight": "1.59",
+   "Weight": "1.58",
    "Market Value": "",
    "Shares Held": "1000000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -562,6 +536,32 @@
    "SEDOL": "",
    "Maturity": "2038-03-31",
    "Coupon": "9.0425"
+  },
+  {
+   "Name": "Madison Park Funding LXIX Ltd 8.824% 07/25/2037",
+   "Ticker": "-",
+   "Identifier": "55822VAL5",
+   "Weight": "1.56",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "55822VAL5",
+   "SEDOL": "",
+   "Maturity": "2037-07-25",
+   "Coupon": "8.824"
+  },
+  {
+   "Name": "Eldridge CLO 2026-4 Ltd 8.1467% 07/23/2039",
+   "Ticker": "-",
+   "Identifier": "284925AL8",
+   "Weight": "1.55",
+   "Market Value": "",
+   "Shares Held": "975000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "284925AL8",
+   "SEDOL": "",
+   "Maturity": "2039-07-23",
+   "Coupon": "8.1467"
   },
   {
    "Name": "HPS Loan Management 2024-22 Ltd 6.9844% 10/20/2037",
@@ -627,6 +627,19 @@
    "SEDOL": "BV9C951",
    "Maturity": "2038-10-18",
    "Coupon": "5.4062"
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "1.38",
+   "Market Value": "",
+   "Shares Held": "854281",
+   "Asset Category": "Cash & Other",
+   "CUSIP": "",
+   "SEDOL": "",
+   "Maturity": "",
+   "Coupon": ""
   },
   {
    "Name": "HPS Loan Management 2021-16 Ltd 5.718% 01/23/2035",
@@ -757,19 +770,6 @@
    "SEDOL": "",
    "Maturity": "2035-04-20",
    "Coupon": "5.8344"
-  },
-  {
-   "Name": "Canyon CLO 2025-1 Ltd 6.7925% 04/15/2038",
-   "Ticker": "-",
-   "Identifier": "138919AJ4",
-   "Weight": "0.8",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "138919AJ4",
-   "SEDOL": "BVPCWH8",
-   "Maturity": "2038-04-15",
-   "Coupon": "6.7925"
   },
   {
    "Name": "Golub Capital Partners Private Credit Fund CLO 5.724% 10/26/2037",
