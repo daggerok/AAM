@@ -277,7 +277,7 @@ describe('controls 2', () => {
     const root = pathToFileURL((await mkdtemp(tmpdir() + '/aam-redact-')) + '/');
     try { await main({ SKIP_AAM: 'true', SKIP_YAHOO: 'true', EDGAR_FALLBACK: 'false', REQUEST_SLEEP: '0' }, { root, fetcher: async () => new Response('offline', { status: 403 }) }).catch(() => undefined); }
     finally { console.log = log; await rm(root, { recursive: true, force: true }); }
-    const config = lines.find(l => l.includes('[ config   ]')) ?? '';
+    const config = lines.find(l => l.includes('[ config    ]')) ?? '';
     expect(config).toContain('SEC_UA=<redacted>'); expect(config).not.toContain('@');
   });
 });
@@ -861,7 +861,7 @@ describe('pipeline 4', () => {
       try { result = await main({ ...integrationEnv, TICKERS: 'SPDV', HISTORY_RANGE: '1y' }, { root, fetcher: rebased, now: fixedNow }); } finally { console.warn = warn; }
       // the history stays as published and the fund is no longer failed (settleWindowedChart)
       expect(result.failed).toEqual([]);
-      const lines = warned.filter((line) => line.startsWith('[ chart    ] SPDV:'));
+      const lines = warned.filter((line) => line.startsWith('[ chart     ] SPDV:'));
       expect(lines).toHaveLength(1); expect(lines[0]).toContain('kept the published history'); expect(await snapshot(dir)).toEqual(before);
     });
   });
@@ -986,7 +986,7 @@ describe('pipeline 5', () => {
       expect(await history()).toBe(published);
       expect(await Bun.file(new URL('funds/SPDV/meta.json', root)).text()).not.toBe(meta);
       expect(urls.some((url) => url.includes(`period1=${last - 10 * 86_400}&`))).toBe(false); // processFund has no chart URL: no retry
-      const lines = warned.filter((line) => line.startsWith('[ chart    ] SPDV:'));
+      const lines = warned.filter((line) => line.startsWith('[ chart     ] SPDV:'));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
