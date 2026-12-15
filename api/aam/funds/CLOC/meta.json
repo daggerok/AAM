@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:28:03.627Z",
+ "generatedAt": "2026-12-15T13:19:26.387Z",
  "ticker": "CLOC",
  "name": "AAM Crescent CLO ETF",
  "category": "Fixed Income",
@@ -10,9 +10,9 @@
   "category": "Fixed Income",
   "fundPage": "https://www.aamlive.com/ETF/Detail/CLOC",
   "inception": "2025-10-22",
-  "secYield": 6.03,
+  "secYield": 6.02,
   "nav": 24.84,
-  "asOfDate": "2026-12-11"
+  "asOfDate": "2026-12-14"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/CLOC",
@@ -43,12 +43,12 @@
  "nav": {
   "display": "$24.84",
   "value": 24.84,
-  "asOfDate": "Dec 11 2026"
+  "asOfDate": "Dec 14 2026"
  },
  "marketPrice": {
   "display": "$24.96",
   "value": 24.96,
-  "asOfDate": "Dec 11 2026"
+  "asOfDate": "Dec 14 2026"
  },
  "premiumDiscount": {
   "display": "0.48%",
@@ -56,19 +56,19 @@
  },
  "aum": {
   "display": "$62.11 M",
-  "value": 62105000,
-  "asOfDate": "Dec 11 2026",
+  "value": 62111500,
+  "asOfDate": "Dec 14 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 6.25,
   "dividendYieldText": "6.25%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 6.03,
-  "secYieldText": "6.03%",
+  "secYield": 6.02,
+  "secYieldText": "6.02%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
   "subsidizedSecYield": 6.34,
-  "unsubsidizedSecYield": 6.03
+  "unsubsidizedSecYield": 6.02
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",

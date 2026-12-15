@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:28:03.627Z",
+ "generatedAt": "2026-12-15T13:19:26.387Z",
  "ticker": "TRFM",
  "name": "AAM Transformers ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/TRFM",
   "inception": "2022-07-11",
   "secYield": 0.2,
-  "nav": 50.24,
-  "asOfDate": "2026-12-11"
+  "nav": 49.75,
+  "asOfDate": "2026-12-14"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TRFM",
@@ -41,23 +41,23 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$50.24",
-  "value": 50.24,
-  "asOfDate": "Dec 11 2026"
+  "display": "$49.75",
+  "value": 49.75,
+  "asOfDate": "Dec 14 2026"
  },
  "marketPrice": {
-  "display": "$50.22",
-  "value": 50.22,
-  "asOfDate": "Dec 11 2026"
+  "display": "$49.69",
+  "value": 49.69,
+  "asOfDate": "Dec 14 2026"
  },
  "premiumDiscount": {
-  "display": "-0.04%",
-  "value": -0.04
+  "display": "-0.12%",
+  "value": -0.12
  },
  "aum": {
-  "display": "$278.82 M",
-  "value": 278824230,
-  "asOfDate": "Dec 11 2026",
+  "display": "$276.13 M",
+  "value": 276125820,
+  "asOfDate": "Dec 14 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
