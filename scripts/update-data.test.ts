@@ -13,6 +13,7 @@ import {
   isCertError, installSystemCa, systemCaActive,
   dateTextToIso, toIsoDate, pruneStalePages, buildPages, writePages, readPreviousSheet, mergeHistory, mergeDividends, batchSelection, initializeCatalogSeed, validatePortfolioPreview, holdingsGuard, holdingsWeightCount, catalogOnlyRow, main,
   CLOSED_FUNDS, HOLDINGS_GUARD_RELAX, closedFund,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 import type { Fetcher } from './update-data';
 
@@ -211,7 +212,9 @@ describe('controls', () => {
     expect(c.secUa).toBe(''); expect(file.SEC_UA).toBe(c.secUa);
     expect(readConfig().aumRange).toBeUndefined();
   });
+});
 
+describe('controls 3', () => {
   test('strict validation: bad shapes, unknown keys, CR/LF/NUL, bad ranges and HISTORY_RANGE are errors, never a fallback', () => {
     const badLayers = [null, [], 'x', { UNKNOWN: 1 }, { TOKEN: 'forbidden' }, { TICKERS: ['SPDV'] }, { TICKERS: { a: 1 } }, { SEC_UA: 'x\nEVIL=yes' }, { SEC_UA: 'x\ry' }, { SEC_UA: 'x\0y' }, { CONCURRENCY: 0 }, { MAX_FETCHES: 1.5 }, { MAX_RETRIES: 0 }, { VERBOSE: 'maybe' }, { USE_SYSTEM_CA: 'maybe' }, { AUM: '1:2:3' }];
     for (const bad of badLayers) { expect(() => resolveControls(bad)).toThrow(); expect(() => resolveControls({}, bad)).toThrow(); }
@@ -229,6 +232,7 @@ describe('controls', () => {
     expect(readConfig({ AAM_TICKERS: 'spdv;pfld SPDV', MAX_RETRIES: '1', REQUEST_SLEEP: '', AAM_CONCURRENCY: '3' }, { CONCURRENCY: '7' }).tickers).toEqual(['PFLD', 'SPDV']);
     expect(readConfig({ AAM_CONCURRENCY: '3' }, { CONCURRENCY: '7' }).concurrency).toBe(3);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
