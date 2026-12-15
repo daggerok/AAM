@@ -684,9 +684,9 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "50",
-   "Adj Close": "50",
-   "Volume": "4406"
+   "Close": "50.009998",
+   "Adj Close": "50.01",
+   "Volume": "39640"
   }
  ]
 }
