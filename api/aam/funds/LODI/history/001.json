@@ -2,7 +2,7 @@
  "ticker": "LODI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 508,
+ "totalRows": 509,
  "headers": [
   "Date",
   "Close",
@@ -3057,6 +3057,12 @@
    "Close": "24.93",
    "Adj Close": "24.93",
    "Volume": "33500"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "24.959999",
+   "Adj Close": "24.96",
+   "Volume": "1642"
   }
  ]
 }

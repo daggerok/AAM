@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:19:26.387Z",
+ "generatedAt": "2026-12-15T15:36:48.571Z",
  "ticker": "LODI",
  "name": "AAM SLC Low Duration Income ETF",
  "category": "Fixed Income",
@@ -446,8 +446,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 508,
-  "asOf": "Dec 14 2026",
+  "totalRows": 509,
+  "asOf": "Dec 15 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
