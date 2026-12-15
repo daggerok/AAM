@@ -31,19 +31,6 @@
    "Coupon": "7.75"
   },
   {
-   "Name": "Western Alliance Bancorp",
-   "Ticker": "-",
-   "Identifier": "957638406",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "19739",
-   "Asset Category": "Banking",
-   "CUSIP": "957638406",
-   "SEDOL": "BNZJSP3",
-   "Maturity": "2200-12-31",
-   "Coupon": "4.25"
-  },
-  {
    "Name": "Associated Banc-Corp",
    "Ticker": "-",
    "Identifier": "045487600",
@@ -135,7 +122,7 @@
    "Coupon": "7"
   },
   {
-   "Name": "Sumisho Air Lease Corp 4.125% 12/15/2174",
+   "Name": "Sumisho Air Lease Corp 4.125% 12/15/2175",
    "Ticker": "-",
    "Identifier": "00912XBK9",
    "Weight": "0.13",
@@ -187,6 +174,19 @@
    "Coupon": "7.758"
   },
   {
+   "Name": "Western Alliance Bancorp",
+   "Ticker": "-",
+   "Identifier": "957638406",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "19739",
+   "Asset Category": "Banking",
+   "CUSIP": "957638406",
+   "SEDOL": "BNZJSP3",
+   "Maturity": "2200-12-31",
+   "Coupon": "4.25"
+  },
+  {
    "Name": "BAC Capital Trust XIV 4.5562% 09/15/2175",
    "Ticker": "-",
    "Identifier": "05518VAA3",
@@ -200,7 +200,7 @@
    "Coupon": "4.556"
   },
   {
-   "Name": "First Citizens BancShares Inc/NC 7.5% 12/15/2174",
+   "Name": "First Citizens BancShares Inc/NC 7.5% 12/15/2175",
    "Ticker": "-",
    "Identifier": "31959XAK9",
    "Weight": "0.12",
@@ -211,6 +211,19 @@
    "SEDOL": "C0BCT84",
    "Maturity": "2200-12-31",
    "Coupon": "7.5"
+  },
+  {
+   "Name": "M&T Bank Corp",
+   "Ticker": "-",
+   "Identifier": "55261F872",
+   "Weight": "0.12",
+   "Market Value": "",
+   "Shares Held": "16047",
+   "Asset Category": "Banking",
+   "CUSIP": "55261F872",
+   "SEDOL": "BPQT641",
+   "Maturity": "2200-12-31",
+   "Coupon": "5.625"
   },
   {
    "Name": "Rithm Capital Corp",
@@ -226,7 +239,7 @@
    "Coupon": "7.125"
   },
   {
-   "Name": "Sumisho Air Lease Corp 6% 12/15/2174",
+   "Name": "Sumisho Air Lease Corp 6% 12/15/2175",
    "Ticker": "-",
    "Identifier": "00912XBQ6",
    "Weight": "0.12",
@@ -250,19 +263,6 @@
    "SEDOL": "BYYPKL9",
    "Maturity": "2200-12-31",
    "Coupon": "8"
-  },
-  {
-   "Name": "M&T Bank Corp",
-   "Ticker": "-",
-   "Identifier": "55261F872",
-   "Weight": "0.11",
-   "Market Value": "",
-   "Shares Held": "16047",
-   "Asset Category": "Banking",
-   "CUSIP": "55261F872",
-   "SEDOL": "BPQT641",
-   "Maturity": "2200-12-31",
-   "Coupon": "5.625"
   },
   {
    "Name": "Tennessee Valley Authority",
@@ -304,6 +304,19 @@
    "Coupon": "5.25"
   },
   {
+   "Name": "FMC Corp 8.45% 11/01/2055",
+   "Ticker": "-",
+   "Identifier": "302491AZ8",
+   "Weight": "0.1",
+   "Market Value": "",
+   "Shares Held": "1180000",
+   "Asset Category": "Basic Industry",
+   "CUSIP": "302491AZ8",
+   "SEDOL": "BRJF1M3",
+   "Maturity": "2055-11-01",
+   "Coupon": "8.45"
+  },
+  {
    "Name": "WesBanco Inc",
    "Ticker": "-",
    "Identifier": "950810887",
@@ -328,19 +341,6 @@
    "SEDOL": "2613741",
    "Maturity": "2038-08-01",
    "Coupon": "7.5"
-  },
-  {
-   "Name": "FMC Corp 8.45% 11/01/2055",
-   "Ticker": "-",
-   "Identifier": "302491AZ8",
-   "Weight": "0.09",
-   "Market Value": "",
-   "Shares Held": "1180000",
-   "Asset Category": "Basic Industry",
-   "CUSIP": "302491AZ8",
-   "SEDOL": "BRJF1M3",
-   "Maturity": "2055-11-01",
-   "Coupon": "8.45"
   },
   {
    "Name": "MFA Financial Inc",
@@ -484,19 +484,6 @@
    "SEDOL": "BGHCHV0",
    "Maturity": "2200-12-31",
    "Coupon": "7.75"
-  },
-  {
-   "Name": "CION Investment Corp",
-   "Ticker": "-",
-   "Identifier": "17259U402",
-   "Weight": "0.07",
-   "Market Value": "",
-   "Shares Held": "9492",
-   "Asset Category": "Financial Services",
-   "CUSIP": "17259U402",
-   "SEDOL": "BW1M7C9",
-   "Maturity": "2031-03-31",
-   "Coupon": "7.5"
   },
   {
    "Name": "ConnectOne Bancorp Inc",
@@ -655,19 +642,6 @@
    "Coupon": "8"
   },
   {
-   "Name": "BRC Group Holdings Inc",
-   "Ticker": "-",
-   "Identifier": "05580M835",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "12307",
-   "Asset Category": "Financial Services",
-   "CUSIP": "05580M835",
-   "SEDOL": "BNDN5T0",
-   "Maturity": "2028-01-31",
-   "Coupon": "6"
-  },
-  {
    "Name": "Chimera Investment Corp",
    "Ticker": "-",
    "Identifier": "16934Q869",
@@ -679,6 +653,19 @@
    "SEDOL": "BVN5M35",
    "Maturity": "2030-08-15",
    "Coupon": "8.875"
+  },
+  {
+   "Name": "CION Investment Corp",
+   "Ticker": "-",
+   "Identifier": "17259U402",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "9492",
+   "Asset Category": "Financial Services",
+   "CUSIP": "17259U402",
+   "SEDOL": "BW1M7C9",
+   "Maturity": "2031-03-31",
+   "Coupon": "7.5"
   },
   {
    "Name": "Compass Diversified Holdings",
@@ -731,19 +718,6 @@
    "SEDOL": "BZ0CHS7",
    "Maturity": "2200-12-31",
    "Coupon": "7.5"
-  },
-  {
-   "Name": "Kemper Corp",
-   "Ticker": "-",
-   "Identifier": "488401308",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "8005",
-   "Asset Category": "Insurance",
-   "CUSIP": "488401308",
-   "SEDOL": "BNW0GQ6",
-   "Maturity": "2062-03-15",
-   "Coupon": "5.875"
   },
   {
    "Name": "MFA Financial Inc",
@@ -915,6 +889,19 @@
    "Coupon": "0"
   },
   {
+   "Name": "BRC Group Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "05580M835",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "12307",
+   "Asset Category": "Financial Services",
+   "CUSIP": "05580M835",
+   "SEDOL": "BNDN5T0",
+   "Maturity": "2028-01-31",
+   "Coupon": "6"
+  },
+  {
    "Name": "Bread Financial Holdings Inc",
    "Ticker": "-",
    "Identifier": "018581603",
@@ -991,6 +978,19 @@
    "SEDOL": "B0N0V47",
    "Maturity": "2200-12-31",
    "Coupon": "0"
+  },
+  {
+   "Name": "Kemper Corp",
+   "Ticker": "-",
+   "Identifier": "488401308",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "8005",
+   "Asset Category": "Insurance",
+   "CUSIP": "488401308",
+   "SEDOL": "BNW0GQ6",
+   "Maturity": "2062-03-15",
+   "Coupon": "5.875"
   },
   {
    "Name": "Merchants Bancorp/IN",
@@ -1071,19 +1071,6 @@
    "Coupon": "8.625"
   },
   {
-   "Name": "Arbor Realty Trust Inc",
-   "Ticker": "-",
-   "Identifier": "038923850",
-   "Weight": "0.04",
-   "Market Value": "",
-   "Shares Held": "18538",
-   "Asset Category": "Real Estate",
-   "CUSIP": "038923850",
-   "SEDOL": "BLR4KW3",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.25"
-  },
-  {
    "Name": "Bank of America Corp",
    "Ticker": "-",
    "Identifier": "060505591",
@@ -1095,19 +1082,6 @@
    "SEDOL": "B0PR2S7",
    "Maturity": "2200-12-31",
    "Coupon": "0"
-  },
-  {
-   "Name": "Bread Financial Holdings Inc",
-   "Ticker": "-",
-   "Identifier": "018581801",
-   "Weight": "0.04",
-   "Market Value": "",
-   "Shares Held": "6332",
-   "Asset Category": "Financial Services",
-   "CUSIP": "018581801",
-   "SEDOL": "C0MKKW8",
-   "Maturity": "2200-12-31",
-   "Coupon": "9.375"
   },
   {
    "Name": "Global Ship Lease Inc",
@@ -1160,6 +1134,32 @@
    "SEDOL": "BP96H02",
    "Maturity": "2031-08-31",
    "Coupon": "8"
+  },
+  {
+   "Name": "Arbor Realty Trust Inc",
+   "Ticker": "-",
+   "Identifier": "038923850",
+   "Weight": "0.03",
+   "Market Value": "",
+   "Shares Held": "18538",
+   "Asset Category": "Real Estate",
+   "CUSIP": "038923850",
+   "SEDOL": "BLR4KW3",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.25"
+  },
+  {
+   "Name": "Bread Financial Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "018581801",
+   "Weight": "0.03",
+   "Market Value": "",
+   "Shares Held": "6332",
+   "Asset Category": "Financial Services",
+   "CUSIP": "018581801",
+   "SEDOL": "C0MKKW8",
+   "Maturity": "2200-12-31",
+   "Coupon": "9.375"
   },
   {
    "Name": "Granite Point Mortgage Trust Inc",

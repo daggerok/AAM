@@ -18,28 +18,15 @@
  ],
  "rows": [
   {
-   "Name": "Reddit Inc",
-   "Ticker": "RDDT",
-   "Identifier": "BMVNLY2",
+   "Name": "Rheinmetall AG",
+   "Ticker": "RNMBY",
+   "Identifier": "B3K9YP0",
    "Weight": "0.15",
    "Market Value": "",
-   "Shares Held": "4459",
-   "Asset Category": "Communication Services",
+   "Shares Held": "2494",
+   "Asset Category": "Industrials",
    "CUSIP": "",
-   "SEDOL": "BMVNLY2",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "United Microelectronics Corp",
-   "Ticker": "UMC",
-   "Identifier": "2634117",
-   "Weight": "0.15",
-   "Market Value": "",
-   "Shares Held": "31245",
-   "Asset Category": "Information Technology",
-   "CUSIP": "",
-   "SEDOL": "2634117",
+   "SEDOL": "B3K9YP0",
    "Maturity": "",
    "Coupon": ""
   },
@@ -53,19 +40,6 @@
    "Asset Category": "Industrials",
    "CUSIP": "",
    "SEDOL": "B1P16F1",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "ACM Research Inc",
-   "Ticker": "ACMR",
-   "Identifier": "BF5C2N2",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "10019",
-   "Asset Category": "Information Technology",
-   "CUSIP": "",
-   "SEDOL": "BF5C2N2",
    "Maturity": "",
    "Coupon": ""
   },
@@ -122,6 +96,32 @@
    "Coupon": ""
   },
   {
+   "Name": "United Microelectronics Corp",
+   "Ticker": "UMC",
+   "Identifier": "2634117",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "31245",
+   "Asset Category": "Information Technology",
+   "CUSIP": "",
+   "SEDOL": "2634117",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "ACM Research Inc",
+   "Ticker": "ACMR",
+   "Identifier": "BF5C2N2",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "10019",
+   "Asset Category": "Information Technology",
+   "CUSIP": "",
+   "SEDOL": "BF5C2N2",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Credo Technology Group Holding Ltd",
    "Ticker": "CRDO",
    "Identifier": "BLD13F2",
@@ -135,15 +135,15 @@
    "Coupon": ""
   },
   {
-   "Name": "Ondas Inc",
-   "Ticker": "ONDS",
-   "Identifier": "BMD2S79",
+   "Name": "Mobileye Global Inc",
+   "Ticker": "MBLY",
+   "Identifier": "BLFH8G4",
    "Weight": "0.13",
    "Market Value": "",
-   "Shares Held": "91147",
-   "Asset Category": "Information Technology",
+   "Shares Held": "74589",
+   "Asset Category": "Consumer Discretionary",
    "CUSIP": "",
-   "SEDOL": "BMD2S79",
+   "SEDOL": "BLFH8G4",
    "Maturity": "",
    "Coupon": ""
   },
@@ -166,7 +166,7 @@
    "Identifier": "",
    "Weight": "0.12",
    "Market Value": "",
-   "Shares Held": "332289.83",
+   "Shares Held": "328505.79",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -187,15 +187,15 @@
    "Coupon": ""
   },
   {
-   "Name": "Mobileye Global Inc",
-   "Ticker": "MBLY",
-   "Identifier": "BLFH8G4",
+   "Name": "Ondas Inc",
+   "Ticker": "ONDS",
+   "Identifier": "BMD2S79",
    "Weight": "0.12",
    "Market Value": "",
-   "Shares Held": "74589",
-   "Asset Category": "Consumer Discretionary",
+   "Shares Held": "91147",
+   "Asset Category": "Information Technology",
    "CUSIP": "",
-   "SEDOL": "BLFH8G4",
+   "SEDOL": "BMD2S79",
    "Maturity": "",
    "Coupon": ""
   },
@@ -239,19 +239,6 @@
    "Coupon": ""
   },
   {
-   "Name": "Applied Optoelectronics Inc",
-   "Ticker": "AAOI",
-   "Identifier": "BDW0D09",
-   "Weight": "0.09",
-   "Market Value": "",
-   "Shares Held": "6930",
-   "Asset Category": "Information Technology",
-   "CUSIP": "",
-   "SEDOL": "BDW0D09",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
    "Name": "GDS Holdings Ltd",
    "Ticker": "GDS",
    "Identifier": "BD6FLL7",
@@ -261,6 +248,19 @@
    "Asset Category": "Information Technology",
    "CUSIP": "",
    "SEDOL": "BD6FLL7",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "Applied Optoelectronics Inc",
+   "Ticker": "AAOI",
+   "Identifier": "BDW0D09",
+   "Weight": "0.08",
+   "Market Value": "",
+   "Shares Held": "6930",
+   "Asset Category": "Information Technology",
+   "CUSIP": "",
+   "SEDOL": "BDW0D09",
    "Maturity": "",
    "Coupon": ""
   }
