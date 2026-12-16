@@ -616,6 +616,19 @@
    "Coupon": "6.4344"
   },
   {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "1.41",
+   "Market Value": "",
+   "Shares Held": "875874.9",
+   "Asset Category": "Cash & Other",
+   "CUSIP": "",
+   "SEDOL": "",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Wellington Management Clo 5 Ltd 5.4062% 10/18/2038",
    "Ticker": "-",
    "Identifier": "94957NAA3",
@@ -627,19 +640,6 @@
    "SEDOL": "BV9C951",
    "Maturity": "2038-10-18",
    "Coupon": "5.4062"
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "1.39",
-   "Market Value": "",
-   "Shares Held": "864895.57",
-   "Asset Category": "Cash & Other",
-   "CUSIP": "",
-   "SEDOL": "",
-   "Maturity": "",
-   "Coupon": ""
   },
   {
    "Name": "HPS Loan Management 2021-16 Ltd 5.718% 01/23/2035",

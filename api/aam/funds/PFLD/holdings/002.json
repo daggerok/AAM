@@ -18,6 +18,19 @@
  ],
  "rows": [
   {
+   "Name": "Sumisho Air Lease Corp 8.334% 06/15/2175",
+   "Ticker": "-",
+   "Identifier": "00912XBJ2",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "475000",
+   "Asset Category": "Financial Services",
+   "CUSIP": "00912XBJ2",
+   "SEDOL": "BMZ9QP2",
+   "Maturity": "2200-12-31",
+   "Coupon": "8.346"
+  },
+  {
    "Name": "UMB Financial Corp",
    "Ticker": "-",
    "Identifier": "902788405",
@@ -122,19 +135,6 @@
    "Coupon": "7"
   },
   {
-   "Name": "Sumisho Air Lease Corp 4.125% 12/15/2175",
-   "Ticker": "-",
-   "Identifier": "00912XBK9",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "475000",
-   "Asset Category": "Financial Services",
-   "CUSIP": "00912XBK9",
-   "SEDOL": "BMVRDL5",
-   "Maturity": "2200-12-31",
-   "Coupon": "4.125"
-  },
-  {
    "Name": "Voya Financial Inc",
    "Ticker": "-",
    "Identifier": "929089209",
@@ -187,7 +187,7 @@
    "Coupon": "4.25"
   },
   {
-   "Name": "BAC Capital Trust XIV 4.5562% 09/15/2175",
+   "Name": "BAC Capital Trust XIV 4.9563% 09/15/2175",
    "Ticker": "-",
    "Identifier": "05518VAA3",
    "Weight": "0.12",
@@ -304,19 +304,6 @@
    "Coupon": "5.25"
   },
   {
-   "Name": "FMC Corp 8.45% 11/01/2055",
-   "Ticker": "-",
-   "Identifier": "302491AZ8",
-   "Weight": "0.1",
-   "Market Value": "",
-   "Shares Held": "1180000",
-   "Asset Category": "Basic Industry",
-   "CUSIP": "302491AZ8",
-   "SEDOL": "BRJF1M3",
-   "Maturity": "2055-11-01",
-   "Coupon": "8.45"
-  },
-  {
    "Name": "WesBanco Inc",
    "Ticker": "-",
    "Identifier": "950810887",
@@ -330,6 +317,19 @@
    "Coupon": "7.375"
   },
   {
+   "Name": "BRC Group Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "05580M793",
+   "Weight": "0.09",
+   "Market Value": "",
+   "Shares Held": "11800",
+   "Asset Category": "Financial Services",
+   "CUSIP": "05580M793",
+   "SEDOL": "BP6WPH6",
+   "Maturity": "2026-12-31",
+   "Coupon": "5"
+  },
+  {
    "Name": "Dillard's Capital Trust I",
    "Ticker": "-",
    "Identifier": "25406P200",
@@ -341,6 +341,19 @@
    "SEDOL": "2613741",
    "Maturity": "2038-08-01",
    "Coupon": "7.5"
+  },
+  {
+   "Name": "FMC Corp 8.45% 11/01/2055",
+   "Ticker": "-",
+   "Identifier": "302491AZ8",
+   "Weight": "0.09",
+   "Market Value": "",
+   "Shares Held": "1180000",
+   "Asset Category": "Basic Industry",
+   "CUSIP": "302491AZ8",
+   "SEDOL": "BRJF1M3",
+   "Maturity": "2055-11-01",
+   "Coupon": "8.45"
   },
   {
    "Name": "MFA Financial Inc",
@@ -380,19 +393,6 @@
    "SEDOL": "BKVHQL2",
    "Maturity": "2200-12-31",
    "Coupon": "7.875"
-  },
-  {
-   "Name": "BRC Group Holdings Inc",
-   "Ticker": "-",
-   "Identifier": "05580M793",
-   "Weight": "0.08",
-   "Market Value": "",
-   "Shares Held": "11800",
-   "Asset Category": "Financial Services",
-   "CUSIP": "05580M793",
-   "SEDOL": "BP6WPH6",
-   "Maturity": "2026-12-31",
-   "Coupon": "5"
   },
   {
    "Name": "CION Investment Corp",
@@ -642,6 +642,19 @@
    "Coupon": "8"
   },
   {
+   "Name": "BRC Group Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "05580M835",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "12307",
+   "Asset Category": "Financial Services",
+   "CUSIP": "05580M835",
+   "SEDOL": "BNDN5T0",
+   "Maturity": "2028-01-31",
+   "Coupon": "6"
+  },
+  {
    "Name": "Chimera Investment Corp",
    "Ticker": "-",
    "Identifier": "16934Q869",
@@ -887,19 +900,6 @@
    "SEDOL": "B1GH4Y3",
    "Maturity": "2200-12-31",
    "Coupon": "0"
-  },
-  {
-   "Name": "BRC Group Holdings Inc",
-   "Ticker": "-",
-   "Identifier": "05580M835",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "12307",
-   "Asset Category": "Financial Services",
-   "CUSIP": "05580M835",
-   "SEDOL": "BNDN5T0",
-   "Maturity": "2028-01-31",
-   "Coupon": "6"
   },
   {
    "Name": "Bread Financial Holdings Inc",

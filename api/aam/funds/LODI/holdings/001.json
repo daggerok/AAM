@@ -2,7 +2,7 @@
  "ticker": "LODI",
  "page": 1,
  "pageSize": 250,
- "totalRows": 231,
+ "totalRows": 230,
  "headers": [
   "Name",
   "Ticker",
@@ -29,6 +29,19 @@
    "SEDOL": "BQT2LQ1",
    "Maturity": "2028-08-15",
    "Coupon": "3.625"
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "1.66",
+   "Market Value": "",
+   "Shares Held": "1844232.61",
+   "Asset Category": "Cash & Other",
+   "CUSIP": "",
+   "SEDOL": "",
+   "Maturity": "",
+   "Coupon": ""
   },
   {
    "Name": "COLT 2026-5 Mortgage Loan Trust 6.6429% 07/27/2071",
@@ -133,19 +146,6 @@
    "SEDOL": "",
    "Maturity": "2070-09-25",
    "Coupon": "5.731"
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "1",
-   "Market Value": "",
-   "Shares Held": "1113183.06",
-   "Asset Category": "Cash & Other",
-   "CUSIP": "",
-   "SEDOL": "",
-   "Maturity": "",
-   "Coupon": ""
   },
   {
    "Name": "BANK5 2024-5YR8 4% 08/15/2057",
@@ -655,19 +655,6 @@
    "Coupon": "6.1052"
   },
   {
-   "Name": "Pagaya Ai Debt Grantor Trust 2025-6 4.883% 04/15/2033",
-   "Ticker": "-",
-   "Identifier": "69549BAC2",
-   "Weight": "0.57",
-   "Market Value": "",
-   "Shares Held": "639941.02",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "69549BAC2",
-   "SEDOL": "",
-   "Maturity": "2033-04-15",
-   "Coupon": "4.883"
-  },
-  {
    "Name": "BOFAS Re-REMIC Trust 2026-FRR7 1.4581% 07/27/2052",
    "Ticker": "-",
    "Identifier": "05620CBJ0",
@@ -744,6 +731,19 @@
    "SEDOL": "",
    "Maturity": "2057-03-15",
    "Coupon": "6.7854"
+  },
+  {
+   "Name": "Pagaya Ai Debt Grantor Trust 2025-6 4.883% 04/15/2033",
+   "Ticker": "-",
+   "Identifier": "69549BAC2",
+   "Weight": "0.54",
+   "Market Value": "",
+   "Shares Held": "608363.39",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "69549BAC2",
+   "SEDOL": "",
+   "Maturity": "2033-04-15",
+   "Coupon": "4.883"
   },
   {
    "Name": "Wells Fargo Commercial Mortgage Trust 2016-C37 4.6235% 12/15/2049",
@@ -889,19 +889,6 @@
    "Coupon": "3.073"
   },
   {
-   "Name": "Blackstone Private Credit Fund 2.625% 12/15/2026",
-   "Ticker": "-",
-   "Identifier": "09261HAD9",
-   "Weight": "0.48",
-   "Market Value": "",
-   "Shares Held": "530000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "09261HAD9",
-   "SEDOL": "BNHTBG3",
-   "Maturity": "2026-12-15",
-   "Coupon": "2.625"
-  },
-  {
    "Name": "CPS Auto Receivables Trust 2026-C 5.72% 10/15/2032",
    "Ticker": "-",
    "Identifier": "12677MAD0",
@@ -1019,19 +1006,6 @@
    "Coupon": "6.15"
   },
   {
-   "Name": "Booz Allen Hamilton Inc 5.375% 01/30/2030",
-   "Ticker": "-",
-   "Identifier": "09951LAE3",
-   "Weight": "0.45",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "09951LAE3",
-   "SEDOL": "BVCK9H4",
-   "Maturity": "2030-01-30",
-   "Coupon": "5.375"
-  },
-  {
    "Name": "BRAVO 2024-NQM6 7.9855% 08/01/2064",
    "Ticker": "-",
    "Identifier": "05613JAH9",
@@ -1110,7 +1084,7 @@
    "Coupon": "4.443"
   },
   {
-   "Name": "JW Commercial Mortgage Trust 2026-MRCO 6.407% 06/15/2039",
+   "Name": "JW Commercial Mortgage Trust 2026-MRCO 6.634% 06/15/2039",
    "Ticker": "-",
    "Identifier": "481948AG2",
    "Weight": "0.45",
@@ -1136,19 +1110,6 @@
    "Coupon": "0"
   },
   {
-   "Name": "Santander Holdings USA Inc 5.353% 09/06/2030",
-   "Ticker": "-",
-   "Identifier": "80282KBM7",
-   "Weight": "0.45",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "80282KBM7",
-   "SEDOL": "",
-   "Maturity": "2030-09-06",
-   "Coupon": "5.353"
-  },
-  {
    "Name": "AGL CLO 16 Ltd 6.4844% 01/20/2035",
    "Ticker": "-",
    "Identifier": "00120LAL2",
@@ -1160,6 +1121,19 @@
    "SEDOL": "BTY0BW7",
    "Maturity": "2035-01-20",
    "Coupon": "6.4844"
+  },
+  {
+   "Name": "Booz Allen Hamilton Inc 5.375% 01/30/2030",
+   "Ticker": "-",
+   "Identifier": "09951LAE3",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "09951LAE3",
+   "SEDOL": "BVCK9H4",
+   "Maturity": "2030-01-30",
+   "Coupon": "5.375"
   },
   {
    "Name": "BRCK Trust 2025-830B 6.202% 12/10/2042",
@@ -1186,6 +1160,32 @@
    "SEDOL": "",
    "Maturity": "2041-10-10",
    "Coupon": "6.0739"
+  },
+  {
+   "Name": "Santander Holdings USA Inc 5.353% 09/06/2030",
+   "Ticker": "-",
+   "Identifier": "80282KBM7",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "80282KBM7",
+   "SEDOL": "",
+   "Maturity": "2030-09-06",
+   "Coupon": "5.353"
+  },
+  {
+   "Name": "Westlake Automobile Receivables Trust 2026-2 5.25% 03/15/2032",
+   "Ticker": "-",
+   "Identifier": "96041GAG8",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "490000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "96041GAG8",
+   "SEDOL": "BX73F30",
+   "Maturity": "2032-03-15",
+   "Coupon": "5.25"
   },
   {
    "Name": "Blue Owl Credit Income Corp 7.75% 09/16/2027",
@@ -1253,19 +1253,6 @@
    "Coupon": "5.047"
   },
   {
-   "Name": "Westlake Automobile Receivables Trust 2026-2 5.25% 03/15/2032",
-   "Ticker": "-",
-   "Identifier": "96041GAG8",
-   "Weight": "0.43",
-   "Market Value": "",
-   "Shares Held": "490000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "96041GAG8",
-   "SEDOL": "BX73F30",
-   "Maturity": "2032-03-15",
-   "Coupon": "5.25"
-  },
-  {
    "Name": "BBCMS Mortgage Trust 2018-C2 3% 12/15/2051",
    "Ticker": "-",
    "Identifier": "05491UAG3",
@@ -1318,19 +1305,6 @@
    "Coupon": "5.026"
   },
   {
-   "Name": "UBS Commercial Mortgage Trust 2017-C3 4.092% 08/15/2050",
-   "Ticker": "-",
-   "Identifier": "90276GAX0",
-   "Weight": "0.42",
-   "Market Value": "",
-   "Shares Held": "475000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "90276GAX0",
-   "SEDOL": "",
-   "Maturity": "2050-08-15",
-   "Coupon": "4.092"
-  },
-  {
    "Name": "Verus Securitization Trust 2024-9 6.845% 11/25/2069",
    "Ticker": "-",
    "Identifier": "92540RAG9",
@@ -1355,6 +1329,19 @@
    "SEDOL": "",
    "Maturity": "2057-09-15",
    "Coupon": "5.6774"
+  },
+  {
+   "Name": "UBS Commercial Mortgage Trust 2017-C3 4.092% 08/15/2050",
+   "Ticker": "-",
+   "Identifier": "90276GAX0",
+   "Weight": "0.41",
+   "Market Value": "",
+   "Shares Held": "475000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "90276GAX0",
+   "SEDOL": "",
+   "Maturity": "2050-08-15",
+   "Coupon": "4.092"
   },
   {
    "Name": "BMO 2024-5C5 Mortgage Trust 4.5% 02/15/2057",
@@ -1448,20 +1435,7 @@
    "Coupon": "5.75"
   },
   {
-   "Name": "BANK 2017-BNK5 3.078% 06/15/2060",
-   "Ticker": "-",
-   "Identifier": "06541WAC6",
-   "Weight": "0.39",
-   "Market Value": "",
-   "Shares Held": "455000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "06541WAC6",
-   "SEDOL": "",
-   "Maturity": "2060-06-15",
-   "Coupon": "3.078"
-  },
-  {
-   "Name": "BBCMS 2018-TALL Mortgage Trust 5.6025% 03/15/2037",
+   "Name": "BBCMS 2018-TALL Mortgage Trust 5.8295% 03/15/2037",
    "Ticker": "-",
    "Identifier": "05548WAG2",
    "Weight": "0.39",
@@ -1485,6 +1459,19 @@
    "SEDOL": "BR1F949",
    "Maturity": "2070-11-25",
    "Coupon": "5.27"
+  },
+  {
+   "Name": "BANK 2017-BNK5 3.078% 06/15/2060",
+   "Ticker": "-",
+   "Identifier": "06541WAC6",
+   "Weight": "0.38",
+   "Market Value": "",
+   "Shares Held": "455000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "06541WAC6",
+   "SEDOL": "",
+   "Maturity": "2060-06-15",
+   "Coupon": "3.078"
   },
   {
    "Name": "Dryden 119 CLO Ltd 5.7425% 07/15/2039",
@@ -1526,19 +1513,6 @@
    "Coupon": "5.043"
   },
   {
-   "Name": "Foundation Finance Trust 2025-3 5.71% 08/15/2052",
-   "Ticker": "-",
-   "Identifier": "35042TAD4",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "413937.9",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "35042TAD4",
-   "SEDOL": "BVSWFG5",
-   "Maturity": "2052-08-15",
-   "Coupon": "5.71"
-  },
-  {
    "Name": "Hudson Yards 2025-SPRL Mortgage Trust 6.9008% 01/13/2040",
    "Ticker": "-",
    "Identifier": "44855PAJ7",
@@ -1550,19 +1524,6 @@
    "SEDOL": "",
    "Maturity": "2040-01-13",
    "Coupon": "6.9008"
-  },
-  {
-   "Name": "Pagaya AI Debt Grantor Trust 2024-11 6.307% 07/15/2032",
-   "Ticker": "-",
-   "Identifier": "69544AAD7",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "395001.62",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "69544AAD7",
-   "SEDOL": "",
-   "Maturity": "2032-07-15",
-   "Coupon": "6.307"
   },
   {
    "Name": "Research-Driven Pagaya Motor AssetTrust 2026-6 9.476% 01/26/2037",
@@ -1615,6 +1576,19 @@
    "SEDOL": "",
    "Maturity": "2049-05-10",
    "Coupon": "4.7425"
+  },
+  {
+   "Name": "Foundation Finance Trust 2025-3 5.71% 08/15/2052",
+   "Ticker": "-",
+   "Identifier": "35042TAD4",
+   "Weight": "0.35",
+   "Market Value": "",
+   "Shares Held": "403214.73",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "35042TAD4",
+   "SEDOL": "BVSWFG5",
+   "Maturity": "2052-08-15",
+   "Coupon": "5.71"
   },
   {
    "Name": "HOWL Securities Trust 2026-HIO1 1% 07/25/2056",
@@ -1760,6 +1734,19 @@
    "Coupon": "3.927"
   },
   {
+   "Name": "Pagaya AI Debt Grantor Trust 2024-11 6.307% 07/15/2032",
+   "Ticker": "-",
+   "Identifier": "69544AAD7",
+   "Weight": "0.33",
+   "Market Value": "",
+   "Shares Held": "370692.68",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "69544AAD7",
+   "SEDOL": "",
+   "Maturity": "2032-07-15",
+   "Coupon": "6.307"
+  },
+  {
    "Name": "Verus Securitization Trust 2024-4 7.643% 06/25/2069",
    "Ticker": "-",
    "Identifier": "92540GAE8",
@@ -1797,19 +1784,6 @@
    "SEDOL": "",
    "Maturity": "2034-06-15",
    "Coupon": "7.153"
-  },
-  {
-   "Name": "Affirm Asset Securitization Trust 2024-X2 6.08% 12/17/2029",
-   "Ticker": "-",
-   "Identifier": "00833QAD7",
-   "Weight": "0.31",
-   "Market Value": "",
-   "Shares Held": "344844.45",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "00833QAD7",
-   "SEDOL": "",
-   "Maturity": "2029-12-17",
-   "Coupon": "6.08"
   },
   {
    "Name": "AGL CLO 11 Ltd 5.9925% 10/15/2038",
@@ -1981,7 +1955,7 @@
    "Coupon": "5.25"
   },
   {
-   "Name": "BBCMS 2018-TALL Mortgage Trust 4.876% 03/15/2037",
+   "Name": "BBCMS 2018-TALL Mortgage Trust 5.103% 03/15/2037",
    "Ticker": "-",
    "Identifier": "05548WAA5",
    "Weight": "0.28",
@@ -2005,6 +1979,19 @@
    "SEDOL": "",
    "Maturity": "2043-07-05",
    "Coupon": "5.3569"
+  },
+  {
+   "Name": "Affirm Asset Securitization Trust 2024-X2 6.08% 12/17/2029",
+   "Ticker": "-",
+   "Identifier": "00833QAD7",
+   "Weight": "0.27",
+   "Market Value": "",
+   "Shares Held": "295138.06",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "00833QAD7",
+   "SEDOL": "",
+   "Maturity": "2029-12-17",
+   "Coupon": "6.08"
   },
   {
    "Name": "Avolon Holdings Funding Ltd 2.528% 11/18/2027",
@@ -2371,19 +2358,6 @@
    "Coupon": "7.1"
   },
   {
-   "Name": "Pagaya AI Debt Grantor Trust 2025-R3 5.655% 01/18/2033",
-   "Ticker": "-",
-   "Identifier": "69549EAD4",
-   "Weight": "0.22",
-   "Market Value": "",
-   "Shares Held": "243669.47",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "69549EAD4",
-   "SEDOL": "",
-   "Maturity": "2033-01-18",
-   "Coupon": "5.655"
-  },
-  {
    "Name": "Synchrony Financial 5.019% 07/29/2029",
    "Ticker": "-",
    "Identifier": "87165BAX1",
@@ -2499,6 +2473,19 @@
    "SEDOL": "",
    "Maturity": "2033-05-16",
    "Coupon": "6.22"
+  },
+  {
+   "Name": "Pagaya AI Debt Grantor Trust 2025-R3 5.655% 01/18/2033",
+   "Ticker": "-",
+   "Identifier": "69549EAD4",
+   "Weight": "0.2",
+   "Market Value": "",
+   "Shares Held": "225730.99",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "69549EAD4",
+   "SEDOL": "",
+   "Maturity": "2033-01-18",
+   "Coupon": "5.655"
   },
   {
    "Name": "Skyworks Solutions Inc 5% 08/10/2028",
@@ -2735,19 +2722,6 @@
    "Coupon": "3.953"
   },
   {
-   "Name": "Affirm Asset Securitization Trust 2025-X1 6.11% 04/15/2030",
-   "Ticker": "-",
-   "Identifier": "00834MAD5",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "156116.58",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "00834MAD5",
-   "SEDOL": "",
-   "Maturity": "2030-04-15",
-   "Coupon": "6.11"
-  },
-  {
    "Name": "Verus Securitization Trust 2025-1 5.976% 01/25/2070",
    "Ticker": "-",
    "Identifier": "92540TAC4",
@@ -2813,6 +2787,19 @@
    "Coupon": "4.98"
   },
   {
+   "Name": "Affirm Asset Securitization Trust 2025-X1 6.11% 04/15/2030",
+   "Ticker": "-",
+   "Identifier": "00834MAD5",
+   "Weight": "0.12",
+   "Market Value": "",
+   "Shares Held": "130475.2",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "00834MAD5",
+   "SEDOL": "",
+   "Maturity": "2030-04-15",
+   "Coupon": "6.11"
+  },
+  {
    "Name": "BRCK Trust 2025-830B 5.1845% 12/10/2042",
    "Ticker": "-",
    "Identifier": "10635AAE9",
@@ -2839,7 +2826,7 @@
    "Coupon": "3"
   },
   {
-   "Name": "ALA Trust 2025-OANA 6.0491% 06/15/2040",
+   "Name": "ALA Trust 2025-OANA 6.2761% 06/15/2040",
    "Ticker": "-",
    "Identifier": "009920AE9",
    "Weight": "0.11",
@@ -2852,25 +2839,12 @@
    "Coupon": "6.3921"
   },
   {
-   "Name": "Pagaya AI Debt Grantor Trust 2025-R2 5.802% 10/15/2032",
-   "Ticker": "-",
-   "Identifier": "69544VAD1",
-   "Weight": "0.11",
-   "Market Value": "",
-   "Shares Held": "126443.19",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "69544VAD1",
-   "SEDOL": "",
-   "Maturity": "2032-10-15",
-   "Coupon": "5.802"
-  },
-  {
    "Name": "Foundation Finance Trust 2021-2 5.73% 01/15/2042",
    "Ticker": "-",
    "Identifier": "35042PAD2",
    "Weight": "0.1",
    "Market Value": "",
-   "Shares Held": "117896.84",
+   "Shares Held": "114785.54",
    "Asset Category": "Asset Backed Security",
    "CUSIP": "35042PAD2",
    "SEDOL": "",
@@ -2878,17 +2852,17 @@
    "Coupon": "5.73"
   },
   {
-   "Name": "Pagaya AI Debt Trust 2025-4 6.572% 01/17/2033",
+   "Name": "Pagaya AI Debt Grantor Trust 2025-R2 5.802% 10/15/2032",
    "Ticker": "-",
-   "Identifier": "69547DAE6",
+   "Identifier": "69544VAD1",
    "Weight": "0.1",
    "Market Value": "",
-   "Shares Held": "108418.27",
+   "Shares Held": "117493.79",
    "Asset Category": "Asset Backed Security",
-   "CUSIP": "69547DAE6",
+   "CUSIP": "69544VAD1",
    "SEDOL": "",
-   "Maturity": "2033-01-17",
-   "Coupon": "6.572"
+   "Maturity": "2032-10-15",
+   "Coupon": "5.802"
   },
   {
    "Name": "United States Treasury Note/Bond 3.75% 05/31/2030",
@@ -2909,7 +2883,7 @@
    "Identifier": "35041LAD2",
    "Weight": "0.09",
    "Market Value": "",
-   "Shares Held": "109212.84",
+   "Shares Held": "105913.33",
    "Asset Category": "Asset Backed Security",
    "CUSIP": "35041LAD2",
    "SEDOL": "",
@@ -2917,17 +2891,17 @@
    "Coupon": "4.96"
   },
   {
-   "Name": "Pagaya AI Debt Grantor Trust 2025-3 6.988% 12/15/2032",
+   "Name": "Pagaya AI Debt Trust 2025-4 6.572% 01/17/2033",
    "Ticker": "-",
-   "Identifier": "69544TAE4",
-   "Weight": "0.08",
+   "Identifier": "69547DAE6",
+   "Weight": "0.09",
    "Market Value": "",
-   "Shares Held": "87026.99",
+   "Shares Held": "103159.88",
    "Asset Category": "Asset Backed Security",
-   "CUSIP": "69544TAE4",
+   "CUSIP": "69547DAE6",
    "SEDOL": "",
-   "Maturity": "2032-12-15",
-   "Coupon": "6.988"
+   "Maturity": "2033-01-17",
+   "Coupon": "6.572"
   },
   {
    "Name": "Santander Drive Auto Receivables Trust 2025-4 4.95% 01/15/2032",
@@ -2967,6 +2941,19 @@
    "SEDOL": "",
    "Maturity": "2043-02-20",
    "Coupon": "6.2"
+  },
+  {
+   "Name": "Pagaya AI Debt Grantor Trust 2025-3 6.988% 12/15/2032",
+   "Ticker": "-",
+   "Identifier": "69544TAE4",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "82641.19",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "69544TAE4",
+   "SEDOL": "",
+   "Maturity": "2032-12-15",
+   "Coupon": "6.988"
   },
   {
    "Name": "Pagaya AI Debt Grantor Trust 2025-5 5.865% 03/15/2033",
