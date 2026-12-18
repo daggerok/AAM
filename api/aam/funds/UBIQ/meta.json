@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:05:04.405Z",
+ "generatedAt": "2026-12-18T19:43:07.756Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -74,7 +74,7 @@
  "returns": {
   "monthEnd": {
    "asOfDate": "Dec 18 2026",
-   "mo1": 2.64,
+   "mo1": 2.72,
    "qtd": null,
    "ytd": null,
    "yr1": null,
