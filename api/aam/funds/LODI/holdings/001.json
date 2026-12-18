@@ -34,9 +34,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "1.66",
+   "Weight": "1.89",
    "Market Value": "",
-   "Shares Held": "1844232.61",
+   "Shares Held": "2088216.63",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -138,7 +138,7 @@
    "Name": "Verus Securitization Trust 2025-8 5.731% 09/25/2070",
    "Ticker": "-",
    "Identifier": "924930AH3",
-   "Weight": "1.03",
+   "Weight": "1.02",
    "Market Value": "",
    "Shares Held": "1175000",
    "Asset Category": "Commercial MBS",
@@ -291,19 +291,6 @@
    "Coupon": "6.99"
   },
   {
-   "Name": "NRG Energy Inc 4.45% 06/15/2029",
-   "Ticker": "-",
-   "Identifier": "629377CL4",
-   "Weight": "0.84",
-   "Market Value": "",
-   "Shares Held": "955000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "629377CL4",
-   "SEDOL": "BJJP149",
-   "Maturity": "2029-06-15",
-   "Coupon": "4.45"
-  },
-  {
    "Name": "MAD Commercial Mortgage Trust 2025-11MD 5.8183% 10/15/2042",
    "Ticker": "-",
    "Identifier": "55616AAE7",
@@ -315,6 +302,19 @@
    "SEDOL": "",
    "Maturity": "2042-10-15",
    "Coupon": "5.8183"
+  },
+  {
+   "Name": "NRG Energy Inc 4.45% 06/15/2029",
+   "Ticker": "-",
+   "Identifier": "629377CL4",
+   "Weight": "0.83",
+   "Market Value": "",
+   "Shares Held": "955000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "629377CL4",
+   "SEDOL": "BJJP149",
+   "Maturity": "2029-06-15",
+   "Coupon": "4.45"
   },
   {
    "Name": "BlackRock Shasta CLO XIII LLC 5.8925% 07/15/2036",
@@ -333,7 +333,7 @@
    "Name": "Jackson National Life Global Funding 5.35% 01/13/2030",
    "Ticker": "-",
    "Identifier": "46849LVE8",
-   "Weight": "0.79",
+   "Weight": "0.78",
    "Market Value": "",
    "Shares Held": "885000",
    "Asset Category": "Corporate Bond - Domestic",
@@ -408,19 +408,6 @@
    "Coupon": "5.7"
   },
   {
-   "Name": "BANK5 Trust 2024-5YR6 7.2061% 05/15/2057",
-   "Ticker": "-",
-   "Identifier": "066043AS9",
-   "Weight": "0.68",
-   "Market Value": "",
-   "Shares Held": "750000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "066043AS9",
-   "SEDOL": "",
-   "Maturity": "2057-05-15",
-   "Coupon": "7.2061"
-  },
-  {
    "Name": "Bridgecrest Lending Auto Securitization Trust 2025-2 7.74% 06/15/2032",
    "Ticker": "-",
    "Identifier": "10807HAG1",
@@ -473,6 +460,19 @@
    "Coupon": "0.4332"
   },
   {
+   "Name": "BANK5 Trust 2024-5YR6 7.2061% 05/15/2057",
+   "Ticker": "-",
+   "Identifier": "066043AS9",
+   "Weight": "0.67",
+   "Market Value": "",
+   "Shares Held": "750000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "066043AS9",
+   "SEDOL": "",
+   "Maturity": "2057-05-15",
+   "Coupon": "7.2061"
+  },
+  {
    "Name": "Golub Capital Partners CLO 92M 6.2669% 08/09/2039",
    "Ticker": "-",
    "Identifier": "38182RAE0",
@@ -499,19 +499,6 @@
    "Coupon": "3"
   },
   {
-   "Name": "Benchmark 2022-B35 Mortgage Trust 4.5896% 05/15/2055",
-   "Ticker": "-",
-   "Identifier": "08163RBU9",
-   "Weight": "0.65",
-   "Market Value": "",
-   "Shares Held": "845000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "08163RBU9",
-   "SEDOL": "",
-   "Maturity": "2055-05-15",
-   "Coupon": "4.5896"
-  },
-  {
    "Name": "Verus Securitization Trust 2025-8 4.869% 09/25/2070",
    "Ticker": "-",
    "Identifier": "924930AC4",
@@ -536,6 +523,19 @@
    "SEDOL": "",
    "Maturity": "2070-01-25",
    "Coupon": "7.2348"
+  },
+  {
+   "Name": "Benchmark 2022-B35 Mortgage Trust 4.5896% 05/15/2055",
+   "Ticker": "-",
+   "Identifier": "08163RBU9",
+   "Weight": "0.64",
+   "Market Value": "",
+   "Shares Held": "845000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "08163RBU9",
+   "SEDOL": "",
+   "Maturity": "2055-05-15",
+   "Coupon": "4.5896"
   },
   {
    "Name": "Expand Energy Corp 5.375% 02/01/2029",
@@ -603,6 +603,19 @@
    "Coupon": "7.1573"
   },
   {
+   "Name": "Golub Capital Partners Clo 42M-R 6.1052% 01/28/2038",
+   "Ticker": "-",
+   "Identifier": "381949AG1",
+   "Weight": "0.58",
+   "Market Value": "",
+   "Shares Held": "640000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "381949AG1",
+   "SEDOL": "",
+   "Maturity": "2038-01-28",
+   "Coupon": "6.1052"
+  },
+  {
    "Name": "LPL Holdings Inc 4.9% 04/03/2028",
    "Ticker": "-",
    "Identifier": "50212YAN4",
@@ -640,19 +653,6 @@
    "SEDOL": "",
    "Maturity": "2031-07-15",
    "Coupon": "5.56"
-  },
-  {
-   "Name": "Golub Capital Partners Clo 42M-R 6.1052% 01/28/2038",
-   "Ticker": "-",
-   "Identifier": "381949AG1",
-   "Weight": "0.57",
-   "Market Value": "",
-   "Shares Held": "640000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "381949AG1",
-   "SEDOL": "",
-   "Maturity": "2038-01-28",
-   "Coupon": "6.1052"
   },
   {
    "Name": "BOFAS Re-REMIC Trust 2026-FRR7 1.4581% 07/27/2052",
@@ -694,6 +694,19 @@
    "Coupon": "6.2165"
   },
   {
+   "Name": "Antares CLO 2023-1 Ltd 5.774% 07/25/2037",
+   "Ticker": "-",
+   "Identifier": "03665GAP9",
+   "Weight": "0.55",
+   "Market Value": "",
+   "Shares Held": "605000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "03665GAP9",
+   "SEDOL": "",
+   "Maturity": "2037-07-25",
+   "Coupon": "5.774"
+  },
+  {
    "Name": "OBX 2025-NQM17 Trust 5.821% 08/25/2065",
    "Ticker": "-",
    "Identifier": "67122JAF7",
@@ -705,19 +718,6 @@
    "SEDOL": "",
    "Maturity": "2065-08-25",
    "Coupon": "5.821"
-  },
-  {
-   "Name": "Antares CLO 2023-1 Ltd 5.774% 07/25/2037",
-   "Ticker": "-",
-   "Identifier": "03665GAP9",
-   "Weight": "0.54",
-   "Market Value": "",
-   "Shares Held": "605000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "03665GAP9",
-   "SEDOL": "",
-   "Maturity": "2037-07-25",
-   "Coupon": "5.774"
   },
   {
    "Name": "Benchmark 2024-V6 Mortgage Trust 6.7854% 03/15/2057",
@@ -746,19 +746,6 @@
    "Coupon": "4.883"
   },
   {
-   "Name": "Wells Fargo Commercial Mortgage Trust 2016-C37 4.6235% 12/15/2049",
-   "Ticker": "-",
-   "Identifier": "95000PAK0",
-   "Weight": "0.54",
-   "Market Value": "",
-   "Shares Held": "600000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "95000PAK0",
-   "SEDOL": "",
-   "Maturity": "2049-12-15",
-   "Coupon": "4.6235"
-  },
-  {
    "Name": "Pacific Gas and Electric Co 2.1% 08/01/2027",
    "Ticker": "-",
    "Identifier": "694308JF5",
@@ -770,6 +757,19 @@
    "SEDOL": "BMYQX42",
    "Maturity": "2027-08-01",
    "Coupon": "2.1"
+  },
+  {
+   "Name": "Verus Securitization Trust 2024-1 7.909% 01/25/2069",
+   "Ticker": "-",
+   "Identifier": "92540EAE3",
+   "Weight": "0.53",
+   "Market Value": "",
+   "Shares Held": "585000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "92540EAE3",
+   "SEDOL": "",
+   "Maturity": "2069-01-25",
+   "Coupon": "7.909"
   },
   {
    "Name": "Verus Securitization Trust 2026-6 6.7428% 07/27/2071",
@@ -798,19 +798,6 @@
    "Coupon": "6.62"
   },
   {
-   "Name": "Verus Securitization Trust 2024-1 7.909% 01/25/2069",
-   "Ticker": "-",
-   "Identifier": "92540EAE3",
-   "Weight": "0.52",
-   "Market Value": "",
-   "Shares Held": "585000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "92540EAE3",
-   "SEDOL": "",
-   "Maturity": "2069-01-25",
-   "Coupon": "7.909"
-  },
-  {
    "Name": "UBS Commercial Mortgage Trust 2017-C3 4.5026% 08/15/2050",
    "Ticker": "-",
    "Identifier": "90276GAY8",
@@ -837,19 +824,6 @@
    "Coupon": "5.64"
   },
   {
-   "Name": "Mosaic Co/The 4.6% 11/15/2030",
-   "Ticker": "-",
-   "Identifier": "61945CAK9",
-   "Weight": "0.5",
-   "Market Value": "",
-   "Shares Held": "575000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "61945CAK9",
-   "SEDOL": "BQ3SPT6",
-   "Maturity": "2030-11-15",
-   "Coupon": "4.6"
-  },
-  {
    "Name": "Santander Holdings USA Inc 2.49% 01/06/2028",
    "Ticker": "-",
    "Identifier": "80282KBC9",
@@ -874,6 +848,19 @@
    "SEDOL": "",
    "Maturity": "2031-03-17",
    "Coupon": "5.62"
+  },
+  {
+   "Name": "Mosaic Co/The 4.6% 11/15/2030",
+   "Ticker": "-",
+   "Identifier": "61945CAK9",
+   "Weight": "0.49",
+   "Market Value": "",
+   "Shares Held": "575000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "61945CAK9",
+   "SEDOL": "BQ3SPT6",
+   "Maturity": "2030-11-15",
+   "Coupon": "4.6"
   },
   {
    "Name": "NatWest Group PLC 3.073% 05/22/2028",
@@ -1162,6 +1149,19 @@
    "Coupon": "6.0739"
   },
   {
+   "Name": "Pagaya Point of Sale Holdings Grantor Trust 2025-1 11.276% 01/20/2034",
+   "Ticker": "-",
+   "Identifier": "694951AA2",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "483327.8",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "694951AA2",
+   "SEDOL": "",
+   "Maturity": "2034-01-20",
+   "Coupon": "11.276"
+  },
+  {
    "Name": "Santander Holdings USA Inc 5.353% 09/06/2030",
    "Ticker": "-",
    "Identifier": "80282KBM7",
@@ -1173,19 +1173,6 @@
    "SEDOL": "",
    "Maturity": "2030-09-06",
    "Coupon": "5.353"
-  },
-  {
-   "Name": "Westlake Automobile Receivables Trust 2026-2 5.25% 03/15/2032",
-   "Ticker": "-",
-   "Identifier": "96041GAG8",
-   "Weight": "0.44",
-   "Market Value": "",
-   "Shares Held": "490000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "96041GAG8",
-   "SEDOL": "BX73F30",
-   "Maturity": "2032-03-15",
-   "Coupon": "5.25"
   },
   {
    "Name": "Blue Owl Credit Income Corp 7.75% 09/16/2027",
@@ -1214,19 +1201,6 @@
    "Coupon": "4.3117"
   },
   {
-   "Name": "Pagaya Point of Sale Holdings Grantor Trust 2025-1 11.276% 01/20/2034",
-   "Ticker": "-",
-   "Identifier": "694951AA2",
-   "Weight": "0.43",
-   "Market Value": "",
-   "Shares Held": "483327.8",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "694951AA2",
-   "SEDOL": "",
-   "Maturity": "2034-01-20",
-   "Coupon": "11.276"
-  },
-  {
    "Name": "SoFi Consumer Loan Program 2025-4 Trust 5.27% 08/25/2035",
    "Ticker": "-",
    "Identifier": "83405UAD2",
@@ -1251,6 +1225,19 @@
    "SEDOL": "",
    "Maturity": "2071-02-25",
    "Coupon": "5.047"
+  },
+  {
+   "Name": "Westlake Automobile Receivables Trust 2026-2 5.25% 03/15/2032",
+   "Ticker": "-",
+   "Identifier": "96041GAG8",
+   "Weight": "0.43",
+   "Market Value": "",
+   "Shares Held": "490000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "96041GAG8",
+   "SEDOL": "BX73F30",
+   "Maturity": "2032-03-15",
+   "Coupon": "5.25"
   },
   {
    "Name": "BBCMS Mortgage Trust 2018-C2 3% 12/15/2051",
@@ -1305,6 +1292,19 @@
    "Coupon": "5.026"
   },
   {
+   "Name": "UBS Commercial Mortgage Trust 2017-C3 4.092% 08/15/2050",
+   "Ticker": "-",
+   "Identifier": "90276GAX0",
+   "Weight": "0.42",
+   "Market Value": "",
+   "Shares Held": "475000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "90276GAX0",
+   "SEDOL": "",
+   "Maturity": "2050-08-15",
+   "Coupon": "4.092"
+  },
+  {
    "Name": "Verus Securitization Trust 2024-9 6.845% 11/25/2069",
    "Ticker": "-",
    "Identifier": "92540RAG9",
@@ -1329,19 +1329,6 @@
    "SEDOL": "",
    "Maturity": "2057-09-15",
    "Coupon": "5.6774"
-  },
-  {
-   "Name": "UBS Commercial Mortgage Trust 2017-C3 4.092% 08/15/2050",
-   "Ticker": "-",
-   "Identifier": "90276GAX0",
-   "Weight": "0.41",
-   "Market Value": "",
-   "Shares Held": "475000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "90276GAX0",
-   "SEDOL": "",
-   "Maturity": "2050-08-15",
-   "Coupon": "4.092"
   },
   {
    "Name": "BMO 2024-5C5 Mortgage Trust 4.5% 02/15/2057",
@@ -1474,6 +1461,19 @@
    "Coupon": "3.078"
   },
   {
+   "Name": "Bravo Residential Funding Trust 2025-NQM9 5.043% 09/25/2065",
+   "Ticker": "-",
+   "Identifier": "10569WAC5",
+   "Weight": "0.37",
+   "Market Value": "",
+   "Shares Held": "415099.81",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "10569WAC5",
+   "SEDOL": "",
+   "Maturity": "2065-09-25",
+   "Coupon": "5.043"
+  },
+  {
    "Name": "Dryden 119 CLO Ltd 5.7425% 07/15/2039",
    "Ticker": "-",
    "Identifier": "26254KAY9",
@@ -1500,20 +1500,7 @@
    "Coupon": "6.5712"
   },
   {
-   "Name": "Bravo Residential Funding Trust 2025-NQM9 5.043% 09/25/2065",
-   "Ticker": "-",
-   "Identifier": "10569WAC5",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "415099.81",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "10569WAC5",
-   "SEDOL": "",
-   "Maturity": "2065-09-25",
-   "Coupon": "5.043"
-  },
-  {
-   "Name": "Hudson Yards 2025-SPRL Mortgage Trust 6.9008% 01/13/2040",
+   "Name": "Hudson Yards 2025-SPRL Mortgage Trust 6.6782% 01/13/2040",
    "Ticker": "-",
    "Identifier": "44855PAJ7",
    "Weight": "0.36",
@@ -1523,7 +1510,7 @@
    "CUSIP": "44855PAJ7",
    "SEDOL": "",
    "Maturity": "2040-01-13",
-   "Coupon": "6.9008"
+   "Coupon": "6.6782"
   },
   {
    "Name": "Research-Driven Pagaya Motor AssetTrust 2026-6 9.476% 01/26/2037",
@@ -1565,19 +1552,6 @@
    "Coupon": "5.6"
   },
   {
-   "Name": "Citigroup Commercial Mortgage Trust 2016-C1 4.7425% 05/10/2049",
-   "Ticker": "-",
-   "Identifier": "17290YAA6",
-   "Weight": "0.35",
-   "Market Value": "",
-   "Shares Held": "400000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "17290YAA6",
-   "SEDOL": "",
-   "Maturity": "2049-05-10",
-   "Coupon": "4.7425"
-  },
-  {
    "Name": "Foundation Finance Trust 2025-3 5.71% 08/15/2052",
    "Ticker": "-",
    "Identifier": "35042TAD4",
@@ -1617,6 +1591,19 @@
    "Coupon": "3.4985"
   },
   {
+   "Name": "Wells Fargo Commercial Mortgage Trust 2016-C37 4.6235% 12/15/2049",
+   "Ticker": "-",
+   "Identifier": "95000PAK0",
+   "Weight": "0.35",
+   "Market Value": "",
+   "Shares Held": "394172.97",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "95000PAK0",
+   "SEDOL": "",
+   "Maturity": "2049-12-15",
+   "Coupon": "4.6235"
+  },
+  {
    "Name": "COLT 2025-12 Mortgage Loan Trust 5.681% 01/26/2071",
    "Ticker": "-",
    "Identifier": "19688UAL6",
@@ -1643,7 +1630,7 @@
    "Coupon": "5.51"
   },
   {
-   "Name": "Hudson Yards 2025-SPRL Mortgage Trust 6.5509% 01/13/2040",
+   "Name": "Hudson Yards 2025-SPRL Mortgage Trust 6.3396% 01/13/2040",
    "Ticker": "-",
    "Identifier": "44855PAG3",
    "Weight": "0.34",
@@ -1653,7 +1640,7 @@
    "CUSIP": "44855PAG3",
    "SEDOL": "",
    "Maturity": "2040-01-13",
-   "Coupon": "6.5509"
+   "Coupon": "6.3396"
   },
   {
    "Name": "Ally Financial Inc 5.737% 05/15/2029",
@@ -1682,17 +1669,17 @@
    "Coupon": "4"
   },
   {
-   "Name": "BBCMS Mortgage Trust 2026-5C43 7.1873% 10/15/2059",
+   "Name": "Citigroup Commercial Mortgage Trust 2016-C1 4.7425% 05/10/2049",
    "Ticker": "-",
-   "Identifier": "05558FAG6",
+   "Identifier": "17290YAA6",
    "Weight": "0.33",
    "Market Value": "",
-   "Shares Held": "360000",
+   "Shares Held": "400000",
    "Asset Category": "Commercial MBS",
-   "CUSIP": "05558FAG6",
+   "CUSIP": "17290YAA6",
    "SEDOL": "",
-   "Maturity": "2059-10-15",
-   "Coupon": "7.1873"
+   "Maturity": "2049-05-10",
+   "Coupon": "4.7425"
   },
   {
    "Name": "Exeter Automobile Receivables Trust 5.57% 10/15/2031",
@@ -1758,6 +1745,19 @@
    "SEDOL": "",
    "Maturity": "2069-06-25",
    "Coupon": "7.643"
+  },
+  {
+   "Name": "BBCMS Mortgage Trust 2026-5C43 7.1873% 10/15/2059",
+   "Ticker": "-",
+   "Identifier": "05558FAG6",
+   "Weight": "0.32",
+   "Market Value": "",
+   "Shares Held": "360000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "05558FAG6",
+   "SEDOL": "",
+   "Maturity": "2059-10-15",
+   "Coupon": "7.1873"
   },
   {
    "Name": "Morgan Stanley Capital I Trust 2018-L1 4.9381% 10/15/2051",
@@ -1942,6 +1942,19 @@
    "Coupon": "6.201"
   },
   {
+   "Name": "TORCH Re-REMIC Trust 2026-FRR1 1.607% 06/27/2057",
+   "Ticker": "-",
+   "Identifier": "89101AAU2",
+   "Weight": "0.29",
+   "Market Value": "",
+   "Shares Held": "350000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "89101AAU2",
+   "SEDOL": "",
+   "Maturity": "2057-06-27",
+   "Coupon": "1.607"
+  },
+  {
    "Name": "American Credit Acceptance Receivables Trust 2025-4 5.25% 09/12/2031",
    "Ticker": "-",
    "Identifier": "024948AG6",
@@ -2059,19 +2072,6 @@
    "Coupon": "5.05"
   },
   {
-   "Name": "TORCH Re-REMIC Trust 2026-FRR1 1.607% 06/27/2057",
-   "Ticker": "-",
-   "Identifier": "89101AAU2",
-   "Weight": "0.27",
-   "Market Value": "",
-   "Shares Held": "350000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "89101AAU2",
-   "SEDOL": "",
-   "Maturity": "2057-06-27",
-   "Coupon": "1.607"
-  },
-  {
    "Name": "Verus Securitization Trust 2024-2 8.6452% 02/25/2069",
    "Ticker": "-",
    "Identifier": "92539UAF7",
@@ -2176,6 +2176,19 @@
    "Coupon": "0"
   },
   {
+   "Name": "TORCH Re-REMIC Trust 2026-FRR1 2.1649% 06/27/2057",
+   "Ticker": "-",
+   "Identifier": "89101AAN8",
+   "Weight": "0.25",
+   "Market Value": "",
+   "Shares Held": "300000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "89101AAN8",
+   "SEDOL": "",
+   "Maturity": "2057-06-27",
+   "Coupon": "2.1649"
+  },
+  {
    "Name": "BRAVO Residential Funding Trust Series 2026-NQM5 5.96% 06/25/2066",
    "Ticker": "-",
    "Identifier": "10570YAL8",
@@ -2202,17 +2215,17 @@
    "Coupon": "6.46"
   },
   {
-   "Name": "TORCH Re-REMIC Trust 2026-FRR1 2.1649% 06/27/2057",
+   "Name": "Madison Park Funding XXII Ltd 5.9925% 01/15/2038",
    "Ticker": "-",
-   "Identifier": "89101AAN8",
+   "Identifier": "55819XBN1",
    "Weight": "0.24",
    "Market Value": "",
-   "Shares Held": "300000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "89101AAN8",
-   "SEDOL": "",
-   "Maturity": "2057-06-27",
-   "Coupon": "2.1649"
+   "Shares Held": "260000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "55819XBN1",
+   "SEDOL": "BNTGRG4",
+   "Maturity": "2038-01-15",
+   "Coupon": "5.9925"
   },
   {
    "Name": "VICI Properties LP / VICI Note Co Inc 3.75% 02/15/2027",
@@ -2259,7 +2272,7 @@
    "Identifier": "26210HAB9",
    "Weight": "0.23",
    "Market Value": "",
-   "Shares Held": "254156.61",
+   "Shares Held": "250786.14",
    "Asset Category": "Asset Backed Security",
    "CUSIP": "26210HAB9",
    "SEDOL": "",
@@ -2278,19 +2291,6 @@
    "SEDOL": "BQ1JDG4 BSCCFM6",
    "Maturity": "2027-06-01",
    "Coupon": "5.9"
-  },
-  {
-   "Name": "Madison Park Funding XXII Ltd 5.9925% 01/15/2038",
-   "Ticker": "-",
-   "Identifier": "55819XBN1",
-   "Weight": "0.23",
-   "Market Value": "",
-   "Shares Held": "260000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "55819XBN1",
-   "SEDOL": "BNTGRG4",
-   "Maturity": "2038-01-15",
-   "Coupon": "5.9925"
   },
   {
    "Name": "Sempra 6.625% 04/01/2055",
@@ -2410,7 +2410,7 @@
    "Coupon": "2.84"
   },
   {
-   "Name": "OWS Real Estate Finance LLC 7.957% 08/15/2034",
+   "Name": "OWS Real Estate Finance LLC 8.184% 08/15/2034",
    "Ticker": "-",
    "Identifier": "67121XAA8",
    "Weight": "0.21",
@@ -2420,10 +2420,10 @@
    "CUSIP": "67121XAA8",
    "SEDOL": "",
    "Maturity": "2034-08-15",
-   "Coupon": "7.957"
+   "Coupon": "8.184"
   },
   {
-   "Name": "RIDE 2025-SHRE 6.9716% 02/14/2047",
+   "Name": "RIDE 2025-SHRE 6.7467% 02/14/2047",
    "Ticker": "-",
    "Identifier": "765692AG3",
    "Weight": "0.21",
@@ -2433,7 +2433,7 @@
    "CUSIP": "765692AG3",
    "SEDOL": "",
    "Maturity": "2047-02-14",
-   "Coupon": "6.9716"
+   "Coupon": "6.7467"
   },
   {
    "Name": "Santander Drive Auto Receivables Trust 2026-1 4.75% 04/15/2032",
@@ -2553,6 +2553,19 @@
    "Coupon": "6.761"
   },
   {
+   "Name": "TORCH Re-REMIC Trust 2026-FRR1 1.3827% 03/27/2052",
+   "Ticker": "-",
+   "Identifier": "89101AAE8",
+   "Weight": "0.19",
+   "Market Value": "",
+   "Shares Held": "235000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "89101AAE8",
+   "SEDOL": "",
+   "Maturity": "2052-03-27",
+   "Coupon": "1.3827"
+  },
+  {
    "Name": "Verus Securitization Trust 2025-12 5.76% 12/25/2070",
    "Ticker": "-",
    "Identifier": "92490FAN0",
@@ -2616,19 +2629,6 @@
    "SEDOL": "",
    "Maturity": "2066-04-25",
    "Coupon": "5.643"
-  },
-  {
-   "Name": "TORCH Re-REMIC Trust 2026-FRR1 1.3827% 03/27/2052",
-   "Ticker": "-",
-   "Identifier": "89101AAE8",
-   "Weight": "0.18",
-   "Market Value": "",
-   "Shares Held": "235000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "89101AAE8",
-   "SEDOL": "",
-   "Maturity": "2052-03-27",
-   "Coupon": "1.3827"
   },
   {
    "Name": "Exeter Automobile Receivables Trust 2023-5 7.13% 02/15/2030",
@@ -2974,7 +2974,7 @@
    "Identifier": "69544NAE7",
    "Weight": "0.05",
    "Market Value": "",
-   "Shares Held": "60327.61",
+   "Shares Held": "56905.78",
    "Asset Category": "Asset Backed Security",
    "CUSIP": "69544NAE7",
    "SEDOL": "",

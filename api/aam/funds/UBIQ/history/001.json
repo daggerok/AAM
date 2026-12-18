@@ -2,7 +2,7 @@
  "ticker": "UBIQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 50,
+ "totalRows": 53,
  "headers": [
   "Date",
   "Close",
@@ -306,9 +306,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "25.752501",
+   "Close": "25.75",
    "Adj Close": "25.75",
-   "Volume": "10897"
+   "Volume": "10900"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "25.82",
+   "Adj Close": "25.82",
+   "Volume": "6900"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "26.23",
+   "Adj Close": "26.23",
+   "Volume": "9400"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "26.834999",
+   "Adj Close": "26.83",
+   "Volume": "2908"
   }
  ]
 }
