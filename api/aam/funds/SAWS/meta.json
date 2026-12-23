@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:31:36.972Z",
+ "generatedAt": "2026-12-22T19:54:24.283Z",
  "ticker": "SAWS",
  "name": "AAM Sawgrass U.S. Small Cap Quality Growth ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWS",
   "inception": "2024-07-30",
-  "secYield": 0.02,
-  "nav": 21.15,
-  "asOfDate": "2026-12-14"
+  "secYield": 0.09,
+  "nav": 21.79,
+  "asOfDate": "2026-12-21"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWS",
@@ -41,34 +41,34 @@
   "net": 0.55
  },
  "nav": {
-  "display": "$21.15",
-  "value": 21.15,
-  "asOfDate": "Dec 14 2026"
+  "display": "$21.79",
+  "value": 21.79,
+  "asOfDate": "Dec 21 2026"
  },
  "marketPrice": {
-  "display": "$21.18",
-  "value": 21.18,
-  "asOfDate": "Dec 14 2026"
+  "display": "$21.78",
+  "value": 21.78,
+  "asOfDate": "Dec 21 2026"
  },
  "premiumDiscount": {
-  "display": "0.14%",
-  "value": 0.14
+  "display": "-0.05%",
+  "value": -0.05
  },
  "aum": {
-  "display": "$6.55 M",
-  "value": 6554981,
-  "asOfDate": "Dec 14 2026",
+  "display": "$6.75 M",
+  "value": 6754683,
+  "asOfDate": "Dec 21 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 0.02,
   "dividendYieldText": "0.02%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 0.02,
-  "secYieldText": "0.02%",
+  "secYield": 0.09,
+  "secYieldText": "0.09%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 0.02,
-  "unsubsidizedSecYield": 0.02
+  "subsidizedSecYield": 0.09,
+  "unsubsidizedSecYield": 0.09
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -149,9 +149,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 66,
-  "asOfDate": "2026-12-16",
-  "asOf": "Dec 16 2026",
+  "totalRows": 79,
+  "asOfDate": "2026-12-22",
+  "asOf": "Dec 22 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 597,
-  "asOf": "Dec 15 2026",
+  "totalRows": 602,
+  "asOf": "Dec 22 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

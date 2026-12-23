@@ -2,7 +2,7 @@
  "ticker": "TIIV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 351,
+ "totalRows": 356,
  "headers": [
   "Date",
   "Close",
@@ -2112,9 +2112,39 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "27.193199",
+   "Close": "27.193001",
    "Adj Close": "27.19",
-   "Volume": "4750"
+   "Volume": "4800"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "27.205",
+   "Adj Close": "27.2",
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "27.729",
+   "Adj Close": "27.73",
+   "Volume": "4100"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "27.895",
+   "Adj Close": "27.9",
+   "Volume": "300"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "28.125999",
+   "Adj Close": "28.13",
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "28.126301",
+   "Adj Close": "28.13",
+   "Volume": "10"
   }
  ]
 }
