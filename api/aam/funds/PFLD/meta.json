@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:54:24.283Z",
+ "generatedAt": "2026-12-23T19:35:10.379Z",
  "ticker": "PFLD",
  "name": "AAM Low Duration Preferred & Income Securities ETF",
  "category": "Preferred & Hybrid Securities",
@@ -10,9 +10,9 @@
   "category": "Preferred & Hybrid Securities",
   "fundPage": "https://www.aamlive.com/ETF/Detail/PFLD",
   "inception": "2019-11-19",
-  "secYield": 6.3,
+  "secYield": 6.31,
   "nav": 18.85,
-  "asOfDate": "2026-12-21"
+  "asOfDate": "2026-12-22"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/PFLD",
@@ -43,32 +43,32 @@
  "nav": {
   "display": "$18.85",
   "value": 18.85,
-  "asOfDate": "Dec 21 2026"
+  "asOfDate": "Dec 22 2026"
  },
  "marketPrice": {
-  "display": "$18.85",
-  "value": 18.85,
-  "asOfDate": "Dec 21 2026"
+  "display": "$18.83",
+  "value": 18.83,
+  "asOfDate": "Dec 22 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "-0.11%",
+  "value": -0.11
  },
  "aum": {
-  "display": "$342.14 M",
-  "value": 342138390,
-  "asOfDate": "Dec 21 2026",
+  "display": "$342.06 M",
+  "value": 342056715,
+  "asOfDate": "Dec 22 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 5.73,
-  "dividendYieldText": "5.73%",
+  "dividendYield": 5.74,
+  "dividendYieldText": "5.74%",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 6.3,
-  "secYieldText": "6.30%",
+  "secYield": 6.31,
+  "secYieldText": "6.31%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 6.3,
-  "unsubsidizedSecYield": 6.3
+  "subsidizedSecYield": 6.31,
+  "unsubsidizedSecYield": 6.31
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -1217,8 +1217,8 @@
   ],
   "pageSize": 250,
   "totalRows": 339,
-  "asOfDate": "2026-12-22",
-  "asOf": "Dec 22 2026",
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -1228,8 +1228,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1781,
-  "asOf": "Dec 22 2026",
+  "totalRows": 1782,
+  "asOf": "Dec 23 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

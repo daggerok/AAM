@@ -34,9 +34,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "1.98",
+   "Weight": "1.99",
    "Market Value": "",
-   "Shares Held": "2193408.34",
+   "Shares Held": "2209585.49",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -694,19 +694,6 @@
    "Coupon": "6.2165"
   },
   {
-   "Name": "Antares CLO 2023-1 Ltd 5.774% 07/25/2037",
-   "Ticker": "-",
-   "Identifier": "03665GAP9",
-   "Weight": "0.55",
-   "Market Value": "",
-   "Shares Held": "605000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "03665GAP9",
-   "SEDOL": "",
-   "Maturity": "2037-07-25",
-   "Coupon": "5.774"
-  },
-  {
    "Name": "OBX 2025-NQM17 Trust 5.821% 08/25/2065",
    "Ticker": "-",
    "Identifier": "67122JAF7",
@@ -718,6 +705,19 @@
    "SEDOL": "",
    "Maturity": "2065-08-25",
    "Coupon": "5.821"
+  },
+  {
+   "Name": "Antares CLO 2023-1 Ltd 5.774% 07/25/2037",
+   "Ticker": "-",
+   "Identifier": "03665GAP9",
+   "Weight": "0.54",
+   "Market Value": "",
+   "Shares Held": "605000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "03665GAP9",
+   "SEDOL": "",
+   "Maturity": "2037-07-25",
+   "Coupon": "5.774"
   },
   {
    "Name": "Benchmark 2024-V6 Mortgage Trust 6.7854% 03/15/2057",
@@ -993,19 +993,6 @@
    "Coupon": "3.615"
   },
   {
-   "Name": "Booz Allen Hamilton Inc 5.375% 01/30/2030",
-   "Ticker": "-",
-   "Identifier": "09951LAE3",
-   "Weight": "0.45",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "09951LAE3",
-   "SEDOL": "BVCK9H4",
-   "Maturity": "2030-01-30",
-   "Coupon": "5.375"
-  },
-  {
    "Name": "BRAVO 2024-NQM6 7.9855% 08/01/2064",
    "Ticker": "-",
    "Identifier": "05613JAH9",
@@ -1121,6 +1108,19 @@
    "SEDOL": "BTY0BW7",
    "Maturity": "2035-01-20",
    "Coupon": "6.4844"
+  },
+  {
+   "Name": "Booz Allen Hamilton Inc 5.375% 01/30/2030",
+   "Ticker": "-",
+   "Identifier": "09951LAE3",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "09951LAE3",
+   "SEDOL": "BVCK9H4",
+   "Maturity": "2030-01-30",
+   "Coupon": "5.375"
   },
   {
    "Name": "BRCK Trust 2025-830B 6.202% 12/10/2042",
@@ -1968,6 +1968,19 @@
    "Coupon": "5.25"
   },
   {
+   "Name": "BBCMS 2018-TALL Mortgage Trust 5.103% 03/15/2037",
+   "Ticker": "-",
+   "Identifier": "05548WAA5",
+   "Weight": "0.28",
+   "Market Value": "",
+   "Shares Held": "330000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "05548WAA5",
+   "SEDOL": "BFYCQJ7",
+   "Maturity": "2037-03-15",
+   "Coupon": "6.237"
+  },
+  {
    "Name": "GGP Commercial Mortgage Trust 2026-SSP 5.3569% 07/05/2043",
    "Ticker": "-",
    "Identifier": "36275VAC7",
@@ -2005,19 +2018,6 @@
    "SEDOL": "BP6K815",
    "Maturity": "2027-11-18",
    "Coupon": "2.528"
-  },
-  {
-   "Name": "BBCMS 2018-TALL Mortgage Trust 5.103% 03/15/2037",
-   "Ticker": "-",
-   "Identifier": "05548WAA5",
-   "Weight": "0.27",
-   "Market Value": "",
-   "Shares Held": "330000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "05548WAA5",
-   "SEDOL": "BFYCQJ7",
-   "Maturity": "2037-03-15",
-   "Coupon": "6.237"
   },
   {
    "Name": "BWAY 2013-1515 Mortgage Trust 3.4729% 03/10/2033",

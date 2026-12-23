@@ -18,15 +18,54 @@
  ],
  "rows": [
   {
-   "Name": "Tower Semiconductor Ltd",
-   "Ticker": "TSEM",
-   "Identifier": "2898173",
+   "Name": "TransAlta Corp",
+   "Ticker": "TAC",
+   "Identifier": "2786096",
    "Weight": "0.15",
    "Market Value": "",
-   "Shares Held": "3019",
+   "Shares Held": "27519",
+   "Asset Category": "Utilities",
+   "CUSIP": "",
+   "SEDOL": "2786096",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "TRIP.COM GROUP",
+   "Ticker": "TCOM",
+   "Identifier": "BK1K3N2",
+   "Weight": "0.15",
+   "Market Value": "",
+   "Shares Held": "10113",
+   "Asset Category": "Consumer Discretionary",
+   "CUSIP": "",
+   "SEDOL": "BK1K3N2",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "Adyen NV",
+   "Ticker": "ADYEY",
+   "Identifier": "BJXK4M9",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "44427",
+   "Asset Category": "Financials",
+   "CUSIP": "",
+   "SEDOL": "BJXK4M9",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "Applied Digital Corp",
+   "Ticker": "APLD",
+   "Identifier": "BMCNFN8",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "39401",
    "Asset Category": "Information Technology",
    "CUSIP": "",
-   "SEDOL": "2898173",
+   "SEDOL": "BMCNFN8",
    "Maturity": "",
    "Coupon": ""
   },
@@ -109,6 +148,19 @@
    "Coupon": ""
   },
   {
+   "Name": "DPC Holdings PLC",
+   "Ticker": "DPC",
+   "Identifier": "BPK4NV8",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "11536",
+   "Asset Category": "Industrials",
+   "CUSIP": "",
+   "SEDOL": "BPK4NV8",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Ebara Corp",
    "Ticker": "EBCOY",
    "Identifier": "2301831",
@@ -174,19 +226,6 @@
    "Coupon": ""
   },
   {
-   "Name": "Furukawa Electric Co Ltd",
-   "Ticker": "FUWAY",
-   "Identifier": "2356507",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "62723",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "2356507",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
    "Name": "Global-e Online Ltd",
    "Ticker": "GLBE",
    "Identifier": "BN770J3",
@@ -196,19 +235,6 @@
    "Asset Category": "Consumer Discretionary",
    "CUSIP": "",
    "SEDOL": "BN770J3",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "IHI Corp",
-   "Ticker": "IHICY",
-   "Identifier": "B95QPS8",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "25128",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "B95QPS8",
    "Maturity": "",
    "Coupon": ""
   },
@@ -226,15 +252,15 @@
    "Coupon": ""
   },
   {
-   "Name": "JD.com Inc",
-   "Ticker": "JD",
-   "Identifier": "BMM27D9",
+   "Name": "Lasertec Corp",
+   "Ticker": "LSRCY",
+   "Identifier": "BMC3HL0",
    "Weight": "0.14",
    "Market Value": "",
-   "Shares Held": "15992",
-   "Asset Category": "Consumer Discretionary",
+   "Shares Held": "8752",
+   "Asset Category": "Information Technology",
    "CUSIP": "",
-   "SEDOL": "BMM27D9",
+   "SEDOL": "BMC3HL0",
    "Maturity": "",
    "Coupon": ""
   },
@@ -248,32 +274,6 @@
    "Asset Category": "Industrials",
    "CUSIP": "",
    "SEDOL": "BQ17ZN9",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Lenovo Group Ltd",
-   "Ticker": "LNVGY",
-   "Identifier": "2249265",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "8308",
-   "Asset Category": "Information Technology",
-   "CUSIP": "",
-   "SEDOL": "2249265",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Leonardo SpA",
-   "Ticker": "FINMY",
-   "Identifier": "BDCRWL4",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "13388",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "BDCRWL4",
    "Maturity": "",
    "Coupon": ""
   },
@@ -300,6 +300,19 @@
    "Asset Category": "Information Technology",
    "CUSIP": "",
    "SEDOL": "BTMJ591",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "Rheinmetall AG",
+   "Ticker": "RNMBY",
+   "Identifier": "B3K9YP0",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "2322",
+   "Asset Category": "Industrials",
+   "CUSIP": "",
+   "SEDOL": "B3K9YP0",
    "Maturity": "",
    "Coupon": ""
   },
@@ -356,41 +369,15 @@
    "Coupon": ""
   },
   {
-   "Name": "TransAlta Corp",
-   "Ticker": "TAC",
-   "Identifier": "2786096",
+   "Name": "Tower Semiconductor Ltd",
+   "Ticker": "TSEM",
+   "Identifier": "2898173",
    "Weight": "0.14",
    "Market Value": "",
-   "Shares Held": "27519",
-   "Asset Category": "Utilities",
+   "Shares Held": "3019",
+   "Asset Category": "Information Technology",
    "CUSIP": "",
-   "SEDOL": "2786096",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "TRIP.COM GROUP",
-   "Ticker": "TCOM",
-   "Identifier": "BK1K3N2",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "10113",
-   "Asset Category": "Consumer Discretionary",
-   "CUSIP": "",
-   "SEDOL": "BK1K3N2",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "WEG SA",
-   "Ticker": "WEGZY",
-   "Identifier": "B45Y7V4",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "46588",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "B45Y7V4",
+   "SEDOL": "2898173",
    "Maturity": "",
    "Coupon": ""
   },
@@ -404,19 +391,6 @@
    "Asset Category": "Financials",
    "CUSIP": "",
    "SEDOL": "BVQZWV0",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Adyen NV",
-   "Ticker": "ADYEY",
-   "Identifier": "BJXK4M9",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "44427",
-   "Asset Category": "Financials",
-   "CUSIP": "",
-   "SEDOL": "BJXK4M9",
    "Maturity": "",
    "Coupon": ""
   },
@@ -486,6 +460,19 @@
    "Coupon": ""
   },
   {
+   "Name": "Furukawa Electric Co Ltd",
+   "Ticker": "FUWAY",
+   "Identifier": "2356507",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "62723",
+   "Asset Category": "Industrials",
+   "CUSIP": "",
+   "SEDOL": "2356507",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Garmin Ltd",
    "Ticker": "GRMN",
    "Identifier": "B3Z5T14",
@@ -551,6 +538,19 @@
    "Coupon": ""
   },
   {
+   "Name": "Lenovo Group Ltd",
+   "Ticker": "LNVGY",
+   "Identifier": "2249265",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "8308",
+   "Asset Category": "Information Technology",
+   "CUSIP": "",
+   "SEDOL": "2249265",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "MTU Aero Engines AG",
    "Ticker": "MTUAY",
    "Identifier": "B3DTQ40",
@@ -577,19 +577,6 @@
    "Coupon": ""
   },
   {
-   "Name": "Nova Ltd",
-   "Ticker": "NVMI",
-   "Identifier": "2577740",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "1233",
-   "Asset Category": "Information Technology",
-   "CUSIP": "",
-   "SEDOL": "2577740",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
    "Name": "Pentair PLC",
    "Ticker": "PNR",
    "Identifier": "BLS09M3",
@@ -612,19 +599,6 @@
    "Asset Category": "Industrials",
    "CUSIP": "",
    "SEDOL": "B3F5D78",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Rheinmetall AG",
-   "Ticker": "RNMBY",
-   "Identifier": "B3K9YP0",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "2322",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "B3K9YP0",
    "Maturity": "",
    "Coupon": ""
   },
@@ -681,15 +655,28 @@
    "Coupon": ""
   },
   {
-   "Name": "Camtek Ltd/Israel",
-   "Ticker": "CAMT",
-   "Identifier": "2585271",
+   "Name": "WEG SA",
+   "Ticker": "WEGZY",
+   "Identifier": "B45Y7V4",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "46588",
+   "Asset Category": "Industrials",
+   "CUSIP": "",
+   "SEDOL": "B45Y7V4",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "Nova Ltd",
+   "Ticker": "NVMI",
+   "Identifier": "2577740",
    "Weight": "0.12",
    "Market Value": "",
-   "Shares Held": "4053",
+   "Shares Held": "1233",
    "Asset Category": "Information Technology",
    "CUSIP": "",
-   "SEDOL": "2585271",
+   "SEDOL": "2577740",
    "Maturity": "",
    "Coupon": ""
   },
@@ -720,12 +707,25 @@
    "Coupon": ""
   },
   {
+   "Name": "Camtek Ltd/Israel",
+   "Ticker": "CAMT",
+   "Identifier": "2585271",
+   "Weight": "0.11",
+   "Market Value": "",
+   "Shares Held": "4053",
+   "Asset Category": "Information Technology",
+   "CUSIP": "",
+   "SEDOL": "2585271",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
    "Weight": "0.04",
    "Market Value": "",
-   "Shares Held": "120288.15",
+   "Shares Held": "118521.31",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",

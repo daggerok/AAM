@@ -18,7 +18,20 @@
  ],
  "rows": [
   {
-   "Name": "Sumisho Air Lease Corp 4.125% 12/15/2175",
+   "Name": "Rithm Capital Corp",
+   "Ticker": "-",
+   "Identifier": "64828T508",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "23350",
+   "Asset Category": "Real Estate",
+   "CUSIP": "64828T508",
+   "SEDOL": "BLCF612",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.375"
+  },
+  {
+   "Name": "Sumisho Air Lease Corp 7.945% 12/15/2175",
    "Ticker": "-",
    "Identifier": "00912XBK9",
    "Weight": "0.14",
@@ -94,19 +107,6 @@
    "SEDOL": "BXLX0F3",
    "Maturity": "2057-04-05",
    "Coupon": "8.5"
-  },
-  {
-   "Name": "Nevada Power Co 6.25% 05/15/2055",
-   "Ticker": "-",
-   "Identifier": "641423CH9",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "475000",
-   "Asset Category": "Utility",
-   "CUSIP": "641423CH9",
-   "SEDOL": "BT9N5L8",
-   "Maturity": "2055-05-15",
-   "Coupon": "6.25"
   },
   {
    "Name": "Nevada Power Co 7% 06/15/2057",
@@ -486,19 +486,6 @@
    "Coupon": "7.75"
   },
   {
-   "Name": "CION Investment Corp",
-   "Ticker": "-",
-   "Identifier": "17259U402",
-   "Weight": "0.07",
-   "Market Value": "",
-   "Shares Held": "9324",
-   "Asset Category": "Financial Services",
-   "CUSIP": "17259U402",
-   "SEDOL": "BW1M7C9",
-   "Maturity": "2031-03-31",
-   "Coupon": "7.5"
-  },
-  {
    "Name": "ConnectOne Bancorp Inc",
    "Ticker": "-",
    "Identifier": "20786W503",
@@ -536,19 +523,6 @@
    "SEDOL": "BZ6S5B8",
    "Maturity": "2200-12-31",
    "Coupon": "8.625"
-  },
-  {
-   "Name": "Midland States Bancorp Inc",
-   "Ticker": "-",
-   "Identifier": "597742303",
-   "Weight": "0.07",
-   "Market Value": "",
-   "Shares Held": "9065",
-   "Asset Category": "Banking",
-   "CUSIP": "597742303",
-   "SEDOL": "BJN53Y9",
-   "Maturity": "2200-12-31",
-   "Coupon": "7.75"
   },
   {
    "Name": "New Mountain Finance Corp",
@@ -616,6 +590,19 @@
    "Coupon": "7.875"
   },
   {
+   "Name": "Truist Financial Corp",
+   "Ticker": "-",
+   "Identifier": "89832Q810",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "13598",
+   "Asset Category": "Banking",
+   "CUSIP": "89832Q810",
+   "SEDOL": "BKMF2F1",
+   "Maturity": "2200-12-31",
+   "Coupon": "4"
+  },
+  {
    "Name": "Tsakos Energy Navigation Ltd",
    "Ticker": "-",
    "Identifier": "G9108L165",
@@ -657,19 +644,6 @@
   {
    "Name": "Chimera Investment Corp",
    "Ticker": "-",
-   "Identifier": "16934Q604",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "10761",
-   "Asset Category": "Real Estate",
-   "CUSIP": "16934Q604",
-   "SEDOL": "BHRS1F7",
-   "Maturity": "2200-12-31",
-   "Coupon": "8"
-  },
-  {
-   "Name": "Chimera Investment Corp",
-   "Ticker": "-",
    "Identifier": "16934Q869",
    "Weight": "0.06",
    "Market Value": "",
@@ -679,6 +653,19 @@
    "SEDOL": "BVN5M35",
    "Maturity": "2030-08-15",
    "Coupon": "8.875"
+  },
+  {
+   "Name": "CION Investment Corp",
+   "Ticker": "-",
+   "Identifier": "17259U402",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "9324",
+   "Asset Category": "Financial Services",
+   "CUSIP": "17259U402",
+   "SEDOL": "BW1M7C9",
+   "Maturity": "2031-03-31",
+   "Coupon": "7.5"
   },
   {
    "Name": "Compass Diversified Holdings",
@@ -759,6 +746,19 @@
    "Coupon": "8.875"
   },
   {
+   "Name": "Midland States Bancorp Inc",
+   "Ticker": "-",
+   "Identifier": "597742303",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "9065",
+   "Asset Category": "Banking",
+   "CUSIP": "597742303",
+   "SEDOL": "BJN53Y9",
+   "Maturity": "2200-12-31",
+   "Coupon": "7.75"
+  },
+  {
    "Name": "PennyMac Mortgage Investment Trust",
    "Ticker": "-",
    "Identifier": "70931T806",
@@ -783,6 +783,19 @@
    "SEDOL": "BSC9G79",
    "Maturity": "2029-12-15",
    "Coupon": "9"
+  },
+  {
+   "Name": "Redwood Trust Inc",
+   "Ticker": "-",
+   "Identifier": "758075840",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "9512",
+   "Asset Category": "Real Estate",
+   "CUSIP": "758075840",
+   "SEDOL": "BW5VPQ2",
+   "Maturity": "2031-06-01",
+   "Coupon": "9.75"
   },
   {
    "Name": "Rithm Capital Corp",
@@ -835,19 +848,6 @@
    "SEDOL": "BF4VQJ4",
    "Maturity": "2200-12-31",
    "Coupon": "8.5"
-  },
-  {
-   "Name": "Truist Financial Corp",
-   "Ticker": "-",
-   "Identifier": "89832Q810",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "13598",
-   "Asset Category": "Banking",
-   "CUSIP": "89832Q810",
-   "SEDOL": "BKMF2F1",
-   "Maturity": "2200-12-31",
-   "Coupon": "4"
   },
   {
    "Name": "Valley National Bancorp",
@@ -928,6 +928,19 @@
    "Coupon": "8.875"
   },
   {
+   "Name": "Chimera Investment Corp",
+   "Ticker": "-",
+   "Identifier": "16934Q604",
+   "Weight": "0.05",
+   "Market Value": "",
+   "Shares Held": "10761",
+   "Asset Category": "Real Estate",
+   "CUSIP": "16934Q604",
+   "SEDOL": "BHRS1F7",
+   "Maturity": "2200-12-31",
+   "Coupon": "8"
+  },
+  {
    "Name": "Ellington Financial Inc",
    "Ticker": "-",
    "Identifier": "28852N406",
@@ -993,19 +1006,6 @@
    "Coupon": "8.25"
   },
   {
-   "Name": "Redwood Trust Inc",
-   "Ticker": "-",
-   "Identifier": "758075840",
-   "Weight": "0.05",
-   "Market Value": "",
-   "Shares Held": "9512",
-   "Asset Category": "Real Estate",
-   "CUSIP": "758075840",
-   "SEDOL": "BW5VPQ2",
-   "Maturity": "2031-06-01",
-   "Coupon": "9.75"
-  },
-  {
    "Name": "Tsakos Energy Navigation Ltd",
    "Ticker": "-",
    "Identifier": "G9108L157",
@@ -1043,19 +1043,6 @@
    "SEDOL": "BNKTVH1 BNKTVK4",
    "Maturity": "2200-12-31",
    "Coupon": "8.625"
-  },
-  {
-   "Name": "Bread Financial Holdings Inc",
-   "Ticker": "-",
-   "Identifier": "018581801",
-   "Weight": "0.04",
-   "Market Value": "",
-   "Shares Held": "6164",
-   "Asset Category": "Financial Services",
-   "CUSIP": "018581801",
-   "SEDOL": "C0MKKW8",
-   "Maturity": "2200-12-31",
-   "Coupon": "9.375"
   },
   {
    "Name": "Global Ship Lease Inc",
@@ -1110,19 +1097,6 @@
    "Coupon": "8"
   },
   {
-   "Name": "Soluna Holdings Inc",
-   "Ticker": "-",
-   "Identifier": "583543202",
-   "Weight": "0.04",
-   "Market Value": "",
-   "Shares Held": "9728",
-   "Asset Category": "Technology & Electronics",
-   "CUSIP": "583543202",
-   "SEDOL": "BN7G4K9",
-   "Maturity": "2200-12-31",
-   "Coupon": "9"
-  },
-  {
    "Name": "Arbor Realty Trust Inc",
    "Ticker": "-",
    "Identifier": "038923850",
@@ -1149,6 +1123,19 @@
    "Coupon": "0"
   },
   {
+   "Name": "Bread Financial Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "018581801",
+   "Weight": "0.03",
+   "Market Value": "",
+   "Shares Held": "6164",
+   "Asset Category": "Financial Services",
+   "CUSIP": "018581801",
+   "SEDOL": "C0MKKW8",
+   "Maturity": "2200-12-31",
+   "Coupon": "9.375"
+  },
+  {
    "Name": "Granite Point Mortgage Trust Inc",
    "Ticker": "-",
    "Identifier": "38741L305",
@@ -1173,6 +1160,19 @@
    "SEDOL": "BP9M6T2",
    "Maturity": "2030-12-01",
    "Coupon": "9.5"
+  },
+  {
+   "Name": "Soluna Holdings Inc",
+   "Ticker": "-",
+   "Identifier": "583543202",
+   "Weight": "0.03",
+   "Market Value": "",
+   "Shares Held": "9728",
+   "Asset Category": "Technology & Electronics",
+   "CUSIP": "583543202",
+   "SEDOL": "BN7G4K9",
+   "Maturity": "2200-12-31",
+   "Coupon": "9"
   }
  ]
 }

@@ -21,9 +21,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "2.08",
+   "Weight": "2.09",
    "Market Value": "",
-   "Shares Held": "7107245.97",
+   "Shares Held": "7153505.55",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -47,7 +47,7 @@
    "Name": "JPMorgan Chase & Co 6.1% 07/01/2175",
    "Ticker": "-",
    "Identifier": "48128BAR2",
-   "Weight": "1.21",
+   "Weight": "1.2",
    "Market Value": "",
    "Shares Held": "4310000",
    "Asset Category": "Banking",
@@ -187,19 +187,6 @@
    "Coupon": "6.85"
   },
   {
-   "Name": "Verizon Communications Inc 6.6% 02/15/2059",
-   "Ticker": "-",
-   "Identifier": "92343VJL9",
-   "Weight": "0.86",
-   "Market Value": "",
-   "Shares Held": "3050000",
-   "Asset Category": "Telecommunications",
-   "CUSIP": "92343VJL9",
-   "SEDOL": "BV993G1",
-   "Maturity": "2059-02-15",
-   "Coupon": "6.6"
-  },
-  {
    "Name": "Citigroup Inc 6.875% 11/15/2175",
    "Ticker": "-",
    "Identifier": "17327CBC6",
@@ -211,6 +198,19 @@
    "SEDOL": "",
    "Maturity": "2200-12-31",
    "Coupon": "6.875"
+  },
+  {
+   "Name": "Verizon Communications Inc 6.6% 02/15/2059",
+   "Ticker": "-",
+   "Identifier": "92343VJL9",
+   "Weight": "0.85",
+   "Market Value": "",
+   "Shares Held": "3050000",
+   "Asset Category": "Telecommunications",
+   "CUSIP": "92343VJL9",
+   "SEDOL": "BV993G1",
+   "Maturity": "2059-02-15",
+   "Coupon": "6.6"
   },
   {
    "Name": "Goldman Sachs Group Inc/The 6.85% 08/10/2175",
@@ -333,7 +333,7 @@
    "Name": "Goldman Sachs Group Inc/The 7.5% 02/10/2175",
    "Ticker": "-",
    "Identifier": "38141GA38",
-   "Weight": "0.66",
+   "Weight": "0.67",
    "Market Value": "",
    "Shares Held": "2250000",
    "Asset Category": "Financial Services",
@@ -367,19 +367,6 @@
    "SEDOL": "C0874S7",
    "Maturity": "2056-10-06",
    "Coupon": "7.1"
-  },
-  {
-   "Name": "NextEra Energy Capital Holdings Inc 6.375% 08/15/2055",
-   "Ticker": "-",
-   "Identifier": "65339KDE7",
-   "Weight": "0.65",
-   "Market Value": "",
-   "Shares Held": "2250000",
-   "Asset Category": "Utility",
-   "CUSIP": "65339KDE7",
-   "SEDOL": "BRXZ4K8",
-   "Maturity": "2055-08-15",
-   "Coupon": "6.375"
   },
   {
    "Name": "PG&E Corp 7.375% 03/15/2055",
@@ -460,19 +447,6 @@
    "Coupon": "7.2"
   },
   {
-   "Name": "Citigroup Inc 6.95% 05/15/2175",
-   "Ticker": "-",
-   "Identifier": "17327CAV5",
-   "Weight": "0.64",
-   "Market Value": "",
-   "Shares Held": "2230000",
-   "Asset Category": "Banking",
-   "CUSIP": "17327CAV5",
-   "SEDOL": "BTRFRK9",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.95"
-  },
-  {
    "Name": "JPMorgan Chase & Co 6.8408% 01/01/2069",
    "Ticker": "-",
    "Identifier": "48128BAH4",
@@ -484,6 +458,19 @@
    "SEDOL": "BL1LXY3",
    "Maturity": "2200-12-31",
    "Coupon": "6.841"
+  },
+  {
+   "Name": "NextEra Energy Capital Holdings Inc 6.375% 08/15/2055",
+   "Ticker": "-",
+   "Identifier": "65339KDE7",
+   "Weight": "0.64",
+   "Market Value": "",
+   "Shares Held": "2250000",
+   "Asset Category": "Utility",
+   "CUSIP": "65339KDE7",
+   "SEDOL": "BRXZ4K8",
+   "Maturity": "2055-08-15",
+   "Coupon": "6.375"
   },
   {
    "Name": "PNC Financial Services Group Inc/The 6.25% 06/15/2175",
@@ -510,6 +497,19 @@
    "SEDOL": "BRWFZG2",
    "Maturity": "2056-03-15",
    "Coupon": "5.8"
+  },
+  {
+   "Name": "Citigroup Inc 6.95% 05/15/2175",
+   "Ticker": "-",
+   "Identifier": "17327CAV5",
+   "Weight": "0.63",
+   "Market Value": "",
+   "Shares Held": "2230000",
+   "Asset Category": "Banking",
+   "CUSIP": "17327CAV5",
+   "SEDOL": "BTRFRK9",
+   "Maturity": "2200-12-31",
+   "Coupon": "6.95"
   },
   {
    "Name": "Dominion Energy Inc 6% 02/15/2056",
@@ -928,6 +928,19 @@
    "Coupon": "6.625"
   },
   {
+   "Name": "PG&E Corp 6.85% 09/15/2056",
+   "Ticker": "-",
+   "Identifier": "69331CAN8",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "1555000",
+   "Asset Category": "Utility",
+   "CUSIP": "69331CAN8",
+   "SEDOL": "BTJYMV0",
+   "Maturity": "2056-09-15",
+   "Coupon": "6.85"
+  },
+  {
    "Name": "Phillips 66 Co 5.875% 03/15/2056",
    "Ticker": "-",
    "Identifier": "718547AZ5",
@@ -1017,19 +1030,6 @@
    "SEDOL": "BVSYBR4",
    "Maturity": "2056-07-15",
    "Coupon": "5.75"
-  },
-  {
-   "Name": "PG&E Corp 6.85% 09/15/2056",
-   "Ticker": "-",
-   "Identifier": "69331CAN8",
-   "Weight": "0.43",
-   "Market Value": "",
-   "Shares Held": "1555000",
-   "Asset Category": "Utility",
-   "CUSIP": "69331CAN8",
-   "SEDOL": "BTJYMV0",
-   "Maturity": "2056-09-15",
-   "Coupon": "6.85"
   },
   {
    "Name": "Prudential Financial Inc 5.7% 09/15/2048",
@@ -1188,19 +1188,6 @@
    "Coupon": "6.25"
   },
   {
-   "Name": "Morgan Stanley",
-   "Ticker": "-",
-   "Identifier": "61762V606",
-   "Weight": "0.38",
-   "Market Value": "",
-   "Shares Held": "61760",
-   "Asset Category": "Financial Services",
-   "CUSIP": "61762V606",
-   "SEDOL": "BYYYY81",
-   "Maturity": "2200-12-31",
-   "Coupon": "5.85"
-  },
-  {
    "Name": "Vistra Operations Co LLC 7% 03/15/2057",
    "Ticker": "-",
    "Identifier": "92840VBE1",
@@ -1214,6 +1201,32 @@
    "Coupon": "7"
   },
   {
+   "Name": "Energy Transfer LP 8% 05/15/2054",
+   "Ticker": "-",
+   "Identifier": "29273VAX8",
+   "Weight": "0.37",
+   "Market Value": "",
+   "Shares Held": "1225000",
+   "Asset Category": "Energy",
+   "CUSIP": "29273VAX8",
+   "SEDOL": "BRF20T8",
+   "Maturity": "2054-05-15",
+   "Coupon": "8"
+  },
+  {
+   "Name": "Morgan Stanley",
+   "Ticker": "-",
+   "Identifier": "61762V606",
+   "Weight": "0.37",
+   "Market Value": "",
+   "Shares Held": "61760",
+   "Asset Category": "Financial Services",
+   "CUSIP": "61762V606",
+   "SEDOL": "BYYYY81",
+   "Maturity": "2200-12-31",
+   "Coupon": "5.85"
+  },
+  {
    "Name": "Morgan Stanley",
    "Ticker": "-",
    "Identifier": "61763E207",
@@ -1225,19 +1238,6 @@
    "SEDOL": "BH5QGM5",
    "Maturity": "2200-12-31",
    "Coupon": "6.875"
-  },
-  {
-   "Name": "Energy Transfer LP 8% 05/15/2054",
-   "Ticker": "-",
-   "Identifier": "29273VAX8",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "1225000",
-   "Asset Category": "Energy",
-   "CUSIP": "29273VAX8",
-   "SEDOL": "BRF20T8",
-   "Maturity": "2054-05-15",
-   "Coupon": "8"
   },
   {
    "Name": "Goldman Sachs Group Inc/The",
@@ -1357,19 +1357,6 @@
    "Coupon": "8.25"
   },
   {
-   "Name": "Eversource Energy 6.1% 08/15/2056",
-   "Ticker": "-",
-   "Identifier": "30040WBC1",
-   "Weight": "0.33",
-   "Market Value": "",
-   "Shares Held": "1150000",
-   "Asset Category": "Utility",
-   "CUSIP": "30040WBC1",
-   "SEDOL": "BWFB6G9",
-   "Maturity": "2056-08-15",
-   "Coupon": "6.1"
-  },
-  {
    "Name": "Algonquin Power & Utilities Corp 4.75% 01/18/2082",
    "Ticker": "-",
    "Identifier": "015857AH8",
@@ -1459,6 +1446,19 @@
    "SEDOL": "BWH8VL8",
    "Maturity": "2077-01-15",
    "Coupon": "6"
+  },
+  {
+   "Name": "Eversource Energy 6.1% 08/15/2056",
+   "Ticker": "-",
+   "Identifier": "30040WBC1",
+   "Weight": "0.32",
+   "Market Value": "",
+   "Shares Held": "1150000",
+   "Asset Category": "Utility",
+   "CUSIP": "30040WBC1",
+   "SEDOL": "BWFB6G9",
+   "Maturity": "2056-08-15",
+   "Coupon": "6.1"
   },
   {
    "Name": "Rogers Communications Inc 6.875% 07/31/2056",
@@ -1682,6 +1682,19 @@
    "Coupon": "6.625"
   },
   {
+   "Name": "US Bancorp",
+   "Ticker": "-",
+   "Identifier": "902973155",
+   "Weight": "0.3",
+   "Market Value": "",
+   "Shares Held": "60760",
+   "Asset Category": "Banking",
+   "CUSIP": "902973155",
+   "SEDOL": "B125QN4",
+   "Maturity": "2200-12-31",
+   "Coupon": "0"
+  },
+  {
    "Name": "Allstate Corp/The",
    "Ticker": "-",
    "Identifier": "020002788",
@@ -1706,19 +1719,6 @@
    "SEDOL": "C0BD073",
    "Maturity": "2056-12-15",
    "Coupon": "6.75"
-  },
-  {
-   "Name": "US Bancorp",
-   "Ticker": "-",
-   "Identifier": "902973155",
-   "Weight": "0.29",
-   "Market Value": "",
-   "Shares Held": "60760",
-   "Asset Category": "Banking",
-   "CUSIP": "902973155",
-   "SEDOL": "B125QN4",
-   "Maturity": "2200-12-31",
-   "Coupon": "0"
   },
   {
    "Name": "Energy Transfer LP 6.55% 01/15/2057",
@@ -3255,17 +3255,17 @@
    "Coupon": "7.316"
   },
   {
-   "Name": "Rithm Capital Corp",
+   "Name": "Nevada Power Co 6.25% 05/15/2055",
    "Ticker": "-",
-   "Identifier": "64828T508",
+   "Identifier": "641423CH9",
    "Weight": "0.14",
    "Market Value": "",
-   "Shares Held": "23350",
-   "Asset Category": "Real Estate",
-   "CUSIP": "64828T508",
-   "SEDOL": "BLCF612",
-   "Maturity": "2200-12-31",
-   "Coupon": "6.375"
+   "Shares Held": "475000",
+   "Asset Category": "Utility",
+   "CUSIP": "641423CH9",
+   "SEDOL": "BT9N5L8",
+   "Maturity": "2055-05-15",
+   "Coupon": "6.25"
   }
  ]
 }

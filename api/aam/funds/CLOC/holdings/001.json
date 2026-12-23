@@ -2,7 +2,7 @@
  "ticker": "CLOC",
  "page": 1,
  "pageSize": 250,
- "totalRows": 65,
+ "totalRows": 64,
  "headers": [
   "Name",
   "Ticker",
@@ -17,6 +17,19 @@
   "Coupon"
  ],
  "rows": [
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "2.7",
+   "Market Value": "",
+   "Shares Held": "1675976.32",
+   "Asset Category": "Cash & Other",
+   "CUSIP": "",
+   "SEDOL": "",
+   "Maturity": "",
+   "Coupon": ""
+  },
   {
    "Name": "Apidos Loan Fund 2024-1 Ltd 6.774% 10/25/2038",
    "Ticker": "-",
@@ -356,19 +369,6 @@
    "Coupon": "5.4344"
   },
   {
-   "Name": "HPS Loan Management 2025-26 Ltd 6.9344% 07/20/2038",
-   "Ticker": "-",
-   "Identifier": "44333QAJ7",
-   "Weight": "1.61",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "44333QAJ7",
-   "SEDOL": "",
-   "Maturity": "2038-07-20",
-   "Coupon": "6.9344"
-  },
-  {
    "Name": "Ivy Hill Middle Market Credit Fund XX Ltd 5.7662% 07/19/2037",
    "Ticker": "-",
    "Identifier": "46604CAL0",
@@ -486,6 +486,19 @@
    "Coupon": "7.3344"
   },
   {
+   "Name": "HPS Loan Management 2025-26 Ltd 6.9344% 07/20/2038",
+   "Ticker": "-",
+   "Identifier": "44333QAJ7",
+   "Weight": "1.6",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "44333QAJ7",
+   "SEDOL": "",
+   "Maturity": "2038-07-20",
+   "Coupon": "6.9344"
+  },
+  {
    "Name": "Bain Capital Credit CLO 2024-4 Ltd 7.168% 10/23/2037",
    "Ticker": "-",
    "Identifier": "05685VAJ1",
@@ -575,19 +588,6 @@
    "SEDOL": "",
    "Maturity": "2037-10-20",
    "Coupon": "6.9844"
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "1.51",
-   "Market Value": "",
-   "Shares Held": "940318.67",
-   "Asset Category": "Cash & Other",
-   "CUSIP": "",
-   "SEDOL": "",
-   "Maturity": "",
-   "Coupon": ""
   },
   {
    "Name": "Symphony CLO 40 Ltd 6.6889% 01/05/2038",
@@ -694,19 +694,6 @@
    "Coupon": "5.8162"
   },
   {
-   "Name": "Gallatin CLO XI 2024-1 Ltd 6.0344% 10/20/2037",
-   "Ticker": "-",
-   "Identifier": "36362HAE8",
-   "Weight": "1.17",
-   "Market Value": "",
-   "Shares Held": "725000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "36362HAE8",
-   "SEDOL": "",
-   "Maturity": "2037-10-20",
-   "Coupon": "6.0344"
-  },
-  {
    "Name": "Elevation CLO 2020-11 Ltd 6.0425% 10/15/2037",
    "Ticker": "-",
    "Identifier": "28621YAS4",
@@ -720,19 +707,6 @@
    "Coupon": "6.0425"
   },
   {
-   "Name": "Birch Grove CLO 10 Ltd 5.4559% 01/22/2038",
-   "Ticker": "-",
-   "Identifier": "09090JAA8",
-   "Weight": "0.81",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "09090JAA8",
-   "SEDOL": "BPG4JN6",
-   "Maturity": "2038-01-22",
-   "Coupon": "5.4559"
-  },
-  {
    "Name": "Voya CLO 2022-1 Ltd 5.8344% 04/20/2035",
    "Ticker": "-",
    "Identifier": "92918UAN1",
@@ -744,6 +718,19 @@
    "SEDOL": "",
    "Maturity": "2035-04-20",
    "Coupon": "5.8344"
+  },
+  {
+   "Name": "Birch Grove CLO 10 Ltd 5.4559% 01/22/2038",
+   "Ticker": "-",
+   "Identifier": "09090JAA8",
+   "Weight": "0.8",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "09090JAA8",
+   "SEDOL": "BPG4JN6",
+   "Maturity": "2038-01-22",
+   "Coupon": "5.4559"
   },
   {
    "Name": "Golub Capital Partners Private Credit Fund CLO 5.724% 10/26/2037",
