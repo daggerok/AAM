@@ -70,7 +70,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*
-- `dividendYield` - indicated yield (latest distribution × payments per year ÷ market price), not a published trailing yield
+- `dividendYield` - indicated yield (regular distributions of a year / last close), not a published trailing yield
 - `dividendYieldBasis` - code for the definition behind `dividendYield`, `null` exactly when `dividendYield` is null (table below)
 - `secYield` - published 30-day SEC yield (unsubsidized where separately published); `-` otherwise
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the split-adjusted, not dividend-adjusted daily `Close` column of the published history, with the last close as the price; `null` (never `0`) when the history is too short:
@@ -103,7 +103,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 
 | `dividendYieldBasis` | Meaning for AAM |
 | --- | --- |
-| `indicated` | Updater estimate: latest distribution × inferred payments per year ÷ market price (every AAM yield today, also yields retained from a previous run) |
+| `indicated` | Updater estimate: regular distributions of a year / last close (every AAM yield today, also yields retained from a previous run) |
 | `official-other` | A yield published by the provider with an unclear definition (supported by the code path, AAM publishes none today) |
 | `null` | No yield available |
 

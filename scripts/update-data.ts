@@ -3623,6 +3623,88 @@ export function dividendQueueOrder(tickers: string[], refreshed: Record<string, 
   return order;
 }
 
+/**
+ * The indicated yield in % (review B-20, 2026-12-24): the yearly regular payments per share (`dividendRate`) / the last close, both
+ * from the same split adjusted Yahoo history, so one special or old payment is never multiplied by a frequency. A yearly payer
+ * whose newest payment is not in that history yet: the brand's own latest payment, as paid. Null without a close, without a
+ * payment in the 12 months before `feedDay` (the newest bar of the feed) or when the fund's own last bar is older than that
+ */
+export function dividendIndicatedYield(row: Record<string, unknown>, feedDay: string): number | null {
+  const metrics = (row.metrics && typeof row.metrics === 'object' ? row.metrics : {}) as Record<string, unknown>;
+  const close = metrics.range52wClose, asOf = calendarIso(metrics.range52wAsOf);
+  if (typeof close !== 'number' || !Number.isFinite(close) || close <= 0 || !calendarIso(feedDay)) return null;
+  const from = dividendMinusMonths(feedDay, 12);
+  if (asOf && asOf <= from) return null;
+  let rate = typeof metrics.dividendRate === 'number' && metrics.dividendRate > 0 ? metrics.dividendRate : null;
+  const own = row.distributions && typeof row.distributions === 'object' ? row.distributions as Record<string, unknown> : null;
+  if (rate === null && own && /^(annual|yearly)/i.test(String(own.frequency || ''))) {
+    const date = calendarIso(own.exDate), amount = Number(String(own.dividend === null || own.dividend === undefined ? '' : own.dividend).replace(/[$,\s]/g, ''));
+    if (date && date > from && Number.isFinite(amount) && amount > 0) rate = amount;
+  }
+  return rate === null ? null : dividendRoundTo((rate / close) * 100, 2);
+}
+
+/** What stands behind an indicated yield; it starts with "indicated", which the brands map to the code of the basis */
+export function dividendIndicatedKind(value: number | null): string {
+  return value === null ? 'indicated yield not computable: no regular distribution in the last 12 months of the price history'
+    : 'indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)';
+}
+
+/**
+ * Puts the indicated yield into one published object (an index row, its `metrics`, a meta.json or its `yields`): the figure under
+ * each name the brands use, its text, code and kind. Only a number is replaced. `official`: the fund has an official yield, so
+ * only the separate indicated figure (ProShares, VanEck, SPDR) changes
+ */
+export function dividendSetIndicated(target: unknown, value: number | null, official: boolean): void {
+  if (!target || typeof target !== 'object') return;
+  const item = target as Record<string, unknown>;
+  const before = item.dividendYield, effective = item.effectiveYield;
+  const names = official ? ['indicatedYield', 'indicatedDividendYield'] : ['indicatedYield', 'indicatedDividendYield', 'dividendYield', 'effectiveYield'];
+  // SP-Funds and WisdomTree publish the same figure as distributionRate
+  if (!official && typeof before === 'number' && item.distributionRate === before) item.distributionRate = value;
+  for (let i = 0; i < names.length; i += 1) {
+    if (typeof item[names[i]] !== 'number') continue;
+    item[names[i]] = value;
+    if (`${names[i]}Text` in item) item[`${names[i]}Text`] = value === null ? '—' : `${value.toFixed(2)}%`;
+  }
+  if (official) return;
+  if (typeof before === 'number') {
+    if (typeof item.dividendYieldKind === 'string') item.dividendYieldKind = dividendIndicatedKind(value);
+    if (typeof item.dividendYieldBasisText === 'string') item.dividendYieldBasisText = dividendIndicatedKind(value);
+  }
+  if (typeof effective === 'number' && typeof item.effectiveYieldBasis === 'string') item.effectiveYieldBasis = dividendIndicatedKind(value);
+  if (value !== null) return;
+  const codes = ['dividendYieldBasis', 'dividendYieldSource', 'effectiveYieldBasisCode'];
+  for (let i = 0; i < codes.length; i += 1) if (item[codes[i]] === 'indicated') item[codes[i]] = null;
+  const flags = ['dividendYieldComputed', 'effectiveYieldComputed'];
+  for (let i = 0; i < flags.length; i += 1) if (item[flags[i]] === true) item[flags[i]] = false;
+}
+
+/**
+ * The same figure in the fund's published meta.json (`dataFile` under `feedRoot`), which the fund loop wrote before the rate was
+ * known. The file keeps its indent and is written only when its text changes; a missing or broken file is left alone
+ */
+export async function dividendWriteIndicated(feedRoot: URL | string, dataFile: string, value: number | null, official: boolean): Promise<boolean> {
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const root = feedRoot instanceof URL ? new URL(feedRoot.href.replace(/\/?$/, '/')) : new URL(pathToFileURL(String(feedRoot).replace(/\/?$/, '/')).href);
+  const file = new URL(dataFile, root);
+  const text = await fs.readFile(file, 'utf8').catch(() => '');
+  let meta: Record<string, unknown> | null = null;
+  try { meta = text ? JSON.parse(text) : null; } catch (_) { meta = null; }
+  if (!meta || typeof meta !== 'object' || Array.isArray(meta)) return false;
+  dividendSetIndicated(meta, value, official);
+  dividendSetIndicated(meta.yields, value, official);
+  dividendSetIndicated(meta.metrics, value, official);
+  const indent = /^\{\r?\n( +)/.exec(text);
+  const next = JSON.stringify(meta, null, indent ? indent[1].length : 0) + (text.slice(-1) === '\n' ? '\n' : '');
+  if (next === text) return false;
+  const temporary = new URL(`${file.href}.tmp-${process.pid}`);
+  await fs.writeFile(temporary, next);
+  await fs.rename(temporary, file);
+  return true;
+}
+
 export type DividendsOptions = {
   /** Tap mode: `dividendsTap(...).seen` of the swing request */
   charts?: Record<string, DividendsChart | null>;
@@ -3651,6 +3733,7 @@ export type DividendsOptions = {
  * - Own-request mode (`fetchChart`): one swingChartUrl request per fund of `tickers`, oldest refresh first (dividendQueueOrder over
  *   the published ranges.json and candles.json of `feedRoot`), until the soft deadline (`deadlineAt`, at least dividendMinBudgetMs());
  *   funds left unread keep their published keys and are named in one `[ dividend  ]` budget line through `log`
+ * - A fund whose dividendYieldBasis is `indicated` gets dividendIndicatedYield in the row and in its meta.json
  * - A failed source never changes a published fund (`previous`, else the row's own keys); a row without `dataFile` gets
  *   dividendsEmpty(); a row without a `metrics` object is left as it is
  */
@@ -3726,6 +3809,12 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
     }
   }
   const out: T[] = [];
+  let feedDay = '';
+  for (let i = 0; i < rows.length; i += 1) {
+    const bars = rows[i] && typeof rows[i] === 'object' ? rows[i].metrics as Record<string, unknown> | null : null;
+    const day = bars && typeof bars === 'object' ? calendarIso(bars.range52wAsOf) : null;
+    if (day && day > feedDay) feedDay = day;
+  }
   for (let i = 0; i < rows.length; i += 1) {
     const row = rows[i];
     if (!row || typeof row !== 'object' || !row.metrics || typeof row.metrics !== 'object') { out.push(list[i]); continue; }
@@ -3736,7 +3825,15 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
     for (let k = 0; k < oldKeys.length; k += 1) if (tail.indexOf(oldKeys[k]) < 0 && keys.indexOf(oldKeys[k]) < 0) metrics[oldKeys[k]] = old[oldKeys[k]];
     for (let k = 0; k < keys.length; k += 1) metrics[keys[k]] = values[keys[k]];
     for (let k = 0; k < tail.length; k += 1) if (tail[k] in old) metrics[tail[k]] = old[tail[k]];
-    out.push({ ...row, metrics } as unknown as T);
+    const done: Record<string, unknown> = { ...row, metrics };
+    if (hasData(row)) {
+      const official = metrics.dividendYieldBasis !== 'indicated';
+      const indicated = dividendIndicatedYield(done, feedDay);
+      dividendSetIndicated(metrics, indicated, official);
+      dividendSetIndicated(done, indicated, official);
+      await dividendWriteIndicated(feedRoot, String(row.dataFile), indicated, official);
+    }
+    out.push(done as unknown as T);
   }
   return out;
 }
