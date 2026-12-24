@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:35:10.379Z",
+ "generatedAt": "2026-12-24T07:02:11.897Z",
  "ticker": "CLOC",
  "name": "AAM Crescent CLO ETF",
  "category": "Fixed Income",
@@ -61,9 +61,9 @@
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 6.25,
-  "dividendYieldText": "6.25%",
-  "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
+  "dividendYield": 6.32,
+  "dividendYieldText": "6.32%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": 6.02,
   "secYieldText": "6.02%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
@@ -293,8 +293,8 @@
   ],
   "pageSize": 250,
   "totalRows": 64,
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
+  "asOfDate": "2026-12-24",
+  "asOf": "Dec 24 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

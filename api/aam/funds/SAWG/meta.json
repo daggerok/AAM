@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:35:10.379Z",
+ "generatedAt": "2026-12-24T07:02:11.897Z",
  "ticker": "SAWG",
  "name": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
  "category": "Equity",
@@ -63,7 +63,7 @@
  "yields": {
   "dividendYield": 0.25,
   "dividendYieldText": "0.25%",
-  "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": 0.37,
   "secYieldText": "0.37%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
@@ -150,8 +150,8 @@
   ],
   "pageSize": 250,
   "totalRows": 44,
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
+  "asOfDate": "2026-12-24",
+  "asOf": "Dec 24 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
