@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:02:11.897Z",
+ "generatedAt": "2026-12-24T19:30:03.631Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
   "inception": "2026-10-05",
-  "secYield": 1.1,
-  "nav": 27.23,
-  "asOfDate": "2026-12-22"
+  "secYield": 1.09,
+  "nav": 27.36,
+  "asOfDate": "2026-12-23"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
@@ -41,40 +41,40 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$27.23",
-  "value": 27.23,
-  "asOfDate": "Dec 22 2026"
+  "display": "$27.36",
+  "value": 27.36,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$27.24",
-  "value": 27.24,
-  "asOfDate": "Dec 22 2026"
+  "display": "$27.37",
+  "value": 27.37,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "0.04%",
   "value": 0.04
  },
  "aum": {
-  "display": "$55.01 M",
-  "value": 55005206,
-  "asOfDate": "Dec 22 2026",
+  "display": "$56.08 M",
+  "value": 56083695,
+  "asOfDate": "Dec 23 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": null,
   "dividendYieldText": "—",
   "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
-  "secYield": 1.1,
-  "secYieldText": "1.10%",
+  "secYield": 1.09,
+  "secYieldText": "1.09%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 1.1,
-  "unsubsidizedSecYield": 1.1
+  "subsidizedSecYield": 1.09,
+  "unsubsidizedSecYield": 1.09
  },
  "officialReturns": null,
  "returns": {
   "monthEnd": {
-   "asOfDate": "Dec 23 2026",
-   "mo1": 8.83,
+   "asOfDate": "Dec 24 2026",
+   "mo1": 7.78,
    "qtd": null,
    "ytd": null,
    "yr1": null,
@@ -85,7 +85,7 @@
   },
   "quarterEnd": null,
   "derivedFrom": "derived from Yahoo adjusted market-price closes (estimate), not official NAV returns",
-  "performanceAsOf": "2026-12-23"
+  "performanceAsOf": "2026-12-24"
  },
  "distributions": {
   "frequency": "Annually",
@@ -116,8 +116,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 56,
-  "asOf": "Dec 23 2026",
+  "totalRows": 57,
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

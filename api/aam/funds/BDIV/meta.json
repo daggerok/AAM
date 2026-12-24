@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:02:11.897Z",
+ "generatedAt": "2026-12-24T19:30:03.631Z",
  "ticker": "BDIV",
  "name": "AAM Brentview Dividend Growth ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/BDIV",
   "inception": "2024-07-30",
-  "secYield": 1.23,
-  "nav": 24.64,
-  "asOfDate": "2026-12-22"
+  "secYield": 1.22,
+  "nav": 24.79,
+  "asOfDate": "2026-12-23"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/BDIV",
@@ -41,34 +41,34 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$24.64",
-  "value": 24.64,
-  "asOfDate": "Dec 22 2026"
+  "display": "$24.79",
+  "value": 24.79,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$24.65",
-  "value": 24.65,
-  "asOfDate": "Dec 22 2026"
+  "display": "$24.79",
+  "value": 24.79,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04
+  "display": "0.00%",
+  "value": 0
  },
  "aum": {
-  "display": "$7.14 M",
-  "value": 7144846,
-  "asOfDate": "Dec 22 2026",
+  "display": "$7.19 M",
+  "value": 7189448,
+  "asOfDate": "Dec 23 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 1.04,
   "dividendYieldText": "1.04%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 1.23,
-  "secYieldText": "1.23%",
+  "secYield": 1.22,
+  "secYieldText": "1.22%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 1.23,
-  "unsubsidizedSecYield": 1.23
+  "subsidizedSecYield": 1.22,
+  "unsubsidizedSecYield": 1.22
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -498,8 +498,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 602,
-  "asOf": "Dec 23 2026",
+  "totalRows": 603,
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

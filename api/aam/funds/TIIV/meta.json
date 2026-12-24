@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:02:11.897Z",
+ "generatedAt": "2026-12-24T19:30:03.631Z",
  "ticker": "TIIV",
  "name": "AAM Todd International Intrinsic Value ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
   "inception": "2025-07-24",
-  "secYield": 2.5,
-  "nav": 28.19,
-  "asOfDate": "2026-12-22"
+  "secYield": 2.58,
+  "nav": 28.41,
+  "asOfDate": "2026-12-23"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
@@ -41,34 +41,34 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$28.19",
-  "value": 28.19,
-  "asOfDate": "Dec 22 2026"
+  "display": "$28.41",
+  "value": 28.41,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$28.23",
-  "value": 28.23,
-  "asOfDate": "Dec 22 2026"
+  "display": "$28.46",
+  "value": 28.46,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
-  "display": "0.14%",
-  "value": 0.14
+  "display": "0.18%",
+  "value": 0.18
  },
  "aum": {
-  "display": "$31.12 M",
-  "value": 31123453.63,
-  "asOfDate": "Dec 22 2026",
+  "display": "$31.37 M",
+  "value": 31373766.24,
+  "asOfDate": "Dec 23 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 3.1,
-  "dividendYieldText": "3.10%",
+  "dividendYield": 3.08,
+  "dividendYieldText": "3.08%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 2.5,
-  "secYieldText": "2.50%",
+  "secYield": 2.58,
+  "secYieldText": "2.58%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 2.5,
-  "unsubsidizedSecYield": 2.5
+  "subsidizedSecYield": 2.58,
+  "unsubsidizedSecYield": 2.58
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -160,8 +160,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 357,
-  "asOf": "Dec 23 2026",
+  "totalRows": 358,
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

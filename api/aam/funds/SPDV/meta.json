@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:02:11.897Z",
+ "generatedAt": "2026-12-24T19:30:03.631Z",
  "ticker": "SPDV",
  "name": "AAM S&P 500 High Dividend Value ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SPDV",
   "inception": "2017-11-28",
-  "secYield": 3.53,
-  "nav": 39.98,
-  "asOfDate": "2026-12-22"
+  "secYield": 3.52,
+  "nav": 40.12,
+  "asOfDate": "2026-12-23"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SPDV",
@@ -41,34 +41,34 @@
   "net": 0.29
  },
  "nav": {
-  "display": "$39.98",
-  "value": 39.98,
-  "asOfDate": "Dec 22 2026"
+  "display": "$40.12",
+  "value": 40.12,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$40.01",
-  "value": 40.01,
-  "asOfDate": "Dec 22 2026"
+  "display": "$40.11",
+  "value": 40.11,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
-  "display": "0.08%",
-  "value": 0.08
+  "display": "-0.02%",
+  "value": -0.02
  },
  "aum": {
-  "display": "$105.96 M",
-  "value": 105956540,
-  "asOfDate": "Dec 22 2026",
+  "display": "$107.33 M",
+  "value": 107332502.5,
+  "asOfDate": "Dec 23 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 3.36,
-  "dividendYieldText": "3.36%",
+  "dividendYield": 3.32,
+  "dividendYieldText": "3.32%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 3.53,
-  "secYieldText": "3.53%",
+  "secYield": 3.52,
+  "secYieldText": "3.52%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 3.53,
-  "unsubsidizedSecYield": 3.53
+  "subsidizedSecYield": 3.52,
+  "unsubsidizedSecYield": 3.52
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -1540,8 +1540,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2279,
-  "asOf": "Dec 23 2026",
+  "totalRows": 2280,
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

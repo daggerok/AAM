@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:02:11.897Z",
+ "generatedAt": "2026-12-24T19:30:03.631Z",
  "ticker": "TRFM",
  "name": "AAM Transformers ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/TRFM",
   "inception": "2022-07-11",
   "secYield": 0.18,
-  "nav": 53.09,
-  "asOfDate": "2026-12-22"
+  "nav": 53.58,
+  "asOfDate": "2026-12-23"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TRFM",
@@ -41,23 +41,23 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$53.09",
-  "value": 53.09,
-  "asOfDate": "Dec 22 2026"
+  "display": "$53.58",
+  "value": 53.58,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$53.08",
-  "value": 53.08,
-  "asOfDate": "Dec 22 2026"
+  "display": "$53.54",
+  "value": 53.54,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
-  "display": "-0.02%",
-  "value": -0.02
+  "display": "-0.07%",
+  "value": -0.07
  },
  "aum": {
-  "display": "$290.69 M",
-  "value": 290686365,
-  "asOfDate": "Dec 22 2026",
+  "display": "$293.34 M",
+  "value": 293336265,
+  "asOfDate": "Dec 23 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -175,8 +175,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1119,
-  "asOf": "Dec 23 2026",
+  "totalRows": 1120,
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
