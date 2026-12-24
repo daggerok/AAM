@@ -18,6 +18,19 @@
  ],
  "rows": [
   {
+   "Name": "SMC Corp",
+   "Ticker": "SMCAY",
+   "Identifier": "BKKNKD1",
+   "Weight": "0.15",
+   "Market Value": "",
+   "Shares Held": "21184",
+   "Asset Category": "Industrials",
+   "CUSIP": "",
+   "SEDOL": "BKKNKD1",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "TransAlta Corp",
    "Ticker": "TAC",
    "Identifier": "2786096",
@@ -57,19 +70,6 @@
    "Coupon": ""
   },
   {
-   "Name": "Applied Digital Corp",
-   "Ticker": "APLD",
-   "Identifier": "BMCNFN8",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "39401",
-   "Asset Category": "Information Technology",
-   "CUSIP": "",
-   "SEDOL": "BMCNFN8",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
    "Name": "Axia Energia SA",
    "Ticker": "AXIAY",
    "Identifier": "2186812",
@@ -79,19 +79,6 @@
    "Asset Category": "Utilities",
    "CUSIP": "",
    "SEDOL": "2186812",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Bending Spoons SpA",
-   "Ticker": "BSP",
-   "Identifier": "BXRSMJ0",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "9678",
-   "Asset Category": "Information Technology",
-   "CUSIP": "",
-   "SEDOL": "BXRSMJ0",
    "Maturity": "",
    "Coupon": ""
   },
@@ -222,6 +209,19 @@
    "Asset Category": "Industrials",
    "CUSIP": "",
    "SEDOL": "BMD2L36",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
+   "Name": "Furukawa Electric Co Ltd",
+   "Ticker": "FUWAY",
+   "Identifier": "2356507",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "62723",
+   "Asset Category": "Industrials",
+   "CUSIP": "",
+   "SEDOL": "2356507",
    "Maturity": "",
    "Coupon": ""
   },
@@ -408,6 +408,19 @@
    "Coupon": ""
   },
   {
+   "Name": "Bending Spoons SpA",
+   "Ticker": "BSP",
+   "Identifier": "BXRSMJ0",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "9678",
+   "Asset Category": "Information Technology",
+   "CUSIP": "",
+   "SEDOL": "BXRSMJ0",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "DiDi Global Inc",
    "Ticker": "DIDIY",
    "Identifier": "BMBR6F0",
@@ -456,19 +469,6 @@
    "Asset Category": "Industrials",
    "CUSIP": "",
    "SEDOL": "BPNYWJ6",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "Furukawa Electric Co Ltd",
-   "Ticker": "FUWAY",
-   "Identifier": "2356507",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "62723",
-   "Asset Category": "Industrials",
-   "CUSIP": "",
-   "SEDOL": "2356507",
    "Maturity": "",
    "Coupon": ""
   },
@@ -725,7 +725,7 @@
    "Identifier": "",
    "Weight": "0.04",
    "Market Value": "",
-   "Shares Held": "118521.31",
+   "Shares Held": "104307.07",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",

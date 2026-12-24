@@ -21,9 +21,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "2.7",
+   "Weight": "2.71",
    "Market Value": "",
-   "Shares Held": "1675976.32",
+   "Shares Held": "1686002.78",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -44,19 +44,6 @@
    "Coupon": "6.774"
   },
   {
-   "Name": "Birch Grove CLO 16 Ltd 5.268% 04/23/2039",
-   "Ticker": "-",
-   "Identifier": "090971AA0",
-   "Weight": "2.42",
-   "Market Value": "",
-   "Shares Held": "1500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "090971AA0",
-   "SEDOL": "",
-   "Maturity": "2039-04-23",
-   "Coupon": "5.268"
-  },
-  {
    "Name": "CTM CLO 2025-1 Ltd 5.5425% 07/15/2038",
    "Ticker": "-",
    "Identifier": "12719PAA9",
@@ -70,6 +57,19 @@
    "Coupon": "5.5425"
   },
   {
+   "Name": "Birch Grove CLO 16 Ltd 5.268% 04/23/2039",
+   "Ticker": "-",
+   "Identifier": "090971AA0",
+   "Weight": "2.41",
+   "Market Value": "",
+   "Shares Held": "1500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "090971AA0",
+   "SEDOL": "",
+   "Maturity": "2039-04-23",
+   "Coupon": "5.268"
+  },
+  {
    "Name": "Cerberus Loan Funding 50 LLC 6.6425% 07/15/2037",
    "Ticker": "-",
    "Identifier": "15673UAE7",
@@ -81,6 +81,19 @@
    "SEDOL": "",
    "Maturity": "2037-07-15",
    "Coupon": "6.6425"
+  },
+  {
+   "Name": "Golub Capital Partners CLO 59M Ltd 5.6844% 04/20/2037",
+   "Ticker": "-",
+   "Identifier": "381936AC7",
+   "Weight": "2.41",
+   "Market Value": "",
+   "Shares Held": "1500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "381936AC7",
+   "SEDOL": "",
+   "Maturity": "2037-04-20",
+   "Coupon": "5.6844"
   },
   {
    "Name": "Magnetite Xli Ltd 6.674% 01/25/2038",
@@ -107,19 +120,6 @@
    "SEDOL": "",
    "Maturity": "2038-04-20",
    "Coupon": "5.7844"
-  },
-  {
-   "Name": "Golub Capital Partners CLO 59M Ltd 5.6844% 04/20/2037",
-   "Ticker": "-",
-   "Identifier": "381936AC7",
-   "Weight": "2.4",
-   "Market Value": "",
-   "Shares Held": "1500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "381936AC7",
-   "SEDOL": "",
-   "Maturity": "2037-04-20",
-   "Coupon": "5.6844"
   },
   {
    "Name": "Palmer Square CLO 2021-3 Ltd 6.8425% 10/15/2038",
