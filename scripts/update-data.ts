@@ -165,6 +165,11 @@ const OUTPUT_GROUP_KEYS: Record<string, string> = Object.fromEntries(Object.entr
   history: 'history Historical historyCount',
   returns: 'returns officialReturns officialMarketPriceReturns performance Performance metrics',
 }).flatMap(([group, keys]) => keys.split(' ').map((key) => [key, group])));
+/** The yield figures the dividend pass writes into meta.json after the fund line is printed (dividends block,
+ *  dividendSetIndicated): until then the file holds the fund loop's own interim figure, so they are not compared. The plain
+ *  dividendYield family only when the published one is the updater's indicated yield, an official yield counts */
+const OUTPUT_DIVIDEND_FIGURE = /^indicated(Dividend)?Yield(Text)?$/;
+const OUTPUT_DIVIDEND_FIGURE_ALL = /^(indicatedYield|indicatedDividendYield|dividendYield|effectiveYield)(Text|Basis|BasisText|Kind)?$|^(distributionRate|dividendYieldSource|effectiveYieldBasisCode|dividendYieldComputed|effectiveYieldComputed)$/;
 /** Which field groups of one fund differ, as `price,holdings(3)`: the number counts the holdings or history rows that are new
  *  or changed (or gone, when more). Empty for a fund that was not published before. Clock stamps never count */
 function outputChanged(before: OutputFund, after: OutputFund): string {
@@ -178,8 +183,12 @@ function outputChanged(before: OutputFund, after: OutputFund): string {
   const compare = (a: any, b: any, found: (key: string) => void): void => {
     Object.keys({ ...a, ...b }).forEach((key) => { if (outputContentKey(a?.[key]) !== outputContentKey(b?.[key])) found(key); });
   };
-  compare(before.meta, after.meta, (key) => {
-    if (key === 'worksheets') compare(before.meta.worksheets, after.meta?.worksheets, mark);
+  const computed = [before.meta, before.meta.yields, before.meta.metrics].some((part) => part?.dividendYieldBasis === 'indicated');
+  const skip = computed ? OUTPUT_DIVIDEND_FIGURE_ALL : OUTPUT_DIVIDEND_FIGURE;
+  const clean = (meta: any): any => JSON.parse(JSON.stringify(meta ?? {}, (key, value) => (skip.test(key) ? undefined : value)));
+  const published = clean(before.meta), fresh = clean(after.meta);
+  compare(published, fresh, (key) => {
+    if (key === 'worksheets') compare(published.worksheets, fresh.worksheets, mark);
     else if (key !== 'generatedAt' && key !== 'catalogReadAt') mark(key);
   });
   const old: Record<string, string[]> = {};
