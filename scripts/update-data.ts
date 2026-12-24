@@ -1439,7 +1439,7 @@ async function processFund(fund:CatalogFund,config:UpdaterConfig,oldIndex:JsonRe
     holdings:{...holdingsManifest,asOfDate:holdings.asOfDate,asOf:holdings.asOfDate?formatEdgarDate(holdings.asOfDate):'—',source:holdings.source,status:holdings.status},
     history:{...historyManifest,asOf:days.length?formatEdgarDate(days.at(-1)!.date):old.history?.asOf??'—',source:historySource,status:history.length?'available':'unavailable'},
   };
-  await writeIfChanged(new URL('meta.json',dir),meta);
+  await writeIfChanged(new URL('meta.json',dir),await dividendHeldMeta(new URL('meta.json',dir), meta));
   await pruneStalePages(dir,'holdings',holdingsManifest);await pruneStalePages(dir,'history',historyManifest);
   const row={ticker:fund.ticker,name:meta.name,category:fund.category,fundPage:fund.fundPage,dataFile:`./funds/${fund.ticker}/meta.json`,cusip:meta.identifiers.cusip,isin:meta.identifiers.isin,
     ter:meta.expenseRatio.display,terValue:ter,terGross:percent(terGross),terGrossValue:terGross,nav:meta.nav.display,navValue:nav,aum:meta.aum.display,aumValue:assets,asOfDate:meta.nav.asOfDate,inceptionDate:inception?formatEdgarDate(inception):'—',exchange:meta.inception.exchange,
@@ -3680,9 +3680,67 @@ export function dividendSetIndicated(target: unknown, value: number | null, offi
   for (let i = 0; i < flags.length; i += 1) if (item[flags[i]] === true) item[flags[i]] = false;
 }
 
+/** Fresh meta.json objects that dividendHeldMeta kept back from the fund loop's write, by file URL; dividendWriteIndicated uses them up */
+const dividendHeld: Record<string, Record<string, unknown>> = {};
+
+/** Sorted JSON of a meta.json without its time stamps: equal texts mean the same published content */
+function dividendMetaText(value: unknown): string {
+  return JSON.stringify(value, (key, item) => {
+    if (key === 'generatedAt' || key === 'catalogReadAt' || key === 'savedAt') return undefined;
+    if (!item || typeof item !== 'object' || Array.isArray(item)) return item;
+    const sorted: Record<string, unknown> = {}, names = Object.keys(item).sort();
+    for (let i = 0; i < names.length; i += 1) sorted[names[i]] = (item as Record<string, unknown>)[names[i]];
+    return sorted;
+  });
+}
+
+/** The indicated figure in every part of a meta.json that can carry it */
+function dividendSetMeta(meta: Record<string, unknown>, value: number | null, official: boolean): void {
+  dividendSetIndicated(meta, value, official);
+  dividendSetIndicated(meta.yields, value, official);
+  dividendSetIndicated(meta.metrics, value, official);
+}
+
+/**
+ * Wraps the meta in the fund loop's write: `writeIfChanged(file, await dividendHeldMeta(file, meta))`. The loop knows only its own
+ * indicated figure, withDividends puts the final one in later; without this every run would write the file twice and give an
+ * unchanged fund a new time stamp. When the published file differs from `meta` in that figure alone, the published content is
+ * returned (nothing to write) and `meta` waits for dividendWriteIndicated, which writes it if the final figure moved
+ */
+export async function dividendHeldMeta<T>(file: URL | string, meta: T): Promise<T> {
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const url = file instanceof URL ? file : pathToFileURL(file);
+  delete dividendHeld[url.href];
+  let published: Record<string, unknown> | null = null;
+  try { published = JSON.parse(await fs.readFile(url, 'utf8')); } catch (_) { published = null; }
+  if (!published || typeof published !== 'object' || Array.isArray(published)) return meta;
+  const text = dividendMetaText(published);
+  if (dividendMetaText(meta) === text) return meta;
+  const parts = [published.yields, published.metrics, published];
+  const names = ['indicatedYield', 'indicatedDividendYield', 'dividendYield', 'effectiveYield'];
+  for (let n = 0; n < names.length; n += 1) {
+    for (let i = 0; i < parts.length; i += 1) {
+      const part = parts[i] as Record<string, unknown> | null | undefined;
+      if (!part || typeof part !== 'object' || !(names[n] in part)) continue;
+      const value = part[names[n]];
+      if (value !== null && typeof value !== 'number') continue;
+      for (let k = 0; k < 2; k += 1) {
+        const settled = JSON.parse(JSON.stringify(meta)) as Record<string, unknown>;
+        dividendSetMeta(settled, value, k === 1);
+        if (dividendMetaText(settled) !== text) continue;
+        dividendHeld[url.href] = JSON.parse(JSON.stringify(meta)) as Record<string, unknown>;
+        return published as unknown as T;
+      }
+    }
+  }
+  return meta;
+}
+
 /**
  * The same figure in the fund's published meta.json (`dataFile` under `feedRoot`), which the fund loop wrote before the rate was
- * known. The file keeps its indent and is written only when its text changes; a missing or broken file is left alone
+ * known, or the meta that dividendHeldMeta kept back. The file keeps its indent and is written only when its content changes; a
+ * missing or broken file is left alone
  */
 export async function dividendWriteIndicated(feedRoot: URL | string, dataFile: string, value: number | null, official: boolean): Promise<boolean> {
   const fs = await import('node:fs/promises');
@@ -3693,9 +3751,12 @@ export async function dividendWriteIndicated(feedRoot: URL | string, dataFile: s
   let meta: Record<string, unknown> | null = null;
   try { meta = text ? JSON.parse(text) : null; } catch (_) { meta = null; }
   if (!meta || typeof meta !== 'object' || Array.isArray(meta)) return false;
-  dividendSetIndicated(meta, value, official);
-  dividendSetIndicated(meta.yields, value, official);
-  dividendSetIndicated(meta.metrics, value, official);
+  const held = dividendHeld[file.href];
+  delete dividendHeld[file.href];
+  const published = held ? dividendMetaText(meta) : '';
+  if (held) meta = held;
+  dividendSetMeta(meta, value, official);
+  if (held && dividendMetaText(meta) === published) return false;
   const indent = /^\{\r?\n( +)/.exec(text);
   const next = JSON.stringify(meta, null, indent ? indent[1].length : 0) + (text.slice(-1) === '\n' ? '\n' : '');
   if (next === text) return false;
