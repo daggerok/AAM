@@ -3831,10 +3831,11 @@ export function dividendQueueOrder(tickers: string[], refreshed: Record<string, 
 /**
  * The indicated yield in % (review B-20, 2026-12-24): the yearly regular payments per share (`dividendRate`) / the last close, both
  * from the same split adjusted Yahoo history, so one special or old payment is never multiplied by a frequency. A yearly payer
- * whose newest payment is not in that history yet: the brand's own latest payment, as paid. Null without a close, without a
- * payment in the 12 months before `feedDay` (the newest bar of the feed) or when the fund's own last bar is older than that
+ * whose newest payment is not in that history yet (no rate, or a `held` one of dividendHeldAsOf): the brand's own latest payment,
+ * as paid. Null without a close, without a payment in the 12 months before `feedDay` (the newest bar of the feed) or when the
+ * fund's own last bar is older than that
  */
-export function dividendIndicatedYield(row: Record<string, unknown>, feedDay: string): number | null {
+export function dividendIndicatedYield(row: Record<string, unknown>, feedDay: string, held?: boolean): number | null {
   const metrics = (row.metrics && typeof row.metrics === 'object' ? row.metrics : {}) as Record<string, unknown>;
   const close = metrics.range52wClose, asOf = calendarIso(metrics.range52wAsOf);
   if (typeof close !== 'number' || !Number.isFinite(close) || close <= 0 || !calendarIso(feedDay)) return null;
@@ -3842,7 +3843,7 @@ export function dividendIndicatedYield(row: Record<string, unknown>, feedDay: st
   if (asOf && asOf <= from) return null;
   let rate = typeof metrics.dividendRate === 'number' && metrics.dividendRate > 0 ? metrics.dividendRate : null;
   const own = row.distributions && typeof row.distributions === 'object' ? row.distributions as Record<string, unknown> : null;
-  if (rate === null && own && /^(annual|yearly)/i.test(String(own.frequency || ''))) {
+  if ((rate === null || held) && own &&/^(annual|yearly)/i.test(String(own.frequency || ''))) {
     const date = calendarIso(own.exDate), amount = Number(String(own.dividend === null || own.dividend === undefined ? '' : own.dividend).replace(/[$,\s]/g, ''));
     if (date && date > from && Number.isFinite(amount) && amount > 0) rate = amount;
   }
@@ -4034,6 +4035,8 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
   for (let i = 0; i < previous.length; i += 1) if (tickerOf(previous[i])) before[tickerOf(previous[i])] = previous[i];
   const published = (row: Record<string, unknown>): DividendRow => own(before[tickerOf(row)]) || own(row) || dividendsEmpty();
   const computed: Array<DividendRow | null> = rows.map(() => null);
+  const held: boolean[] = [];
+  const isHeld = (chart: DividendsChart): boolean => dividendHeldAsOf(chart.events, chart.asOf, chart.firstDay) !== chart.asOf;
   const report = (ticker: string, error: unknown): void => { if (opts.onError) opts.onError(ticker, error); };
   if (opts.charts && typeof opts.charts === 'object') {
     const charts = opts.charts;
@@ -4042,7 +4045,7 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
       const ticker = tickerOf(rows[i]);
       if (!Object.prototype.hasOwnProperty.call(charts, ticker)) continue;
       const chart = charts[ticker];
-      if (chart) computed[i] = dividendRow(chart);
+      if (chart) { computed[i] = dividendRow(chart); held[i] = isHeld(chart); }
       else report(ticker, new Error('Yahoo chart is not a complete daily history'));
     }
   } else if (opts.fetchChart) {
@@ -4066,6 +4069,7 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
           const chart = dividendsFromChart(await fetchChart(swingChartUrl(ticker), ticker));
           if (!chart) throw new Error('Yahoo chart is not a complete daily history');
           computed[index] = dividendRow(chart);
+          held[index] = isHeld(chart);
         } catch (error) {
           report(ticker, error);
         }
@@ -4101,7 +4105,7 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
     const done: Record<string, unknown> = { ...row, metrics };
     if (hasData(row)) {
       const official = metrics.dividendYieldBasis !== 'indicated';
-      const indicated = dividendIndicatedYield(done, feedDay);
+      const indicated = dividendIndicatedYield(done, feedDay, held[i]);
       dividendSetIndicated(metrics, indicated, official);
       dividendSetIndicated(done, indicated, official);
       await dividendWriteIndicated(feedRoot, String(row.dataFile), indicated, official);
