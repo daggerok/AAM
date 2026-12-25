@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T04:26:34.043Z",
- "catalogReadAt": "2026-12-25T04:26:34.043Z",
+ "generatedAt": "2026-12-25T19:17:49.795Z",
+ "catalogReadAt": "2026-12-25T19:17:49.795Z",
  "source": {
   "provider": "AAM ETFs",
   "site": "https://www.aamlive.com",
@@ -759,7 +759,7 @@
     "maxDrawdown3y": null,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -8.19,
+    "vsSpy1y": -8.18,
     "vsSpy3y": null,
     "vsSpy5y": null,
     "vsSpy10y": null,
