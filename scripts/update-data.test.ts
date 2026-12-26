@@ -1,6 +1,8 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { describe, test, expect, beforeEach, afterEach } from 'bun:test';
 import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -18,7 +20,7 @@ import {
 import type { Fetcher } from './update-data';
 
 const names = CONTROL_NAMES as readonly string[];
-const file = JSON.parse(await Bun.file(new URL('./update-data.config.json', import.meta.url)).text());
+const file = JSON.parse(readFileSync(new URL('./update-data.config.json', pathToFileURL(__filename).href), 'utf8'));
 
 // Clean, zone-pinned environment for every test: nothing the workflow exports (CONCURRENCY, TICKERS, ...) leaks in
 const savedEnv = { ...process.env };
@@ -45,7 +47,7 @@ const FUNDS = [
   { ticker: 'SPDV', name: 'AAM S&amp;P 500 High Dividend Value ETF', category: 'Equity', inception: '11/28/2017', secYield: '3.60%', nav: '$30.00' },
 ];
 function catalogHtml(funds = FUNDS): string {
-  const categories = [...new Set(funds.map(f => f.category))];
+  const categories = Array.from(new Set(funds.map(f => f.category)));
   return categories.map((category, i) => {
     const id = `ctl00_g${i}_GridGroupsControl_DataGridView_ctl00`;
     const body = funds.filter(f => f.category === category).map(f => cells(f.ticker, f.name, f.inception, ` ${f.secYield} `, f.nav, '<a href="x.pdf">pdf</a>')).join('');
@@ -346,7 +348,7 @@ describe('parsing 2', () => {
   test('holdings export: POST body from page state, XLS rows with weights and identifiers, deterministic', () => {
     const html = detailHtml('SPDV'), body = exportPostbackBody(html);
     expect(body.get('__VIEWSTATE')).toBe('sample-state'); expect(body.get('__EVENTTARGET')).toBe('ctl00$mainContentPlaceHolder$ResponsiveETFsDetailsControl$btnETFHoldingsExport');
-    expect([...body.keys()].sort()).toEqual(['__EVENTARGUMENT', '__EVENTTARGET', '__VIEWSTATE', '__VIEWSTATEGENERATOR']);
+    expect(Array.from(body.keys()).sort()).toEqual(['__EVENTARGUMENT', '__EVENTTARGET', '__VIEWSTATE', '__VIEWSTATEGENERATOR']);
     expect(() => exportPostbackBody(html.replaceAll('btnETFHoldingsExport', 'bad'))).toThrow(); expect(() => exportPostbackBody('<html>login</html>')).toThrow();
     const rows = parseHoldingsWorkbook(xlsBytes(HOLDINGS.SPDV));
     expect(rows.length).toBe(3); expect(rows.reduce((s, r) => s + Number(r.Weight), 0)).toBeCloseTo(100, 6);

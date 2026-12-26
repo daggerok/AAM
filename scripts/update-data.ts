@@ -1,12 +1,13 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 // AAM static feed. Shared console/SEC/chart/metrics shape: pinned JPMorgan;
 // deterministic writers and fund assembly shape: pinned Aberdeen.
 import { mkdir, readFile, writeFile, readdir, rm, rename, appendFile } from 'node:fs/promises';
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -98,11 +99,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -285,7 +286,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -304,7 +305,7 @@ export type SheetRow = Record<string, string>;
 export const AAM_SITE = 'https://www.aamlive.com';
 export const CATALOG_URL = `${AAM_SITE}/ETF`;
 export const AAM_CIK = '0001540305';
-const API_ROOT = new URL('../api/aam/', import.meta.url);
+const API_ROOT = new URL('../api/aam/', pathToFileURL(__filename).href);
 const YAHOO_CHART_URL = 'https://query1.finance.yahoo.com/v8/finance/chart';
 const SEC_FUND_TICKERS_URL = 'https://www.sec.gov/files/company_tickers_mf.json';
 const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json';
@@ -407,7 +408,7 @@ export const CONTROL_NAMES = [
   'TOTAL_RETURN_YTD', 'TOTAL_RETURN_1Y', 'TOTAL_RETURN_3Y', 'TOTAL_RETURN_5Y', 'TOTAL_RETURN_10Y', 'VERBOSE', 'USE_SYSTEM_CA',
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function parseRange(raw: string, label: string): Range | undefined {
   const text = raw.trim();
@@ -510,10 +511,10 @@ function parseControls(layers: Record<string, string>): UpdaterConfig {
     for (const p of RETURN_PERIODS) { const r = parseRange(e[`${prefix}_${p}`],`${prefix}_${p}`); if (r) result[p] = r; }
     return result;
   };
-  const tickers = [...new Set(e.TICKERS.split(/[\s,;]+/).filter(Boolean).map(t => {
+  const tickers = Array.from(new Set(e.TICKERS.split(/[\s,;]+/).filter(Boolean).map(t => {
     if (!/^[A-Za-z][A-Za-z0-9]{0,9}$/.test(t)) throw new Error(`TICKERS: invalid symbol ${t}`);
     return t.toUpperCase();
-  }))].sort();
+  }))).sort();
   bool('VERBOSE');
   if (!/^(auto|true|false)$/i.test(e.USE_SYSTEM_CA)) throw new Error('USE_SYSTEM_CA: expected auto, true or false');
   return {
@@ -575,21 +576,21 @@ function cleanText(raw: unknown): string {
 }
 function attributes(tag: string): Record<string,string> {
   const attrs: Record<string,string> = {};
-  for (const m of tag.matchAll(/([\w:-]+)\s*=\s*(["'])(.*?)\2/gs)) attrs[m[1].toLowerCase()] = decodeEntities(m[3]);
+  for (const m of Array.from(tag.matchAll(/([\w:-]+)\s*=\s*(["'])([\s\S]*?)\2/g))) attrs[m[1].toLowerCase()] = decodeEntities(m[3]);
   return attrs;
 }
 function tableRows(table: string): string[][] {
-  return [...table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(m => [...m[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(c => cleanText(c[1]))).filter(r => r.length > 1);
+  return Array.from(table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)).map(m => Array.from(m[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)).map(c => cleanText(c[1]))).filter(r => r.length > 1);
 }
 function tableBySuffix(html: string, suffix: string): string | null {
-  for (const m of html.matchAll(/<table\b[^>]*>[\s\S]*?<\/table>/gi)) {
+  for (const m of Array.from(html.matchAll(/<table\b[^>]*>[\s\S]*?<\/table>/gi))) {
     const id = attributes(m[0].slice(0,m[0].indexOf('>')+1)).id ?? '';
     if (id.endsWith(suffix)) return m[0];
   }
   return null;
 }
 function elementText(html: string, suffix: string): string {
-  for (const m of html.matchAll(/<(h[1-6]|span|p|div)\b([^>]*)>([\s\S]*?)<\/\1>/gi)) {
+  for (const m of Array.from(html.matchAll(/<(h[1-6]|span|p|div)\b([^>]*)>([\s\S]*?)<\/\1>/gi))) {
     if ((attributes(m[2]).id ?? '').endsWith(suffix)) return cleanText(m[3]);
   }
   // Match leaf elements even inside an outer div consumed by the scan above.
@@ -608,7 +609,7 @@ export type CatalogFund = {
 export function parseCatalog(html: string): CatalogFund[] {
   const funds = new Map<string,CatalogFund>(); let category = 'ETF';
   const token = /<div\b[^>]*class=["']section-title["'][^>]*>[\s\S]*?<\/div>|<table\b[^>]*>[\s\S]*?<\/table>/gi;
-  for (const m of html.matchAll(token)) {
+  for (const m of Array.from(html.matchAll(token))) {
     if (m[0].startsWith('<div')) { category = cleanText(m[0]); continue; }
     const id = attributes(m[0].slice(0,m[0].indexOf('>')+1)).id ?? '';
     if (!id.includes('GridGroupsControl') || !id.endsWith('DataGridView_ctl00')) continue;
@@ -622,7 +623,7 @@ export function parseCatalog(html: string): CatalogFund[] {
     }
   }
   if (!funds.size) throw new Error('AAM catalog: no fund rows; refusing empty catalog');
-  return [...funds.values()].sort((a,b)=>a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a,b)=>a.ticker.localeCompare(b.ticker));
 }
 
 export type OfficialReturnRow = {
@@ -680,7 +681,7 @@ export type Detail = {
 };
 export function parseDetail(html: string, expectedTicker: string): Detail {
   const facts=new Map<string,string>();
-  for (const m of html.matchAll(/<table\b[^>]*class=["']table-secondary[^"']*["'][^>]*>[\s\S]*?<\/table>/gi)) {
+  for (const m of Array.from(html.matchAll(/<table\b[^>]*class=["']table-secondary[^"']*["'][^>]*>[\s\S]*?<\/table>/gi))) {
     for(const r of tableRows(m[0])) if(r.length===2) facts.set(r[0].replace(/[\^*]/g,'').trim().toLowerCase(),r[1]);
   }
   const ticker=facts.get('ticker') ?? '';
@@ -709,11 +710,11 @@ export function parseDetail(html: string, expectedTicker: string): Detail {
 /** Only fresh harmless hidden state + the exact observed issuer export target. */
 export function exportPostbackBody(html: string): URLSearchParams {
   const body=new URLSearchParams();
-  for(const m of html.matchAll(/<input\b[^>]*>/gi)) {
+  for(const m of Array.from(html.matchAll(/<input\b[^>]*>/gi))) {
     const a=attributes(m[0]);
     if(a.type?.toLowerCase()==='hidden'&&/^__(VIEWSTATE(?:\d+|FIELDCOUNT|GENERATOR)?|EVENTVALIDATION)$/.test(a.name??''))body.set(a.name,a.value??'');
   }
-  const anchor=[...html.matchAll(/<a\b[^>]*>/gi)].find(m=>/btnETFHoldingsExport/.test(m[0]));
+  const anchor=Array.from(html.matchAll(/<a\b[^>]*>/gi)).find(m=>/btnETFHoldingsExport/.test(m[0]));
   const href=anchor?attributes(anchor[0]).href??'':'';
   const target=/__doPostBack\('([^']+)'\s*,\s*''\)/.exec(href)?.[1];
   if(!body.has('__VIEWSTATE')||target!=='ctl00$mainContentPlaceHolder$ResponsiveETFsDetailsControl$btnETFHoldingsExport')throw new Error('AAM Excel export: missing/unsupported fresh WebForms postback');
@@ -1279,7 +1280,7 @@ export function mergeHistory(previous:SheetRow[],fresh:ChartDay[]):SheetRow[] {
     if(prior&&priorAdj!==null&&row['Adj Close']!==prior['Adj Close']&&Math.abs(raw-priorAdj)<=0.005+ADJ_CLOSE_NOISE)row['Adj Close']=prior['Adj Close'];
     rows.set(day.date,row);
   }
-  return [...rows].sort(([a],[b])=>a.localeCompare(b)).map(([,r])=>r);
+  return Array.from(rows).sort(([a],[b])=>a.localeCompare(b)).map(([,r])=>r);
 }
 function daysFromRows(rows:SheetRow[]):ChartDay[] {
   return rows.flatMap(row=>{const date=rowDate(row),close=numberOrNull(row.Close),adjClose=numberOrNull(row['Adj Close']);return date&&close!==null&&adjClose!==null?[{date,close,adjClose,volume:numberOrNull(row.Volume)??0}]:[];});
@@ -1300,7 +1301,7 @@ export function mergeDividends(previous:Array<{epoch:number;amount:number;record
     const epoch=isoToEpoch(d.exDate),old=events.get(d.exDate);
     if(epoch!==null)events.set(d.exDate,{...d,epoch,recordDate:d.recordDate||old?.recordDate||'',payDate:d.payDate||old?.payDate||''});
   } // Issuer total $/Share wins overlapping events; old Yahoo history retained.
-  return [...events.values()].sort((a,b)=>a.epoch-b.epoch);
+  return Array.from(events.values()).sort((a,b)=>a.epoch-b.epoch);
 }
 
 export function batchSelection(funds:CatalogFund[],config:UpdaterConfig,cursor:string|null):CatalogFund[] {
@@ -1572,10 +1573,10 @@ export async function main(env:Record<string,string|undefined>=process.env,optio
   };
   if(!catalog) {
     catalog=[];
-    for(const [ticker,row] of oldFunds)catalog.push(await publishedFund(ticker,row));
+    for(const [ticker,row] of Array.from(oldFunds))catalog.push(await publishedFund(ticker,row));
   } else {
     // A published fund the live catalog no longer lists stays in the queue (kept as published when its sources fail); a catalog-only row never does.
-    for(const [ticker,row] of oldFunds)if(row.dataFile&&!catalog.some(f=>f.ticker===ticker))catalog.push(await publishedFund(ticker,row));
+    for(const [ticker,row] of Array.from(oldFunds))if(row.dataFile&&!catalog.some(f=>f.ticker===ticker))catalog.push(await publishedFund(ticker,row));
   }
   if(!catalog.length)throw new Error('No official or published catalog; refusing empty success');
   // Q27: a TICKERS entry outside the live catalog and the published funds (closed ones included) stops the run before any fund request
@@ -1616,7 +1617,7 @@ export async function main(env:Record<string,string|undefined>=process.env,optio
   const rangeRows=priceRangesTap(candleRows.fetchChart);
   const benchRows=benchmarkTap(rangeRows.fetchChart,benchmarks);
   const previousRows=Array.from(oldFunds.values());
-  const funds=await withBenchmark(root, await withDividends(root, await withSwing(root, await withRange52w(root,markClosedFunds([...results.values()].map(f=>f.metrics?{...f,metrics:withDividendYieldBasis(f.metrics)}:f).sort((a,b)=>a.ticker.localeCompare(b.ticker)),CLOSED_FUNDS))), {
+  const funds=await withBenchmark(root, await withDividends(root, await withSwing(root, await withRange52w(root,markClosedFunds(Array.from(results.values()).map(f=>f.metrics?{...f,metrics:withDividendYieldBasis(f.metrics)}:f).sort((a,b)=>a.ticker.localeCompare(b.ticker)),CLOSED_FUNDS))), {
     fetchChart:benchRows.fetchChart,
     tickers:config.skipYahoo?[]:summary.processed,
     previous:previousRows,concurrency:config.concurrency,
@@ -1656,9 +1657,11 @@ async function printHelp():Promise<void> {
   console.log('MAX_FETCHES=0: full pass/reset cursor; positive: resume bounded batches.\nTICKERS: space/comma/semicolon allowlist, AND with every filter; unselected funds retained.\nRanges: inclusive min:max / min: / :max / :; AUM K/M/B/T or nano/micro/small/mid/large.\nPERFORMANCE_*: annualized for 3Y+; TOTAL_RETURN_*: cumulative. Missing values fail bounded filters.\nREQUEST_SLEEP: seconds between request starts PER lane; CONCURRENCY: parallel fund workers.\nMAX_RETRIES: integer >= 1, retries after first request (network/408/425/429/5xx only).\nHOLDINGS_PAGE_SIZE/HISTORY_PAGE_SIZE: generated rows/page. HISTORY_RANGE: max or Ny (old rows retained).\nSEC_UA: identifying User-Agent/contact, EDGAR_FALLBACK: holdings only. SKIP_AAM/SKIP_YAHOO: opt-out, retain cache.\nVERBOSE=1: retry/fallback detail.\nUSE_SYSTEM_CA: auto (restart once with --use-system-ca on an untrusted-certificate error), true, false. No dry-run: actual CLI writes data.');
   console.log('Examples:\n  TICKERS="SPDV PFLD CLOC" VERBOSE=1 bun scripts/update-data.ts\n  MAX_FETCHES=3 bun scripts/update-data.ts\n  AUM="10M:2B" TER=":0.5" bun scripts/update-data.ts\n  PERFORMANCE_1Y="15:" bun scripts/update-data.ts');
 }
-if(import.meta.main) {
-  try{if(process.argv.some(a=>a==='--help'||a==='-h'))await printHelp();else if((await main()).failed.length)process.exitCode=1;}
-  catch(error){console.error(`[ done      ] ${errorMessage(error)}`);process.exitCode=1;}
+async function runCli(): Promise<void> {
+  if(process.argv.some(a=>a==='--help'||a==='-h'))await printHelp();else if((await main()).failed.length)process.exitCode=1;
+}
+if(require.main === module) {
+  runCli().catch((error: unknown)=>{console.error(`[ done      ] ${errorMessage(error)}`);process.exitCode=1;});
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo
