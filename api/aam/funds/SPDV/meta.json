@@ -41,9 +41,9 @@
   "net": 0.29
  },
  "nav": {
-  "display": "$40.12",
-  "value": 40.12,
-  "asOfDate": "Dec 23 2026"
+  "display": "$40.58",
+  "value": 40.58,
+  "asOfDate": "Dec 25 2026"
  },
  "marketPrice": {
   "display": "$40.58",
@@ -55,9 +55,9 @@
   "value": -0.02
  },
  "aum": {
-  "display": "$107.33 M",
-  "value": 107332502.5,
-  "asOfDate": "Dec 23 2026",
+  "display": "$107.32 M",
+  "value": 107321000,
+  "asOfDate": "Dec 25 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
