@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:13:04.838Z",
+ "generatedAt": "2026-12-31T06:16:24.089Z",
  "ticker": "SAWS",
  "name": "AAM Sawgrass U.S. Small Cap Quality Growth ETF",
  "category": "Equity",
@@ -125,6 +125,12 @@
     "0.00454",
     "2025-12-31",
     "2026-01-05"
+   ],
+   [
+    "12/31/2026",
+    "0.0043",
+    "2026-12-31",
+    "2027-01-05"
    ]
   ],
   "events": [
@@ -141,6 +147,13 @@
     "exDate": "2025-12-31",
     "recordDate": "2025-12-31",
     "payDate": "2026-01-05"
+   },
+   {
+    "epoch": 1798675200,
+    "amount": 0.0043,
+    "exDate": "2026-12-31",
+    "recordDate": "2026-12-31",
+    "payDate": "2027-01-05"
    }
   ]
  },
@@ -150,8 +163,8 @@
   ],
   "pageSize": 250,
   "totalRows": 76,
-  "asOfDate": "2026-12-30",
-  "asOf": "Dec 30 2026",
+  "asOfDate": "2026-12-31",
+  "asOf": "Dec 31 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

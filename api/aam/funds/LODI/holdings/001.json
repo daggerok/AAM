@@ -34,9 +34,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "2.69",
+   "Weight": "2.76",
    "Market Value": "",
-   "Shares Held": "3000583.18",
+   "Shares Held": "3087394.39",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -47,7 +47,7 @@
    "Name": "COLT 2026-5 Mortgage Loan Trust 6.6428% 07/27/2071",
    "Ticker": "-",
    "Identifier": "19689HAL4",
-   "Weight": "1.23",
+   "Weight": "1.24",
    "Market Value": "",
    "Shares Held": "1395000",
    "Asset Category": "Commercial MBS",
@@ -915,6 +915,19 @@
    "Coupon": "4.125"
   },
   {
+   "Name": "PTCM Re-REMIC Trust 2026-FRR3 6.15% 11/27/2056",
+   "Ticker": "-",
+   "Identifier": "69384YAC0",
+   "Weight": "0.47",
+   "Market Value": "",
+   "Shares Held": "522736.56",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "69384YAC0",
+   "SEDOL": "",
+   "Maturity": "2056-11-27",
+   "Coupon": "6.15"
+  },
+  {
    "Name": "Verus Securitization Trust 2026-2 4.844% 02/25/2071",
    "Ticker": "-",
    "Identifier": "92490GAL2",
@@ -965,19 +978,6 @@
    "SEDOL": "",
    "Maturity": "2039-04-24",
    "Coupon": "7.224"
-  },
-  {
-   "Name": "PTCM Re-REMIC Trust 2026-FRR3 6.15% 11/27/2056",
-   "Ticker": "-",
-   "Identifier": "69384YAC0",
-   "Weight": "0.46",
-   "Market Value": "",
-   "Shares Held": "522736.56",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "69384YAC0",
-   "SEDOL": "",
-   "Maturity": "2056-11-27",
-   "Coupon": "6.15"
   },
   {
    "Name": "American Credit Acceptance Receivables Trust 2025-1 7.39% 12/13/2032",
@@ -1253,19 +1253,6 @@
    "Coupon": "4.3117"
   },
   {
-   "Name": "SoFi Consumer Loan Program Trust 2026-1 5.06% 12/26/2035",
-   "Ticker": "-",
-   "Identifier": "83408AAD3",
-   "Weight": "0.42",
-   "Market Value": "",
-   "Shares Held": "480000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "83408AAD3",
-   "SEDOL": "",
-   "Maturity": "2035-12-26",
-   "Coupon": "5.06"
-  },
-  {
    "Name": "South Bow USA Infrastructure Holdings LLC 5.026% 10/01/2029",
    "Ticker": "-",
    "Identifier": "83007CAD4",
@@ -1303,6 +1290,19 @@
    "SEDOL": "",
    "Maturity": "2071-02-25",
    "Coupon": "5.047"
+  },
+  {
+   "Name": "SoFi Consumer Loan Program Trust 2026-1 5.06% 12/26/2035",
+   "Ticker": "-",
+   "Identifier": "83408AAD3",
+   "Weight": "0.41",
+   "Market Value": "",
+   "Shares Held": "480000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "83408AAD3",
+   "SEDOL": "",
+   "Maturity": "2035-12-26",
+   "Coupon": "5.06"
   },
   {
    "Name": "UBS Commercial Mortgage Trust 2017-C3 4.092% 08/15/2050",
@@ -1474,19 +1474,6 @@
    "Coupon": "5.7425"
   },
   {
-   "Name": "MAD Commercial Mortgage Trust 2025-11MD 6.3592% 10/15/2042",
-   "Ticker": "-",
-   "Identifier": "55616AAG2",
-   "Weight": "0.37",
-   "Market Value": "",
-   "Shares Held": "415000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "55616AAG2",
-   "SEDOL": "",
-   "Maturity": "2042-10-15",
-   "Coupon": "6.3592"
-  },
-  {
    "Name": "Hudson Yards 2025-SPRL Mortgage Trust 6.6782% 01/13/2040",
    "Ticker": "-",
    "Identifier": "44855PAJ7",
@@ -1498,6 +1485,19 @@
    "SEDOL": "",
    "Maturity": "2040-01-13",
    "Coupon": "6.6782"
+  },
+  {
+   "Name": "MAD Commercial Mortgage Trust 2025-11MD 6.3592% 10/15/2042",
+   "Ticker": "-",
+   "Identifier": "55616AAG2",
+   "Weight": "0.36",
+   "Market Value": "",
+   "Shares Held": "415000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "55616AAG2",
+   "SEDOL": "",
+   "Maturity": "2042-10-15",
+   "Coupon": "6.3592"
   },
   {
    "Name": "Wells Fargo Commercial Mortgage Trust 2018-C47 4.9137% 09/15/2061",
@@ -1557,7 +1557,7 @@
    "Identifier": "442935AA0",
    "Weight": "0.35",
    "Market Value": "",
-   "Shares Held": "402789.58",
+   "Shares Held": "401854.41",
    "Asset Category": "Asset Backed Security",
    "CUSIP": "442935AA0",
    "SEDOL": "",
@@ -1851,19 +1851,6 @@
    "Coupon": "2.5637"
   },
   {
-   "Name": "GAM RE-REMIC Trust 2022-FRR3 1.9143% 11/27/2050",
-   "Ticker": "-",
-   "Identifier": "36459DCE9",
-   "Weight": "0.3",
-   "Market Value": "",
-   "Shares Held": "350000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "36459DCE9",
-   "SEDOL": "",
-   "Maturity": "2050-11-27",
-   "Coupon": "1.9143"
-  },
-  {
    "Name": "Madison Park Funding XXXIX Ltd 6.1159% 10/22/2034",
    "Ticker": "-",
    "Identifier": "55821LAN4",
@@ -1914,6 +1901,19 @@
    "SEDOL": "",
    "Maturity": "2071-02-25",
    "Coupon": "4.96"
+  },
+  {
+   "Name": "GAM RE-REMIC Trust 2022-FRR3 1.9143% 11/27/2050",
+   "Ticker": "-",
+   "Identifier": "36459DCE9",
+   "Weight": "0.29",
+   "Market Value": "",
+   "Shares Held": "350000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "36459DCE9",
+   "SEDOL": "",
+   "Maturity": "2050-11-27",
+   "Coupon": "1.9143"
   },
   {
    "Name": "MVW 2026-2 LLC 6.44% 11/20/2043",
@@ -2345,19 +2345,6 @@
    "Coupon": "5.9"
   },
   {
-   "Name": "Synchrony Financial 5.019% 07/29/2029",
-   "Ticker": "-",
-   "Identifier": "87165BAX1",
-   "Weight": "0.22",
-   "Market Value": "",
-   "Shares Held": "245000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "87165BAX1",
-   "SEDOL": "",
-   "Maturity": "2029-07-29",
-   "Coupon": "5.019"
-  },
-  {
    "Name": "Verus Securitization Trust 2024-2 7.864% 02/25/2069",
    "Ticker": "-",
    "Identifier": "92539UAE0",
@@ -2434,6 +2421,19 @@
    "SEDOL": "",
    "Maturity": "2032-04-15",
    "Coupon": "4.75"
+  },
+  {
+   "Name": "Synchrony Financial 5.019% 07/29/2029",
+   "Ticker": "-",
+   "Identifier": "87165BAX1",
+   "Weight": "0.21",
+   "Market Value": "",
+   "Shares Held": "245000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "87165BAX1",
+   "SEDOL": "",
+   "Maturity": "2029-07-29",
+   "Coupon": "5.019"
   },
   {
    "Name": "BHG Owner Loan Trust Series 2026-1CON 5.68% 06/17/2037",

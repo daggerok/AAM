@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:38:36.256Z",
+ "generatedAt": "2026-12-31T06:16:24.089Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -61,9 +61,9 @@
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": "—",
-  "dividendYieldKind": "indicated: latest distribution x payments per year / market price (not trailing yield)",
+  "dividendYield": 0.22,
+  "dividendYieldText": "0.22%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": 1.08,
   "secYieldText": "1.08%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
@@ -97,8 +97,23 @@
    "Record Date",
    "Payable Date"
   ],
-  "rows": [],
-  "events": []
+  "rows": [
+   [
+    "12/31/2026",
+    "0.06025",
+    "2026-12-31",
+    "2027-01-05"
+   ]
+  ],
+  "events": [
+   {
+    "epoch": 1798675200,
+    "amount": 0.06025,
+    "exDate": "2026-12-31",
+    "recordDate": "2026-12-31",
+    "payDate": "2027-01-05"
+   }
+  ]
  },
  "holdings": {
   "pages": [
@@ -106,8 +121,8 @@
   ],
   "pageSize": 250,
   "totalRows": 24,
-  "asOfDate": "2026-12-30",
-  "asOf": "Dec 30 2026",
+  "asOfDate": "2026-12-31",
+  "asOf": "Dec 31 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

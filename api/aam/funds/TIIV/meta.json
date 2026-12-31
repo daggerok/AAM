@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:38:36.256Z",
+ "generatedAt": "2026-12-31T06:16:24.089Z",
  "ticker": "TIIV",
  "name": "AAM Todd International Intrinsic Value ETF",
  "category": "Equity",
@@ -125,6 +125,12 @@
     "0.32",
     "2026-06-30",
     "2026-07-02"
+   ],
+   [
+    "12/31/2026",
+    "0.15241",
+    "2026-12-31",
+    "2027-01-05"
    ]
   ],
   "events": [
@@ -141,6 +147,13 @@
     "exDate": "2026-06-30",
     "recordDate": "2026-06-30",
     "payDate": "2026-07-02"
+   },
+   {
+    "epoch": 1798675200,
+    "amount": 0.15241,
+    "exDate": "2026-12-31",
+    "recordDate": "2026-12-31",
+    "payDate": "2027-01-05"
    }
   ]
  },
@@ -150,8 +163,8 @@
   ],
   "pageSize": 250,
   "totalRows": 65,
-  "asOfDate": "2026-12-30",
-  "asOf": "Dec 30 2026",
+  "asOfDate": "2026-12-31",
+  "asOf": "Dec 31 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

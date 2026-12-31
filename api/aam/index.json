@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T23:38:36.256Z",
- "catalogReadAt": "2026-12-30T23:38:36.256Z",
+ "generatedAt": "2026-12-31T06:16:24.089Z",
+ "catalogReadAt": "2026-12-31T06:16:24.089Z",
  "source": {
   "provider": "AAM ETFs",
   "site": "https://www.aamlive.com",
@@ -39,8 +39,8 @@
    "premiumDiscountValue": 0.08,
    "distributions": {
     "frequency": "Monthly",
-    "exDate": "11/30/2026",
-    "dividend": "0.02"
+    "exDate": "12/31/2026",
+    "dividend": "0.08552"
    },
    "returns": {
     "monthEnd": {
@@ -83,8 +83,8 @@
     "secYieldText": "1.22%",
     "week52Low": 22.327,
     "week52High": 25.68,
-    "range52w": 73.54,
-    "range52wClose": 24.7928,
+    "range52w": 73.55,
+    "range52wClose": 24.793,
     "range52wAsOf": "2026-12-30",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -168,8 +168,8 @@
    "premiumDiscountValue": 0.52,
    "distributions": {
     "frequency": "Monthly",
-    "exDate": "11/30/2026",
-    "dividend": "0.13"
+    "exDate": "12/31/2026",
+    "dividend": "0.09996"
    },
    "returns": {
     "monthEnd": {
@@ -297,8 +297,8 @@
    "premiumDiscountValue": 0.16,
    "distributions": {
     "frequency": "Monthly",
-    "exDate": "11/30/2026",
-    "dividend": "0.11"
+    "exDate": "12/31/2026",
+    "dividend": "0.12322"
    },
    "returns": {
     "monthEnd": {
@@ -426,8 +426,8 @@
    "premiumDiscountValue": -0.11,
    "distributions": {
     "frequency": "Monthly",
-    "exDate": "11/30/2026",
-    "dividend": "0.09"
+    "exDate": "12/31/2026",
+    "dividend": "0.06833"
    },
    "returns": {
     "monthEnd": {
@@ -555,8 +555,8 @@
    "premiumDiscountValue": 0,
    "distributions": {
     "frequency": "Annually",
-    "exDate": "12/31/2025",
-    "dividend": "0.06085"
+    "exDate": "12/31/2026",
+    "dividend": "0.102"
    },
    "returns": {
     "monthEnd": {
@@ -600,7 +600,7 @@
     "week52Low": 20.064,
     "week52High": 25.164,
     "range52w": 77.73,
-    "range52wClose": 24.0283,
+    "range52wClose": 24.028,
     "range52wAsOf": "2026-12-30",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -638,7 +638,7 @@
     "corr1ySpy": 0.96,
     "upCapture3ySpy": null,
     "downCapture3ySpy": null,
-    "relStrength3mSpy": 1.82,
+    "relStrength3mSpy": 1.81,
     "stressReturnSpy": -9.15,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
     "vsQqq1y": -1.23,
@@ -684,8 +684,8 @@
    "premiumDiscountValue": 0.05,
    "distributions": {
     "frequency": "Annually",
-    "exDate": "12/31/2025",
-    "dividend": "0.00454"
+    "exDate": "12/31/2026",
+    "dividend": "0.0043"
    },
    "returns": {
     "monthEnd": {
@@ -729,7 +729,7 @@
     "week52Low": 20.134,
     "week52High": 26.045,
     "range52w": 23.8,
-    "range52wClose": 21.5406,
+    "range52wClose": 21.541,
     "range52wAsOf": "2026-12-30",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -813,8 +813,8 @@
    "premiumDiscountValue": -0.07,
    "distributions": {
     "frequency": "Monthly",
-    "exDate": "11/30/2026",
-    "dividend": "0.115"
+    "exDate": "12/31/2026",
+    "dividend": "0.12372"
    },
    "returns": {
     "monthEnd": {
@@ -858,7 +858,7 @@
     "week52Low": 34.65,
     "week52High": 42.299,
     "range52w": 72.04,
-    "range52wClose": 40.1603,
+    "range52wClose": 40.16,
     "range52wAsOf": "2026-12-30",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -879,7 +879,7 @@
     "dividendCut10y": false,
     "paymentsPerYear": 12,
     "payFrequency": "monthly",
-    "perf1y": 14.64,
+    "perf1y": 14.63,
     "perf3y": 36.19,
     "perf5y": 29.93,
     "perf10y": null,
@@ -942,8 +942,8 @@
    "premiumDiscountValue": 0.28,
    "distributions": {
     "frequency": "Semi-annually",
-    "exDate": "06/30/2026",
-    "dividend": "0.32"
+    "exDate": "12/31/2026",
+    "dividend": "0.15241"
    },
    "returns": {
     "monthEnd": {
@@ -986,8 +986,8 @@
     "secYieldText": "2.54%",
     "week52Low": 26.96,
     "week52High": 31.03,
-    "range52w": 37.55,
-    "range52wClose": 28.4883,
+    "range52w": 37.54,
+    "range52wClose": 28.488,
     "range52wAsOf": "2026-12-30",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -1071,8 +1071,8 @@
    "premiumDiscountValue": -0.02,
    "distributions": {
     "frequency": "Annually",
-    "exDate": "12/31/2025",
-    "dividend": "0.08101"
+    "exDate": "12/31/2026",
+    "dividend": "0.11571"
    },
    "returns": {
     "monthEnd": {
@@ -1116,7 +1116,7 @@
     "week52Low": 44.402,
     "week52High": 63.17,
     "range52w": 45.38,
-    "range52wClose": 52.9188,
+    "range52wClose": 52.919,
     "range52wAsOf": "2026-12-30",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -1153,7 +1153,7 @@
     "beta1ySpy": 1.72,
     "corr1ySpy": 0.88,
     "upCapture3ySpy": 120.79,
-    "downCapture3ySpy": 139.33,
+    "downCapture3ySpy": 139.32,
     "relStrength3mSpy": -6.13,
     "stressReturnSpy": -19.59,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -1200,8 +1200,8 @@
    "premiumDiscountValue": 0.04,
    "distributions": {
     "frequency": "Annually",
-    "exDate": "—",
-    "dividend": "—"
+    "exDate": "12/31/2026",
+    "dividend": "0.06025"
    },
    "returns": {
     "monthEnd": {
@@ -1229,23 +1229,23 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": null,
-    "dividendYieldText": "—",
-    "dividendYieldBasis": null,
+    "dividendYield": 0.22,
+    "dividendYieldText": "0.22%",
+    "dividendYieldBasis": "indicated",
     "secYield": 1.08,
     "secYieldText": "1.08%",
     "week52Low": 25.15,
     "week52High": 27.7,
-    "range52w": 80.89,
-    "range52wClose": 27.2128,
+    "range52w": 80.78,
+    "range52wClose": 27.21,
     "range52wAsOf": "2026-12-30",
     "range52wSince": "2026-10-06",
     "range52wBasis": "Close",
-    "pctFrom52wHigh": -1.76,
+    "pctFrom52wHigh": -1.77,
     "athPrice": 27.7,
     "athDate": "2026-12-24",
     "athBasis": "daily closes since 2026-10-06",
-    "pctFromAth": -1.76,
+    "pctFromAth": -1.77,
     "volatility1y": null,
     "sigmaFromMean60d": 1.64,
     "high60d": 27.7,
