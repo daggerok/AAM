@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:16:24.089Z",
+ "generatedAt": "2026-12-31T20:30:50.360Z",
  "ticker": "UBIQ",
  "name": "AAM Ubiquitous ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
   "inception": "2026-10-05",
-  "secYield": 1.08,
-  "nav": 27.52,
-  "asOfDate": "2026-12-29"
+  "secYield": 1.1,
+  "nav": 27.21,
+  "asOfDate": "2026-12-30"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/UBIQ",
@@ -41,40 +41,40 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$27.52",
-  "value": 27.52,
-  "asOfDate": "Dec 29 2026"
+  "display": "$27.21",
+  "value": 27.21,
+  "asOfDate": "Dec 30 2026"
  },
  "marketPrice": {
-  "display": "$27.53",
-  "value": 27.53,
-  "asOfDate": "Dec 29 2026"
+  "display": "$27.21",
+  "value": 27.21,
+  "asOfDate": "Dec 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04
+  "display": "0.00%",
+  "value": 0
  },
  "aum": {
-  "display": "$57.23 M",
-  "value": 57231200,
-  "asOfDate": "Dec 29 2026",
+  "display": "$56.47 M",
+  "value": 56468983,
+  "asOfDate": "Dec 30 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 0.22,
   "dividendYieldText": "0.22%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 1.08,
-  "secYieldText": "1.08%",
+  "secYield": 1.1,
+  "secYieldText": "1.10%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 1.08,
-  "unsubsidizedSecYield": 1.08
+  "subsidizedSecYield": 1.1,
+  "unsubsidizedSecYield": 1.1
  },
  "officialReturns": null,
  "returns": {
   "monthEnd": {
-   "asOfDate": "Dec 30 2026",
-   "mo1": 2.83,
+   "asOfDate": "Dec 31 2026",
+   "mo1": 1.47,
    "qtd": null,
    "ytd": null,
    "yr1": null,
@@ -85,7 +85,7 @@
   },
   "quarterEnd": null,
   "derivedFrom": "derived from Yahoo adjusted market-price closes (estimate), not official NAV returns",
-  "performanceAsOf": "2026-12-30"
+  "performanceAsOf": "2026-12-31"
  },
  "distributions": {
   "frequency": "Annually",
@@ -131,8 +131,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 60,
-  "asOf": "Dec 30 2026",
+  "totalRows": 61,
+  "asOf": "Dec 31 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

@@ -2,7 +2,7 @@
  "ticker": "SPDV",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2283,
+ "totalRows": 2284,
  "headers": [
   "Date",
   "Close",
@@ -1707,6 +1707,12 @@
    "Close": "40.16",
    "Adj Close": "40.16",
    "Volume": "6600"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "39.705101",
+   "Adj Close": "39.71",
+   "Volume": "5845"
   }
  ]
 }
