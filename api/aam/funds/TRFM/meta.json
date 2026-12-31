@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:30:50.360Z",
+ "generatedAt": "2026-12-31T22:40:59.185Z",
  "ticker": "TRFM",
  "name": "AAM Transformers ETF",
  "category": "Equity",
@@ -61,8 +61,8 @@
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 0.16,
-  "dividendYieldText": "0.16%",
+  "dividendYield": 0.15,
+  "dividendYieldText": "0.15%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": 0.18,
   "secYieldText": "0.18%",

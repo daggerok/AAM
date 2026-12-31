@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:30:50.360Z",
+ "generatedAt": "2026-12-31T22:40:59.185Z",
  "ticker": "SPDV",
  "name": "AAM S&P 500 High Dividend Value ETF",
  "category": "Equity",
@@ -61,8 +61,8 @@
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 3.4,
-  "dividendYieldText": "3.40%",
+  "dividendYield": 3.39,
+  "dividendYieldText": "3.39%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": 3.5,
   "secYieldText": "3.50%",

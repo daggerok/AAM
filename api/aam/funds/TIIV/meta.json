@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:30:50.360Z",
+ "generatedAt": "2026-12-31T22:40:59.185Z",
  "ticker": "TIIV",
  "name": "AAM Todd International Intrinsic Value ETF",
  "category": "Equity",
@@ -61,8 +61,8 @@
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 3.13,
-  "dividendYieldText": "3.13%",
+  "dividendYield": 3.12,
+  "dividendYieldText": "3.12%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": 2.54,
   "secYieldText": "2.54%",
