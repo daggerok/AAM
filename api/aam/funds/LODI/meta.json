@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:30:03.631Z",
+ "generatedAt": "2026-12-30T20:13:04.838Z",
  "ticker": "LODI",
  "name": "AAM SLC Low Duration Income ETF",
  "category": "Fixed Income",
@@ -10,9 +10,9 @@
   "category": "Fixed Income",
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
   "inception": "2024-12-03",
-  "secYield": 5.43,
-  "nav": 24.91,
-  "asOfDate": "2026-12-23"
+  "secYield": 5.45,
+  "nav": 24.93,
+  "asOfDate": "2026-12-29"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
@@ -41,34 +41,34 @@
   "net": 0.15
  },
  "nav": {
-  "display": "$24.92",
-  "value": 24.9247,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.93",
+  "value": 24.93,
+  "asOfDate": "Dec 29 2026"
  },
  "marketPrice": {
-  "display": "$24.99",
-  "value": 24.99,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.97",
+  "value": 24.97,
+  "asOfDate": "Dec 29 2026"
  },
  "premiumDiscount": {
-  "display": "0.20%",
-  "value": 0.2
+  "display": "0.16%",
+  "value": 0.16
  },
  "aum": {
-  "display": "$111.46 M",
-  "value": 111455692.5,
-  "asOfDate": "Dec 24 2026",
+  "display": "$111.54 M",
+  "value": 111543850,
+  "asOfDate": "Dec 29 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 5.15,
   "dividendYieldText": "5.15%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 5.43,
-  "secYieldText": "5.43%",
+  "secYield": 5.45,
+  "secYieldText": "5.45%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 5.68,
-  "unsubsidizedSecYield": 5.43
+  "subsidizedSecYield": 5.69,
+  "unsubsidizedSecYield": 5.45
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -436,8 +436,8 @@
   ],
   "pageSize": 250,
   "totalRows": 230,
-  "asOfDate": "2026-12-24",
-  "asOf": "Dec 24 2026",
+  "asOfDate": "2026-12-30",
+  "asOf": "Dec 30 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -446,8 +446,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 516,
-  "asOf": "Dec 24 2026",
+  "totalRows": 519,
+  "asOf": "Dec 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

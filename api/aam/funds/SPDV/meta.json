@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:30:03.631Z",
+ "generatedAt": "2026-12-30T20:13:04.838Z",
  "ticker": "SPDV",
  "name": "AAM S&P 500 High Dividend Value ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SPDV",
   "inception": "2017-11-28",
-  "secYield": 3.52,
-  "nav": 40.12,
-  "asOfDate": "2026-12-23"
+  "secYield": 3.46,
+  "nav": 40.66,
+  "asOfDate": "2026-12-29"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SPDV",
@@ -41,34 +41,34 @@
   "net": 0.29
  },
  "nav": {
-  "display": "$40.58",
-  "value": 40.58,
-  "asOfDate": "Dec 24 2026"
+  "display": "$40.66",
+  "value": 40.66,
+  "asOfDate": "Dec 29 2026"
  },
  "marketPrice": {
-  "display": "$40.58",
-  "value": 40.5754,
-  "asOfDate": "Dec 24 2026"
+  "display": "$40.63",
+  "value": 40.63,
+  "asOfDate": "Dec 29 2026"
  },
  "premiumDiscount": {
-  "display": "-0.02%",
-  "value": -0.02
+  "display": "-0.07%",
+  "value": -0.07
  },
  "aum": {
-  "display": "$107.32 M",
-  "value": 107321000,
-  "asOfDate": "Dec 24 2026",
+  "display": "$108.77 M",
+  "value": 108773792.5,
+  "asOfDate": "Dec 29 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 3.32,
-  "dividendYieldText": "3.32%",
+  "dividendYield": 3.36,
+  "dividendYieldText": "3.36%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 3.52,
-  "secYieldText": "3.52%",
+  "secYield": 3.46,
+  "secYieldText": "3.46%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 3.52,
-  "unsubsidizedSecYield": 3.52
+  "subsidizedSecYield": 3.46,
+  "unsubsidizedSecYield": 3.46
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -1528,8 +1528,8 @@
   ],
   "pageSize": 250,
   "totalRows": 54,
-  "asOfDate": "2026-12-24",
-  "asOf": "Dec 24 2026",
+  "asOfDate": "2026-12-30",
+  "asOf": "Dec 30 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -1540,8 +1540,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2280,
-  "asOf": "Dec 24 2026",
+  "totalRows": 2283,
+  "asOf": "Dec 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }

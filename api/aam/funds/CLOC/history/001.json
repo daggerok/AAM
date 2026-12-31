@@ -2,7 +2,7 @@
  "ticker": "CLOC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 295,
+ "totalRows": 298,
  "headers": [
   "Date",
   "Close",
@@ -1778,7 +1778,25 @@
    "Date": "Dec 24 2026",
    "Close": "24.975",
    "Adj Close": "24.98",
-   "Volume": "1493"
+   "Volume": "1500"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "25.004999",
+   "Adj Close": "25",
+   "Volume": "1500"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "25.004999",
+   "Adj Close": "25",
+   "Volume": "1100"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "25.01",
+   "Adj Close": "25.01",
+   "Volume": "3371"
   }
  ]
 }

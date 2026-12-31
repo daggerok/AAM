@@ -2,7 +2,7 @@
  "ticker": "TRFM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1120,
+ "totalRows": 1123,
  "headers": [
   "Date",
   "Close",
@@ -728,7 +728,25 @@
    "Date": "Dec 24 2026",
    "Close": "53.68",
    "Adj Close": "53.68",
-   "Volume": "14533"
+   "Volume": "14500"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "53.509998",
+   "Adj Close": "53.51",
+   "Volume": "22100"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "53.18",
+   "Adj Close": "53.18",
+   "Volume": "24300"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "52.9188",
+   "Adj Close": "52.92",
+   "Volume": "19194"
   }
  ]
 }

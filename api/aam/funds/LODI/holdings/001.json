@@ -34,9 +34,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "",
-   "Weight": "2.57",
+   "Weight": "2.69",
    "Market Value": "",
-   "Shares Held": "2865289.82",
+   "Shares Held": "3000583.18",
    "Asset Category": "Cash & Other",
    "CUSIP": "",
    "SEDOL": "",
@@ -44,7 +44,7 @@
    "Coupon": ""
   },
   {
-   "Name": "COLT 2026-5 Mortgage Loan Trust 6.6429% 07/27/2071",
+   "Name": "COLT 2026-5 Mortgage Loan Trust 6.6428% 07/27/2071",
    "Ticker": "-",
    "Identifier": "19689HAL4",
    "Weight": "1.23",
@@ -54,13 +54,13 @@
    "CUSIP": "19689HAL4",
    "SEDOL": "",
    "Maturity": "2071-07-27",
-   "Coupon": "6.6429"
+   "Coupon": "6.6428"
   },
   {
    "Name": "CPS Auto Receivables Trust 2026-B 5.2% 07/15/2032",
    "Ticker": "-",
    "Identifier": "12676XAD7",
-   "Weight": "1.22",
+   "Weight": "1.21",
    "Market Value": "",
    "Shares Held": "1390000",
    "Asset Category": "Asset Backed Security",
@@ -268,9 +268,9 @@
    "Name": "Bravo Residential Funding Trust 2025-NQM10 4.868% 09/25/2065",
    "Ticker": "-",
    "Identifier": "10570BAC8",
-   "Weight": "0.84",
+   "Weight": "0.83",
    "Market Value": "",
-   "Shares Held": "967991.66",
+   "Shares Held": "956711.3",
    "Asset Category": "Commercial MBS",
    "CUSIP": "10570BAC8",
    "SEDOL": "",
@@ -343,19 +343,6 @@
    "Coupon": "5.35"
   },
   {
-   "Name": "American Credit Acceptance Receivables Trust 2026-2 5.18% 06/08/2032",
-   "Ticker": "-",
-   "Identifier": "02528FAG0",
-   "Weight": "0.75",
-   "Market Value": "",
-   "Shares Held": "855000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "02528FAG0",
-   "SEDOL": "",
-   "Maturity": "2032-06-08",
-   "Coupon": "5.18"
-  },
-  {
    "Name": "GAM RE-REMIC Trust 2022-FRR3 1.3255% 11/27/2050",
    "Ticker": "-",
    "Identifier": "36459DCG4",
@@ -380,6 +367,19 @@
    "SEDOL": "BSLJJN7",
    "Maturity": "2054-09-01",
    "Coupon": "6.7"
+  },
+  {
+   "Name": "American Credit Acceptance Receivables Trust 2026-2 5.18% 06/08/2032",
+   "Ticker": "-",
+   "Identifier": "02528FAG0",
+   "Weight": "0.74",
+   "Market Value": "",
+   "Shares Held": "855000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "02528FAG0",
+   "SEDOL": "",
+   "Maturity": "2032-06-08",
+   "Coupon": "5.18"
   },
   {
    "Name": "BBCMS Mortgage Trust 2024-5C31 4.25% 12/15/2057",
@@ -499,20 +499,7 @@
    "Coupon": "3"
   },
   {
-   "Name": "Verus Securitization Trust 2025-8 4.869% 09/25/2070",
-   "Ticker": "-",
-   "Identifier": "924930AC4",
-   "Weight": "0.65",
-   "Market Value": "",
-   "Shares Held": "743977.38",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "924930AC4",
-   "SEDOL": "BV9DHP0",
-   "Maturity": "2070-09-25",
-   "Coupon": "4.869"
-  },
-  {
-   "Name": "ADMT 2024-NQM6 7.2348% 01/25/2070",
+   "Name": "ADMT 2024-NQM6 7.2272% 01/25/2070",
    "Ticker": "-",
    "Identifier": "00249YAJ5",
    "Weight": "0.64",
@@ -522,7 +509,7 @@
    "CUSIP": "00249YAJ5",
    "SEDOL": "",
    "Maturity": "2070-01-25",
-   "Coupon": "7.2348"
+   "Coupon": "7.2272"
   },
   {
    "Name": "Benchmark 2022-B35 Mortgage Trust 4.4414% 05/15/2055",
@@ -549,6 +536,19 @@
    "SEDOL": "BPGBGP8",
    "Maturity": "2029-02-01",
    "Coupon": "5.375"
+  },
+  {
+   "Name": "Verus Securitization Trust 2025-8 4.869% 09/25/2070",
+   "Ticker": "-",
+   "Identifier": "924930AC4",
+   "Weight": "0.64",
+   "Market Value": "",
+   "Shares Held": "738984.23",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "924930AC4",
+   "SEDOL": "BV9DHP0",
+   "Maturity": "2070-09-25",
+   "Coupon": "4.869"
   },
   {
    "Name": "Benchmark 2025-V16 Mortgage Trust 5.952% 08/15/2058",
@@ -629,19 +629,6 @@
    "Coupon": "7.1573"
   },
   {
-   "Name": "Consumer Portfolio Services Auto Trust 2025-B 5.56% 07/15/2031",
-   "Ticker": "-",
-   "Identifier": "12630SAD3",
-   "Weight": "0.57",
-   "Market Value": "",
-   "Shares Held": "635000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "12630SAD3",
-   "SEDOL": "",
-   "Maturity": "2031-07-15",
-   "Coupon": "5.56"
-  },
-  {
    "Name": "Golub Capital Partners Clo 42M-R 6.1052% 01/28/2038",
    "Ticker": "-",
    "Identifier": "381949AG1",
@@ -666,6 +653,19 @@
    "SEDOL": "",
    "Maturity": "2052-07-27",
    "Coupon": "1.4581"
+  },
+  {
+   "Name": "Consumer Portfolio Services Auto Trust 2025-B 5.56% 07/15/2031",
+   "Ticker": "-",
+   "Identifier": "12630SAD3",
+   "Weight": "0.56",
+   "Market Value": "",
+   "Shares Held": "635000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "12630SAD3",
+   "SEDOL": "",
+   "Maturity": "2031-07-15",
+   "Coupon": "5.56"
   },
   {
    "Name": "CPS Auto Receivables Trust 2026-D 6.55% 01/18/2033",
@@ -785,7 +785,7 @@
    "Coupon": "7.909"
   },
   {
-   "Name": "Verus Securitization Trust 2026-6 6.7428% 07/27/2071",
+   "Name": "Verus Securitization Trust 2026-6 6.7422% 07/27/2071",
    "Ticker": "-",
    "Identifier": "92541QAN5",
    "Weight": "0.52",
@@ -795,7 +795,7 @@
    "CUSIP": "92541QAN5",
    "SEDOL": "",
    "Maturity": "2071-07-27",
-   "Coupon": "6.7428"
+   "Coupon": "6.7422"
   },
   {
    "Name": "UBS Commercial Mortgage Trust 2017-C3 4.3567% 08/15/2050",
@@ -822,19 +822,6 @@
    "SEDOL": "BMVVMW1",
    "Maturity": "2028-01-06",
    "Coupon": "2.49"
-  },
-  {
-   "Name": "Bridgecrest Lending Auto Securitization Trust 2025-2 5.62% 03/17/2031",
-   "Ticker": "-",
-   "Identifier": "10807HAF3",
-   "Weight": "0.49",
-   "Market Value": "",
-   "Shares Held": "545000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "10807HAF3",
-   "SEDOL": "",
-   "Maturity": "2031-03-17",
-   "Coupon": "5.62"
   },
   {
    "Name": "Exeter Automobile Receivables Trust 2026-4 5.64% 02/15/2033",
@@ -876,6 +863,19 @@
    "Coupon": "3.073"
   },
   {
+   "Name": "Bridgecrest Lending Auto Securitization Trust 2025-2 5.62% 03/17/2031",
+   "Ticker": "-",
+   "Identifier": "10807HAF3",
+   "Weight": "0.48",
+   "Market Value": "",
+   "Shares Held": "545000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "10807HAF3",
+   "SEDOL": "",
+   "Maturity": "2031-03-17",
+   "Coupon": "5.62"
+  },
+  {
    "Name": "CPS Auto Receivables Trust 2026-C 5.72% 10/15/2032",
    "Ticker": "-",
    "Identifier": "12677MAD0",
@@ -913,19 +913,6 @@
    "SEDOL": "BLN9LF2",
    "Maturity": "2029-06-15",
    "Coupon": "4.125"
-  },
-  {
-   "Name": "PTCM Re-REMIC Trust 2026-FRR3 6.15% 11/27/2056",
-   "Ticker": "-",
-   "Identifier": "69384YAC0",
-   "Weight": "0.47",
-   "Market Value": "",
-   "Shares Held": "522736.56",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "69384YAC0",
-   "SEDOL": "",
-   "Maturity": "2056-11-27",
-   "Coupon": "6.15"
   },
   {
    "Name": "Verus Securitization Trust 2026-2 4.844% 02/25/2071",
@@ -980,6 +967,19 @@
    "Coupon": "7.224"
   },
   {
+   "Name": "PTCM Re-REMIC Trust 2026-FRR3 6.15% 11/27/2056",
+   "Ticker": "-",
+   "Identifier": "69384YAC0",
+   "Weight": "0.46",
+   "Market Value": "",
+   "Shares Held": "522736.56",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "69384YAC0",
+   "SEDOL": "",
+   "Maturity": "2056-11-27",
+   "Coupon": "6.15"
+  },
+  {
    "Name": "American Credit Acceptance Receivables Trust 2025-1 7.39% 12/13/2032",
    "Ticker": "-",
    "Identifier": "02528DAJ9",
@@ -993,7 +993,7 @@
    "Coupon": "7.39"
   },
   {
-   "Name": "BRAVO 2024-NQM6 7.9855% 08/01/2064",
+   "Name": "BRAVO 2024-NQM6 7.9853% 08/01/2064",
    "Ticker": "-",
    "Identifier": "05613JAH9",
    "Weight": "0.45",
@@ -1003,7 +1003,7 @@
    "CUSIP": "05613JAH9",
    "SEDOL": "",
    "Maturity": "2064-08-01",
-   "Coupon": "7.9855"
+   "Coupon": "7.9853"
   },
   {
    "Name": "CPS Auto Receivables Trust 2025-C 6.59% 02/15/2033",
@@ -1017,19 +1017,6 @@
    "SEDOL": "",
    "Maturity": "2033-02-15",
    "Coupon": "6.59"
-  },
-  {
-   "Name": "Exeter Automobile Receivables Trust 2024-5 5.06% 02/18/2031",
-   "Ticker": "-",
-   "Identifier": "30165BAG8",
-   "Weight": "0.45",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "30165BAG8",
-   "SEDOL": "",
-   "Maturity": "2031-02-18",
-   "Coupon": "5.06"
   },
   {
    "Name": "Exeter Automobile Receivables Trust 2025-2 7.81% 10/15/2032",
@@ -1056,19 +1043,6 @@
    "SEDOL": "",
    "Maturity": "2031-12-15",
    "Coupon": "5.02"
-  },
-  {
-   "Name": "Huntington Bancshares Inc/OH 4.443% 08/04/2028",
-   "Ticker": "-",
-   "Identifier": "446150BB9",
-   "Weight": "0.45",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "446150BB9",
-   "SEDOL": "BM8PW71",
-   "Maturity": "2028-08-04",
-   "Coupon": "4.443"
   },
   {
    "Name": "JW Commercial Mortgage Trust 2026-MRCO 6.634% 06/15/2039",
@@ -1136,6 +1110,19 @@
    "Coupon": "6.202"
   },
   {
+   "Name": "Exeter Automobile Receivables Trust 2024-5 5.06% 02/18/2031",
+   "Ticker": "-",
+   "Identifier": "30165BAG8",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "30165BAG8",
+   "SEDOL": "",
+   "Maturity": "2031-02-18",
+   "Coupon": "5.06"
+  },
+  {
    "Name": "Fashion Show Mall LLC 6.0739% 10/10/2041",
    "Ticker": "-",
    "Identifier": "50245XAE7",
@@ -1147,6 +1134,19 @@
    "SEDOL": "",
    "Maturity": "2041-10-10",
    "Coupon": "6.0739"
+  },
+  {
+   "Name": "Huntington Bancshares Inc/OH 4.443% 08/04/2028",
+   "Ticker": "-",
+   "Identifier": "446150BB9",
+   "Weight": "0.44",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "446150BB9",
+   "SEDOL": "BM8PW71",
+   "Maturity": "2028-08-04",
+   "Coupon": "4.443"
   },
   {
    "Name": "Santander Holdings USA Inc 5.353% 09/06/2030",
@@ -1370,19 +1370,6 @@
    "Coupon": "6.4108"
   },
   {
-   "Name": "Point Au Roche Park CLO Ltd 5.7844% 01/20/2039",
-   "Ticker": "-",
-   "Identifier": "73052VAU9",
-   "Weight": "0.4",
-   "Market Value": "",
-   "Shares Held": "440000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "73052VAU9",
-   "SEDOL": "",
-   "Maturity": "2039-01-20",
-   "Coupon": "5.7844"
-  },
-  {
    "Name": "American National Group Inc 5.75% 10/01/2029",
    "Ticker": "-",
    "Identifier": "025676AN7",
@@ -1433,6 +1420,19 @@
    "SEDOL": "",
    "Maturity": "2057-12-15",
    "Coupon": "4.5"
+  },
+  {
+   "Name": "Point Au Roche Park CLO Ltd 5.7844% 01/20/2039",
+   "Ticker": "-",
+   "Identifier": "73052VAU9",
+   "Weight": "0.39",
+   "Market Value": "",
+   "Shares Held": "440000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "73052VAU9",
+   "SEDOL": "",
+   "Maturity": "2039-01-20",
+   "Coupon": "5.7844"
   },
   {
    "Name": "BANK 2017-BNK5 3.078% 06/15/2060",
@@ -1487,19 +1487,6 @@
    "Coupon": "6.3592"
   },
   {
-   "Name": "Bravo Residential Funding Trust 2025-NQM9 5.043% 09/25/2065",
-   "Ticker": "-",
-   "Identifier": "10569WAC5",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "415099.81",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "10569WAC5",
-   "SEDOL": "",
-   "Maturity": "2065-09-25",
-   "Coupon": "5.043"
-  },
-  {
    "Name": "Hudson Yards 2025-SPRL Mortgage Trust 6.6782% 01/13/2040",
    "Ticker": "-",
    "Identifier": "44855PAJ7",
@@ -1524,6 +1511,19 @@
    "SEDOL": "",
    "Maturity": "2061-09-15",
    "Coupon": "4.9137"
+  },
+  {
+   "Name": "Bravo Residential Funding Trust 2025-NQM9 5.043% 09/25/2065",
+   "Ticker": "-",
+   "Identifier": "10569WAC5",
+   "Weight": "0.35",
+   "Market Value": "",
+   "Shares Held": "404858.68",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "10569WAC5",
+   "SEDOL": "",
+   "Maturity": "2065-09-25",
+   "Coupon": "5.043"
   },
   {
    "Name": "Carvana Auto Receivables Trust 2024-P4 5.6% 12/10/2032",
@@ -1682,19 +1682,6 @@
    "Coupon": "5.51"
   },
   {
-   "Name": "Exeter Automobile Receivables Trust 5.57% 10/15/2031",
-   "Ticker": "-",
-   "Identifier": "30166XAF1",
-   "Weight": "0.33",
-   "Market Value": "",
-   "Shares Held": "365000",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "30166XAF1",
-   "SEDOL": "",
-   "Maturity": "2031-10-15",
-   "Coupon": "5.57"
-  },
-  {
    "Name": "GLS Auto Receivables Issuer Trust 2025-4 5.13% 08/15/2031",
    "Ticker": "-",
    "Identifier": "36273HAL0",
@@ -1745,6 +1732,19 @@
    "SEDOL": "",
    "Maturity": "2059-10-15",
    "Coupon": "6.9554"
+  },
+  {
+   "Name": "Exeter Automobile Receivables Trust 5.57% 10/15/2031",
+   "Ticker": "-",
+   "Identifier": "30166XAF1",
+   "Weight": "0.32",
+   "Market Value": "",
+   "Shares Held": "365000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "30166XAF1",
+   "SEDOL": "",
+   "Maturity": "2031-10-15",
+   "Coupon": "5.57"
   },
   {
    "Name": "Morgan Stanley Capital I Trust 2018-L1 4.7754% 10/15/2051",
@@ -1851,17 +1851,17 @@
    "Coupon": "2.5637"
   },
   {
-   "Name": "Venture Global Calcasieu Pass LLC 3.875% 08/15/2029",
+   "Name": "GAM RE-REMIC Trust 2022-FRR3 1.9143% 11/27/2050",
    "Ticker": "-",
-   "Identifier": "92328MAA1",
-   "Weight": "0.31",
+   "Identifier": "36459DCE9",
+   "Weight": "0.3",
    "Market Value": "",
-   "Shares Held": "360000",
-   "Asset Category": "Corporate Bond - Domestic",
-   "CUSIP": "92328MAA1",
-   "SEDOL": "BMXTTB1",
-   "Maturity": "2029-08-15",
-   "Coupon": "3.875"
+   "Shares Held": "350000",
+   "Asset Category": "Commercial MBS",
+   "CUSIP": "36459DCE9",
+   "SEDOL": "",
+   "Maturity": "2050-11-27",
+   "Coupon": "1.9143"
   },
   {
    "Name": "Madison Park Funding XXXIX Ltd 6.1159% 10/22/2034",
@@ -1875,6 +1875,19 @@
    "SEDOL": "",
    "Maturity": "2034-10-22",
    "Coupon": "6.1159"
+  },
+  {
+   "Name": "Venture Global Calcasieu Pass LLC 3.875% 08/15/2029",
+   "Ticker": "-",
+   "Identifier": "92328MAA1",
+   "Weight": "0.3",
+   "Market Value": "",
+   "Shares Held": "360000",
+   "Asset Category": "Corporate Bond - Domestic",
+   "CUSIP": "92328MAA1",
+   "SEDOL": "BMXTTB1",
+   "Maturity": "2029-08-15",
+   "Coupon": "3.875"
   },
   {
    "Name": "Westlake Automobile Receivables Trust 2026-3 5.52% 05/17/2032",
@@ -1895,25 +1908,12 @@
    "Identifier": "196926AJ8",
    "Weight": "0.29",
    "Market Value": "",
-   "Shares Held": "338003.85",
+   "Shares Held": "332286.68",
    "Asset Category": "Commercial MBS",
    "CUSIP": "196926AJ8",
    "SEDOL": "",
    "Maturity": "2071-02-25",
    "Coupon": "4.96"
-  },
-  {
-   "Name": "GAM RE-REMIC Trust 2022-FRR3 1.9143% 11/27/2050",
-   "Ticker": "-",
-   "Identifier": "36459DCE9",
-   "Weight": "0.29",
-   "Market Value": "",
-   "Shares Held": "350000",
-   "Asset Category": "Commercial MBS",
-   "CUSIP": "36459DCE9",
-   "SEDOL": "",
-   "Maturity": "2050-11-27",
-   "Coupon": "1.9143"
   },
   {
    "Name": "MVW 2026-2 LLC 6.44% 11/20/2043",
@@ -1927,19 +1927,6 @@
    "SEDOL": "",
    "Maturity": "2043-11-20",
    "Coupon": "6.44"
-  },
-  {
-   "Name": "Pagaya AI Debt Grantor Trust 2026-3 6.201% 12/15/2033",
-   "Ticker": "-",
-   "Identifier": "69544CAC5",
-   "Weight": "0.29",
-   "Market Value": "",
-   "Shares Held": "319970.34",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "69544CAC5",
-   "SEDOL": "",
-   "Maturity": "2033-12-15",
-   "Coupon": "6.201"
   },
   {
    "Name": "American Credit Acceptance Receivables Trust 2025-4 5.25% 09/12/2031",
@@ -1968,6 +1955,19 @@
    "Coupon": "5.3569"
   },
   {
+   "Name": "Pagaya AI Debt Grantor Trust 2026-3 6.201% 12/15/2033",
+   "Ticker": "-",
+   "Identifier": "69544CAC5",
+   "Weight": "0.28",
+   "Market Value": "",
+   "Shares Held": "319970.34",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "69544CAC5",
+   "SEDOL": "",
+   "Maturity": "2033-12-15",
+   "Coupon": "6.201"
+  },
+  {
    "Name": "TORCH Re-REMIC Trust 2026-FRR1 1.607% 06/27/2057",
    "Ticker": "-",
    "Identifier": "89101AAU2",
@@ -1979,32 +1979,6 @@
    "SEDOL": "",
    "Maturity": "2057-06-27",
    "Coupon": "1.607"
-  },
-  {
-   "Name": "Affirm Asset Securitization Trust 2024-X2 6.08% 12/17/2029",
-   "Ticker": "-",
-   "Identifier": "00833QAD7",
-   "Weight": "0.27",
-   "Market Value": "",
-   "Shares Held": "295138.06",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "00833QAD7",
-   "SEDOL": "",
-   "Maturity": "2029-12-17",
-   "Coupon": "6.08"
-  },
-  {
-   "Name": "Avolon Holdings Funding Ltd 2.528% 11/18/2027",
-   "Ticker": "-",
-   "Identifier": "05401AAR2",
-   "Weight": "0.27",
-   "Market Value": "",
-   "Shares Held": "303000",
-   "Asset Category": "Corporate Bond - Foreign USD",
-   "CUSIP": "05401AAR2",
-   "SEDOL": "BP6K815",
-   "Maturity": "2027-11-18",
-   "Coupon": "2.528"
   },
   {
    "Name": "BBCMS 2018-TALL Mortgage Trust 5.103% 03/15/2037",
@@ -2067,12 +2041,12 @@
    "Shares Held": "305000",
    "Asset Category": "Corporate Bond - Domestic",
    "CUSIP": "60744MAD8",
-   "SEDOL": "",
+   "SEDOL": "BMW7SG4",
    "Maturity": "2029-06-15",
    "Coupon": "5.05"
   },
   {
-   "Name": "Verus Securitization Trust 2024-2 8.6452% 02/25/2069",
+   "Name": "Verus Securitization Trust 2024-2 8.6379% 02/25/2069",
    "Ticker": "-",
    "Identifier": "92539UAF7",
    "Weight": "0.27",
@@ -2082,20 +2056,33 @@
    "CUSIP": "92539UAF7",
    "SEDOL": "",
    "Maturity": "2069-02-25",
-   "Coupon": "8.6452"
+   "Coupon": "8.6379"
   },
   {
-   "Name": "American Credit Acceptance Receivables Trust 5.49% 03/08/2033",
+   "Name": "Affirm Asset Securitization Trust 2024-X2 6.08% 12/17/2029",
    "Ticker": "-",
-   "Identifier": "024958AG5",
+   "Identifier": "00833QAD7",
    "Weight": "0.26",
    "Market Value": "",
-   "Shares Held": "290000",
+   "Shares Held": "295138.06",
    "Asset Category": "Asset Backed Security",
-   "CUSIP": "024958AG5",
+   "CUSIP": "00833QAD7",
    "SEDOL": "",
-   "Maturity": "2033-03-08",
-   "Coupon": "5.49"
+   "Maturity": "2029-12-17",
+   "Coupon": "6.08"
+  },
+  {
+   "Name": "Avolon Holdings Funding Ltd 2.528% 11/18/2027",
+   "Ticker": "-",
+   "Identifier": "05401AAR2",
+   "Weight": "0.26",
+   "Market Value": "",
+   "Shares Held": "303000",
+   "Asset Category": "Corporate Bond - Foreign USD",
+   "CUSIP": "05401AAR2",
+   "SEDOL": "BP6K815",
+   "Maturity": "2027-11-18",
+   "Coupon": "2.528"
   },
   {
    "Name": "Benchmark 2025-V13 Mortgage Trust 5.908% 02/15/2058",
@@ -2148,6 +2135,19 @@
    "SEDOL": "",
    "Maturity": "2037-12-20",
    "Coupon": "7.49"
+  },
+  {
+   "Name": "American Credit Acceptance Receivables Trust 5.49% 03/08/2033",
+   "Ticker": "-",
+   "Identifier": "024958AG5",
+   "Weight": "0.25",
+   "Market Value": "",
+   "Shares Held": "290000",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "024958AG5",
+   "SEDOL": "",
+   "Maturity": "2033-03-08",
+   "Coupon": "5.49"
   },
   {
    "Name": "CBAMR 2019-11R Ltd 5.8844% 03/20/2038",
@@ -2241,19 +2241,6 @@
    "Coupon": "6.46"
   },
   {
-   "Name": "Drive Auto Receivables Trust 2025-S1 6.26% 06/16/2029",
-   "Ticker": "-",
-   "Identifier": "26210HAB9",
-   "Weight": "0.23",
-   "Market Value": "",
-   "Shares Held": "250786.14",
-   "Asset Category": "Asset Backed Security",
-   "CUSIP": "26210HAB9",
-   "SEDOL": "",
-   "Maturity": "2029-06-16",
-   "Coupon": "6.26"
-  },
-  {
    "Name": "Madison Park Funding XXII Ltd 5.9925% 01/15/2038",
    "Ticker": "-",
    "Identifier": "55819XBN1",
@@ -2304,6 +2291,19 @@
    "SEDOL": "",
    "Maturity": "2032-02-17",
    "Coupon": "5.19"
+  },
+  {
+   "Name": "Drive Auto Receivables Trust 2025-S1 6.26% 06/16/2029",
+   "Ticker": "-",
+   "Identifier": "26210HAB9",
+   "Weight": "0.22",
+   "Market Value": "",
+   "Shares Held": "250786.14",
+   "Asset Category": "Asset Backed Security",
+   "CUSIP": "26210HAB9",
+   "SEDOL": "",
+   "Maturity": "2029-06-16",
+   "Coupon": "6.26"
   },
   {
    "Name": "Exeter Automobile Receivables Trust 2026-2 7.54% 11/15/2033",
@@ -2610,7 +2610,7 @@
    "Identifier": "67124HAJ1",
    "Weight": "0.18",
    "Market Value": "",
-   "Shares Held": "209406.52",
+   "Shares Held": "207651.45",
    "Asset Category": "Commercial MBS",
    "CUSIP": "67124HAJ1",
    "SEDOL": "",
@@ -2727,7 +2727,7 @@
    "Identifier": "92540TAC4",
    "Weight": "0.14",
    "Market Value": "",
-   "Shares Held": "160826.53",
+   "Shares Held": "158441.31",
    "Asset Category": "Asset Backed Security",
    "CUSIP": "92540TAC4",
    "SEDOL": "",

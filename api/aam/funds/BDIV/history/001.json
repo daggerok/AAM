@@ -2,7 +2,7 @@
  "ticker": "BDIV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 603,
+ "totalRows": 606,
  "headers": [
   "Date",
   "Close",
@@ -3624,9 +3624,27 @@
   },
   {
    "Date": "Dec 24 2026",
-   "Close": "24.9692",
+   "Close": "24.969",
    "Adj Close": "24.97",
-   "Volume": "597"
+   "Volume": "600"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "25.004999",
+   "Adj Close": "25",
+   "Volume": "1100"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "24.996",
+   "Adj Close": "25",
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "24.792801",
+   "Adj Close": "24.79",
+   "Volume": "3250"
   }
  ]
 }

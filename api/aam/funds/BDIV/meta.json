@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:30:03.631Z",
+ "generatedAt": "2026-12-30T23:38:36.256Z",
  "ticker": "BDIV",
  "name": "AAM Brentview Dividend Growth ETF",
  "category": "Equity",
@@ -11,8 +11,8 @@
   "fundPage": "https://www.aamlive.com/ETF/Detail/BDIV",
   "inception": "2024-07-30",
   "secYield": 1.22,
-  "nav": 24.79,
-  "asOfDate": "2026-12-23"
+  "nav": 24.98,
+  "asOfDate": "2026-12-29"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/BDIV",
@@ -42,22 +42,22 @@
  },
  "nav": {
   "display": "$24.98",
-  "value": 24.9755,
-  "asOfDate": "Dec 24 2026"
+  "value": 24.98,
+  "asOfDate": "Dec 29 2026"
  },
  "marketPrice": {
-  "display": "$24.97",
-  "value": 24.9692,
-  "asOfDate": "Dec 24 2026"
+  "display": "$25.00",
+  "value": 25,
+  "asOfDate": "Dec 29 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "0.08%",
+  "value": 0.08
  },
  "aum": {
-  "display": "$7.19 M",
-  "value": 7189448,
-  "asOfDate": "Dec 24 2026",
+  "display": "$7.24 M",
+  "value": 7244722,
+  "asOfDate": "Dec 29 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
@@ -488,8 +488,8 @@
   ],
   "pageSize": 250,
   "totalRows": 36,
-  "asOfDate": "2026-12-24",
-  "asOf": "Dec 24 2026",
+  "asOfDate": "2026-12-30",
+  "asOf": "Dec 30 2026",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
@@ -498,8 +498,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 603,
-  "asOf": "Dec 24 2026",
+  "totalRows": 606,
+  "asOf": "Dec 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)",
   "status": "available"
  }
