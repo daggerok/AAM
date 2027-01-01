@@ -61,8 +61,8 @@
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
-  "dividendYield": 5.7,
-  "dividendYieldText": "5.70%",
+  "dividendYield": 5.5,
+  "dividendYieldText": "5.50%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": 6.32,
   "secYieldText": "6.32%",
