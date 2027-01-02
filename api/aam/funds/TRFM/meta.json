@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T22:40:59.185Z",
+ "generatedAt": "2027-01-02T18:55:53.707Z",
  "ticker": "TRFM",
  "name": "AAM Transformers ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/TRFM",
   "inception": "2022-07-11",
-  "secYield": 0.18,
-  "nav": 52.92,
-  "asOfDate": "2026-12-30"
+  "secYield": 0.19,
+  "nav": 52.17,
+  "asOfDate": "2026-12-31"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TRFM",
@@ -41,34 +41,34 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$52.92",
-  "value": 52.92,
-  "asOfDate": "Dec 30 2026"
+  "display": "$52.17",
+  "value": 52.17,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$52.92",
-  "value": 52.92,
-  "asOfDate": "Dec 30 2026"
+  "display": "$52.29",
+  "value": 52.29,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "0.23%",
+  "value": 0.23
  },
  "aum": {
-  "display": "$290.41 M",
-  "value": 290407106.99,
-  "asOfDate": "Dec 30 2026",
+  "display": "$288.23 M",
+  "value": 288230410,
+  "asOfDate": "Dec 31 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 0.22,
   "dividendYieldText": "0.22%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 0.18,
-  "secYieldText": "0.18%",
+  "secYield": 0.19,
+  "secYieldText": "0.19%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 0.18,
-  "unsubsidizedSecYield": 0.18
+  "subsidizedSecYield": 0.19,
+  "unsubsidizedSecYield": 0.19
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -83,7 +83,7 @@
   "monthEnd": {
    "asOfDate": "Sep 30 2026",
    "mo1": -0.91,
-   "qtd": -5.03,
+   "qtd": -5.02,
    "ytd": 24.09,
    "yr1": 22.13,
    "yr3": 29.92,
@@ -177,8 +177,8 @@
   ],
   "pageSize": 250,
   "totalRows": 304,
-  "asOfDate": "2026-12-31",
-  "asOf": "Dec 31 2026",
+  "asOfDate": "2027-01-04",
+  "asOf": "Jan 04 2027",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

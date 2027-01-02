@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:30:50.360Z",
+ "generatedAt": "2027-01-02T18:55:53.707Z",
  "ticker": "LODI",
  "name": "AAM SLC Low Duration Income ETF",
  "category": "Fixed Income",
@@ -10,9 +10,9 @@
   "category": "Fixed Income",
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
   "inception": "2024-12-03",
-  "secYield": 5.44,
-  "nav": 24.94,
-  "asOfDate": "2026-12-30"
+  "secYield": 5.48,
+  "nav": 24.77,
+  "asOfDate": "2026-12-31"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/LODI",
@@ -41,34 +41,34 @@
   "net": 0.15
  },
  "nav": {
-  "display": "$24.94",
-  "value": 24.94,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.77",
+  "value": 24.77,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$24.97",
-  "value": 24.97,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.89",
+  "value": 24.89,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.12%",
-  "value": 0.12
+  "display": "0.48%",
+  "value": 0.48
  },
  "aum": {
-  "display": "$111.68 M",
-  "value": 111680917.96,
-  "asOfDate": "Dec 30 2026",
+  "display": "$112.69 M",
+  "value": 112689850,
+  "asOfDate": "Dec 31 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 5.2,
   "dividendYieldText": "5.20%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 5.44,
-  "secYieldText": "5.44%",
+  "secYield": 5.48,
+  "secYieldText": "5.48%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 5.69,
-  "unsubsidizedSecYield": 5.44
+  "subsidizedSecYield": 5.73,
+  "unsubsidizedSecYield": 5.48
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -82,7 +82,7 @@
  "returns": {
   "monthEnd": {
    "asOfDate": "Sep 30 2026",
-   "mo1": -0.48,
+   "mo1": -0.49,
    "qtd": 0.08,
    "ytd": 2.23,
    "yr1": 3.66,
@@ -449,8 +449,8 @@
   ],
   "pageSize": 250,
   "totalRows": 230,
-  "asOfDate": "2026-12-31",
-  "asOf": "Dec 31 2026",
+  "asOfDate": "2027-01-04",
+  "asOf": "Jan 04 2027",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

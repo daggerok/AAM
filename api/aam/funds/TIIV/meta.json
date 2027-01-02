@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T22:40:59.185Z",
+ "generatedAt": "2027-01-02T18:55:53.707Z",
  "ticker": "TIIV",
  "name": "AAM Todd International Intrinsic Value ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
   "inception": "2025-07-24",
-  "secYield": 2.54,
-  "nav": 28.39,
-  "asOfDate": "2026-12-30"
+  "secYield": 2.55,
+  "nav": 28.1,
+  "asOfDate": "2026-12-31"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/TIIV",
@@ -41,34 +41,34 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$28.39",
-  "value": 28.39,
-  "asOfDate": "Dec 30 2026"
+  "display": "$28.10",
+  "value": 28.1,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$28.49",
-  "value": 28.49,
-  "asOfDate": "Dec 30 2026"
+  "display": "$28.20",
+  "value": 28.2,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.35%",
-  "value": 0.35
+  "display": "0.36%",
+  "value": 0.36
  },
  "aum": {
-  "display": "$31.18 M",
-  "value": 31180083.6,
-  "asOfDate": "Dec 30 2026",
+  "display": "$31.03 M",
+  "value": 31028164.79,
+  "asOfDate": "Dec 31 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 1.67,
   "dividendYieldText": "1.67%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 2.54,
-  "secYieldText": "2.54%",
+  "secYield": 2.55,
+  "secYieldText": "2.55%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 2.54,
-  "unsubsidizedSecYield": 2.54
+  "subsidizedSecYield": 2.55,
+  "unsubsidizedSecYield": 2.55
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -82,8 +82,8 @@
  "returns": {
   "monthEnd": {
    "asOfDate": "Sep 30 2026",
-   "mo1": -1.61,
-   "qtd": 3.13,
+   "mo1": -1.62,
+   "qtd": 3.15,
    "ytd": 12.67,
    "yr1": 18.13,
    "yr3": null,
@@ -163,8 +163,8 @@
   ],
   "pageSize": 250,
   "totalRows": 65,
-  "asOfDate": "2026-12-31",
-  "asOf": "Dec 31 2026",
+  "asOfDate": "2027-01-04",
+  "asOf": "Jan 04 2027",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

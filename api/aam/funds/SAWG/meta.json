@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:30:50.360Z",
+ "generatedAt": "2027-01-02T18:55:53.707Z",
  "ticker": "SAWG",
  "name": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
   "inception": "2024-07-30",
-  "secYield": 0.37,
-  "nav": 24.03,
-  "asOfDate": "2026-12-30"
+  "secYield": 0.38,
+  "nav": 23.72,
+  "asOfDate": "2026-12-31"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWG",
@@ -41,34 +41,34 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$24.03",
-  "value": 24.03,
-  "asOfDate": "Dec 30 2026"
+  "display": "$23.72",
+  "value": 23.72,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$24.03",
-  "value": 24.03,
-  "asOfDate": "Dec 30 2026"
+  "display": "$23.70",
+  "value": 23.7,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "-0.08%",
+  "value": -0.08
  },
  "aum": {
-  "display": "$3.11 M",
-  "value": 3110939,
-  "asOfDate": "Dec 30 2026",
+  "display": "$3.08 M",
+  "value": 3082976,
+  "asOfDate": "Dec 31 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 0.43,
   "dividendYieldText": "0.43%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 0.37,
-  "secYieldText": "0.37%",
+  "secYield": 0.38,
+  "secYieldText": "0.38%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 0.37,
-  "unsubsidizedSecYield": 0.37
+  "subsidizedSecYield": 0.38,
+  "unsubsidizedSecYield": 0.38
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -83,7 +83,7 @@
   "monthEnd": {
    "asOfDate": "Sep 30 2026",
    "mo1": 0.82,
-   "qtd": 2.28,
+   "qtd": 2.25,
    "ytd": 10.95,
    "yr1": 13.68,
    "yr3": null,
@@ -163,8 +163,8 @@
   ],
   "pageSize": 250,
   "totalRows": 44,
-  "asOfDate": "2026-12-31",
-  "asOf": "Dec 31 2026",
+  "asOfDate": "2027-01-04",
+  "asOf": "Jan 04 2027",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },

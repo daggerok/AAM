@@ -2,7 +2,7 @@
  "ticker": "CLOC",
  "page": 1,
  "pageSize": 250,
- "totalRows": 64,
+ "totalRows": 63,
  "headers": [
   "Name",
   "Ticker",
@@ -18,6 +18,19 @@
  ],
  "rows": [
   {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "3.5",
+   "Market Value": "",
+   "Shares Held": "2172463.24",
+   "Asset Category": "Cash & Other",
+   "CUSIP": "",
+   "SEDOL": "",
+   "Maturity": "",
+   "Coupon": ""
+  },
+  {
    "Name": "Apidos Loan Fund 2024-1 Ltd 6.774% 10/25/2038",
    "Ticker": "-",
    "Identifier": "037986AW6",
@@ -31,32 +44,6 @@
    "Coupon": "6.774"
   },
   {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "2.44",
-   "Market Value": "",
-   "Shares Held": "1511623.48",
-   "Asset Category": "Cash & Other",
-   "CUSIP": "",
-   "SEDOL": "",
-   "Maturity": "",
-   "Coupon": ""
-  },
-  {
-   "Name": "CTM CLO 2025-1 Ltd 5.5425% 07/15/2038",
-   "Ticker": "-",
-   "Identifier": "12719PAA9",
-   "Weight": "2.43",
-   "Market Value": "",
-   "Shares Held": "1500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "12719PAA9",
-   "SEDOL": "BQT2L50",
-   "Maturity": "2038-07-15",
-   "Coupon": "5.5425"
-  },
-  {
    "Name": "Birch Grove CLO 16 Ltd 5.268% 04/23/2039",
    "Ticker": "-",
    "Identifier": "090971AA0",
@@ -68,6 +55,19 @@
    "SEDOL": "",
    "Maturity": "2039-04-23",
    "Coupon": "5.268"
+  },
+  {
+   "Name": "CTM CLO 2025-1 Ltd 5.5425% 07/15/2038",
+   "Ticker": "-",
+   "Identifier": "12719PAA9",
+   "Weight": "2.42",
+   "Market Value": "",
+   "Shares Held": "1500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "12719PAA9",
+   "SEDOL": "BQT2L50",
+   "Maturity": "2038-07-15",
+   "Coupon": "5.5425"
   },
   {
    "Name": "Silver Point SCF CLO V Ltd 5.7844% 04/20/2038",
@@ -203,7 +203,7 @@
    "Name": "CIFC Funding 2023-I Ltd 6.6425% 10/15/2038",
    "Ticker": "-",
    "Identifier": "12575RAS9",
-   "Weight": "1.93",
+   "Weight": "1.92",
    "Market Value": "",
    "Shares Held": "1200000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -250,58 +250,6 @@
    "SEDOL": "",
    "Maturity": "2037-01-20",
    "Coupon": "5.8344"
-  },
-  {
-   "Name": "Fortress Credit BSL XIX Ltd 6.474% 07/24/2036",
-   "Ticker": "-",
-   "Identifier": "34966BAU0",
-   "Weight": "1.62",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "34966BAU0",
-   "SEDOL": "",
-   "Maturity": "2036-07-24",
-   "Coupon": "6.474"
-  },
-  {
-   "Name": "Garnet CLO 2 Ltd 5.4344% 10/20/2038",
-   "Ticker": "-",
-   "Identifier": "36626CAA9",
-   "Weight": "1.62",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "36626CAA9",
-   "SEDOL": "BTWWZW3",
-   "Maturity": "2038-10-20",
-   "Coupon": "5.4344"
-  },
-  {
-   "Name": "Magnetite XXXVII Ltd 5.274% 10/25/2038",
-   "Ticker": "-",
-   "Identifier": "55952AAL3",
-   "Weight": "1.62",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "55952AAL3",
-   "SEDOL": "BTTS450",
-   "Maturity": "2038-10-25",
-   "Coupon": "5.274"
-  },
-  {
-   "Name": "OHA Credit Funding 16-R Ltd 5.2844% 10/20/2038",
-   "Ticker": "-",
-   "Identifier": "67122KAC1",
-   "Weight": "1.62",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "67122KAC1",
-   "SEDOL": "BWD66J9",
-   "Maturity": "2038-10-20",
-   "Coupon": "5.2844"
   },
   {
    "Name": "Polus US Clo III Ltd 6.1344% 01/20/2039",
@@ -395,6 +343,32 @@
    "Coupon": "5.3725"
   },
   {
+   "Name": "Fortress Credit BSL XIX Ltd 6.474% 07/24/2036",
+   "Ticker": "-",
+   "Identifier": "34966BAU0",
+   "Weight": "1.61",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "34966BAU0",
+   "SEDOL": "",
+   "Maturity": "2036-07-24",
+   "Coupon": "6.474"
+  },
+  {
+   "Name": "Garnet CLO 2 Ltd 5.4344% 10/20/2038",
+   "Ticker": "-",
+   "Identifier": "36626CAA9",
+   "Weight": "1.61",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "36626CAA9",
+   "SEDOL": "BTWWZW3",
+   "Maturity": "2038-10-20",
+   "Coupon": "5.4344"
+  },
+  {
    "Name": "HPS Loan Management 2025-26 Ltd 6.9344% 07/20/2038",
    "Ticker": "-",
    "Identifier": "44333QAJ7",
@@ -434,6 +408,19 @@
    "Coupon": "5.7425"
   },
   {
+   "Name": "Magnetite XXXVII Ltd 5.274% 10/25/2038",
+   "Ticker": "-",
+   "Identifier": "55952AAL3",
+   "Weight": "1.61",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "55952AAL3",
+   "SEDOL": "BTTS450",
+   "Maturity": "2038-10-25",
+   "Coupon": "5.274"
+  },
+  {
    "Name": "Neuberger Berman Loan Advisers CLO 26 Ltd 5.4762% 10/18/2038",
    "Ticker": "-",
    "Identifier": "64131QAN0",
@@ -445,6 +432,32 @@
    "SEDOL": "BPSRVX7",
    "Maturity": "2038-10-18",
    "Coupon": "5.4762"
+  },
+  {
+   "Name": "Neuberger Berman Loan Advisers CLO 47 Ltd 6.8389% 04/16/2035",
+   "Ticker": "-",
+   "Identifier": "64135DAQ8",
+   "Weight": "1.61",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "64135DAQ8",
+   "SEDOL": "",
+   "Maturity": "2035-04-16",
+   "Coupon": "6.8389"
+  },
+  {
+   "Name": "OHA Credit Funding 16-R Ltd 5.2844% 10/20/2038",
+   "Ticker": "-",
+   "Identifier": "67122KAC1",
+   "Weight": "1.61",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "67122KAC1",
+   "SEDOL": "BWD66J9",
+   "Maturity": "2038-10-20",
+   "Coupon": "5.2844"
   },
   {
    "Name": "Regatta 30 Funding Ltd 6.874% 01/25/2038",
@@ -486,19 +499,6 @@
    "Coupon": "5.254"
   },
   {
-   "Name": "Bain Capital Credit CLO 2024-4 Ltd 7.168% 10/23/2037",
-   "Ticker": "-",
-   "Identifier": "05685VAJ1",
-   "Weight": "1.6",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "05685VAJ1",
-   "SEDOL": "BL9XNW9",
-   "Maturity": "2037-10-23",
-   "Coupon": "7.168"
-  },
-  {
    "Name": "Captree Park CLO Ltd 7.3344% 07/20/2037",
    "Ticker": "-",
    "Identifier": "14074EAL5",
@@ -510,6 +510,19 @@
    "SEDOL": "BS6Q5P7",
    "Maturity": "2037-07-20",
    "Coupon": "7.3344"
+  },
+  {
+   "Name": "Bain Capital Credit CLO 2024-4 Ltd 7.168% 10/23/2037",
+   "Ticker": "-",
+   "Identifier": "05685VAJ1",
+   "Weight": "1.59",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "05685VAJ1",
+   "SEDOL": "BL9XNW9",
+   "Maturity": "2037-10-23",
+   "Coupon": "7.168"
   },
   {
    "Name": "Bridge Street CLO V Ltd 6.9344% 04/20/2038",
@@ -525,17 +538,17 @@
    "Coupon": "6.9344"
   },
   {
-   "Name": "Neuberger Berman Loan Advisers CLO 47 Ltd 6.8389% 04/16/2035",
+   "Name": "Madison Park Funding LXIX Ltd 8.824% 07/25/2037",
    "Ticker": "-",
-   "Identifier": "64135DAQ8",
-   "Weight": "1.58",
+   "Identifier": "55822VAL5",
+   "Weight": "1.59",
    "Market Value": "",
    "Shares Held": "1000000",
    "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "64135DAQ8",
+   "CUSIP": "55822VAL5",
    "SEDOL": "",
-   "Maturity": "2035-04-16",
-   "Coupon": "6.8389"
+   "Maturity": "2037-07-25",
+   "Coupon": "8.824"
   },
   {
    "Name": "Silver Point CLO 9 Ltd 9.0425% 03/31/2038",
@@ -554,7 +567,7 @@
    "Name": "Eldridge CLO 2026-4 Ltd 8.1467% 07/23/2039",
    "Ticker": "-",
    "Identifier": "284925AL8",
-   "Weight": "1.56",
+   "Weight": "1.57",
    "Market Value": "",
    "Shares Held": "975000",
    "Asset Category": "Collateralized Loan Obligation",
@@ -562,19 +575,6 @@
    "SEDOL": "",
    "Maturity": "2039-07-23",
    "Coupon": "8.1467"
-  },
-  {
-   "Name": "Madison Park Funding LXIX Ltd 8.824% 07/25/2037",
-   "Ticker": "-",
-   "Identifier": "55822VAL5",
-   "Weight": "1.56",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "55822VAL5",
-   "SEDOL": "",
-   "Maturity": "2037-07-25",
-   "Coupon": "8.824"
   },
   {
    "Name": "HPS Loan Management 2024-22 Ltd 6.9844% 10/20/2037",
@@ -590,19 +590,6 @@
    "Coupon": "6.9844"
   },
   {
-   "Name": "Eldridge CLO 2025-1 Ltd 7.0344% 10/20/2038",
-   "Ticker": "-",
-   "Identifier": "284913AJ9",
-   "Weight": "1.46",
-   "Market Value": "",
-   "Shares Held": "900000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "284913AJ9",
-   "SEDOL": "",
-   "Maturity": "2038-10-20",
-   "Coupon": "6.6252"
-  },
-  {
    "Name": "Symphony CLO 40 Ltd 6.6889% 01/05/2038",
    "Ticker": "-",
    "Identifier": "871989AV1",
@@ -614,6 +601,19 @@
    "SEDOL": "BTRV9X4",
    "Maturity": "2038-01-05",
    "Coupon": "6.6889"
+  },
+  {
+   "Name": "Eldridge CLO 2025-1 Ltd 7.0344% 10/20/2038",
+   "Ticker": "-",
+   "Identifier": "284913AJ9",
+   "Weight": "1.45",
+   "Market Value": "",
+   "Shares Held": "900000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "284913AJ9",
+   "SEDOL": "",
+   "Maturity": "2038-10-20",
+   "Coupon": "6.6252"
   },
   {
    "Name": "OHA Credit Funding 25 Ltd 6.4344% 04/20/2039",
@@ -694,19 +694,6 @@
    "Coupon": "5.8162"
   },
   {
-   "Name": "Elevation CLO 2020-11 Ltd 6.0425% 10/15/2037",
-   "Ticker": "-",
-   "Identifier": "28621YAS4",
-   "Weight": "1.05",
-   "Market Value": "",
-   "Shares Held": "650000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "28621YAS4",
-   "SEDOL": "",
-   "Maturity": "2037-10-15",
-   "Coupon": "6.0425"
-  },
-  {
    "Name": "Birch Grove CLO 10 Ltd 5.4559% 01/22/2038",
    "Ticker": "-",
    "Identifier": "09090JAA8",
@@ -718,19 +705,6 @@
    "SEDOL": "BPG4JN6",
    "Maturity": "2038-01-22",
    "Coupon": "5.4559"
-  },
-  {
-   "Name": "Golub Capital Partners Private Credit Fund CLO 5.724% 10/26/2037",
-   "Ticker": "-",
-   "Identifier": "38181XAC2",
-   "Weight": "0.81",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "Collateralized Loan Obligation",
-   "CUSIP": "38181XAC2",
-   "SEDOL": "",
-   "Maturity": "2037-10-26",
-   "Coupon": "5.724"
   },
   {
    "Name": "HPS Loan Management 2026-27 Ltd 5.2025% 04/15/2039",
@@ -757,6 +731,19 @@
    "SEDOL": "",
    "Maturity": "2035-04-20",
    "Coupon": "5.8344"
+  },
+  {
+   "Name": "Golub Capital Partners Private Credit Fund CLO 5.724% 10/26/2037",
+   "Ticker": "-",
+   "Identifier": "38181XAC2",
+   "Weight": "0.8",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "Collateralized Loan Obligation",
+   "CUSIP": "38181XAC2",
+   "SEDOL": "",
+   "Maturity": "2037-10-26",
+   "Coupon": "5.724"
   },
   {
    "Name": "Lighthouse Park CLO Ltd 6.574% 10/24/2037",
@@ -801,7 +788,7 @@
    "Name": "Palmer Square CLO 2026-3 Ltd 6.489% 10/20/2039",
    "Ticker": "-",
    "Identifier": "69688BAJ8",
-   "Weight": "0.57",
+   "Weight": "0.56",
    "Market Value": "",
    "Shares Held": "350000",
    "Asset Category": "Collateralized Loan Obligation",

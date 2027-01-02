@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:30:50.360Z",
+ "generatedAt": "2027-01-02T18:55:53.707Z",
  "ticker": "SAWS",
  "name": "AAM Sawgrass U.S. Small Cap Quality Growth ETF",
  "category": "Equity",
@@ -10,9 +10,9 @@
   "category": "Equity",
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWS",
   "inception": "2024-07-30",
-  "secYield": 0.13,
-  "nav": 21.55,
-  "asOfDate": "2026-12-30"
+  "secYield": 0.14,
+  "nav": 21.33,
+  "asOfDate": "2026-12-31"
  },
  "source": {
   "fundPage": "https://www.aamlive.com/ETF/Detail/SAWS",
@@ -41,34 +41,34 @@
   "net": 0.55
  },
  "nav": {
-  "display": "$21.55",
-  "value": 21.55,
-  "asOfDate": "Dec 30 2026"
+  "display": "$21.33",
+  "value": 21.33,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$21.54",
-  "value": 21.54,
-  "asOfDate": "Dec 30 2026"
+  "display": "$21.32",
+  "value": 21.32,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
   "display": "-0.05%",
   "value": -0.05
  },
  "aum": {
-  "display": "$6.25 M",
-  "value": 6248921,
-  "asOfDate": "Dec 30 2026",
+  "display": "$6.18 M",
+  "value": 6184946,
+  "asOfDate": "Dec 31 2026",
   "source": "aamlive.com official fund net assets"
  },
  "yields": {
   "dividendYield": 0.02,
   "dividendYieldText": "0.02%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "secYield": 0.13,
-  "secYieldText": "0.13%",
+  "secYield": 0.14,
+  "secYieldText": "0.14%",
   "secYieldKind": "30-day SEC yield, unsubsidized where separately published",
-  "subsidizedSecYield": 0.13,
-  "unsubsidizedSecYield": 0.13
+  "subsidizedSecYield": 0.14,
+  "unsubsidizedSecYield": 0.14
  },
  "officialReturns": {
   "asOfDate": "2026-09-30",
@@ -162,9 +162,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 76,
-  "asOfDate": "2026-12-31",
-  "asOf": "Dec 31 2026",
+  "totalRows": 74,
+  "asOfDate": "2027-01-04",
+  "asOf": "Jan 04 2027",
   "source": "aamlive.com full holdings XLS (fresh WebForms export POST)",
   "status": "available"
  },
